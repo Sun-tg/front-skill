@@ -12,7 +12,7 @@
 <div id="bar">audit…</div>
 <div id="out"></div>
 <iframe id="frame"></iframe>
-<script src="../assets/data.js?v=6"></script>
+<script src="../assets/data.js?v=7"></script>
 <script>
   var frame = document.getElementById('frame');
   var bar = document.getElementById('bar');
@@ -157,8 +157,8 @@
     };
     frame.onload = finish;
     frame.src = item.dir === '__entry__'
-      ? '../%E5%B1%95%E7%A4%BA%E5%85%A5%E5%8F%A3.html?v=6'
-      : '../styles/' + item.dir + '/index.html?v=6';
+      ? '../%E5%B1%95%E7%A4%BA%E5%85%A5%E5%8F%A3.html?v=7'
+      : '../styles/' + item.dir + '/index.html?v=7';
     setTimeout(finish, 4000);
   }
   run();

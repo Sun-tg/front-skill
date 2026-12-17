@@ -70,7 +70,7 @@ open "http://127.0.0.1:8080/%E5%B1%95%E7%A4%BA%E5%85%A5%E5%8F%A3.html"
 | 名称 | 必填 | 默认值 | 说明 |
 |---|---|---|---|
 | 本地预览端口 | 否 | `8080` | `python3 -m http.server` 的监听端口 |
-| 资源版本参数 `v` | 否 | `6` | HTML 中 `index.css`、`index.js`、`data.js`、`base.css`、`style.css` 的查询参数，样式或脚本更新后递增 |
+| 资源版本参数 `v` | 否 | `7` | HTML 中 `index.css`、`index.js`、`data.js`、`base.css`、`style.css` 的查询参数，样式或脚本更新后递增 |
 | Git 提交身份 | 否 | 全局 `git config user.name` / `user.email` | 提交作者信息 |
 | Git 默认分支 | 否 | `main` | 仓库初始分支 |
 

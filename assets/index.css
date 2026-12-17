@@ -161,11 +161,11 @@ button, input, select { font: inherit; color: inherit; }
   border-radius: 11px;
   background: var(--card);
   font-size: 14px;
-  outline: none;
   transition: border-color .18s, box-shadow .18s;
 }
 #q::placeholder { color: var(--ink-3); }
 #q:focus { border-color: var(--accent); box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 14%, transparent); }
+#q:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 
 .tool-right { display: flex; align-items: center; gap: 14px; margin-left: auto; }
 
@@ -509,6 +509,36 @@ pre.code {
 }
 .to-top:hover { color: var(--ink); }
 
+.toast {
+  position: fixed;
+  left: 50%;
+  bottom: max(76px, calc(env(safe-area-inset-bottom) + 76px));
+  transform: translateX(-50%);
+  z-index: 80;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 10px 12px 10px 16px;
+  border: 1px solid var(--line-2);
+  border-radius: 12px;
+  background: var(--bg-elev);
+  color: var(--ink);
+  box-shadow: var(--shadow);
+  font-size: 12.5px;
+  max-width: calc(100vw - 24px);
+}
+.toast-btn {
+  flex: none;
+  padding: 5px 12px;
+  border: 1px solid var(--accent);
+  border-radius: 8px;
+  background: var(--accent);
+  color: var(--accent-ink);
+  font-size: 12px;
+  cursor: pointer;
+}
+.toast-btn:hover { filter: brightness(1.06); }
+
 @keyframes fade { from { opacity: 0; } to { opacity: 1; } }
 @keyframes slide-in { from { transform: translateX(24px); opacity: .4; } to { transform: translateX(0); opacity: 1; } }
 @keyframes rise { from { transform: translateY(8px); opacity: 0; } to { transform: translateY(0); opacity: 1; } }
@@ -532,6 +562,7 @@ pre.code {
   .panel-view { height: calc(100vh - 160px); }
   .compare-head { flex-wrap: wrap; gap: 8px; }
   .to-top { bottom: 74px; }
+  .toast { bottom: 128px; }
   .d-row { grid-template-columns: 78px 1fr; }
 }
 

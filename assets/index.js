@@ -46,6 +46,8 @@
   var compareSet = new Set();
   var cardMap = new Map();
   var lastFocus = null;
+  var toast = null;
+  var undoState = null;
 
   function esc(value) {
     return String(value == null ? '' : value).replace(/[&<>"']/g, function (c) {
@@ -250,6 +252,68 @@
     tabsEl.innerHTML = html;
   }
 
+  /* ---------- focus & inert ---------- */
+
+  function setInert(on) {
+    Array.prototype.forEach.call(document.body.children, function (node) {
+      if (node === drawer || node === scrim || node === compareEl || node === toast) return;
+      if (node.tagName === 'SCRIPT') return;
+      if (on) node.setAttribute('inert', '');
+      else node.removeAttribute('inert');
+    });
+  }
+
+  function focusables(container) {
+    return Array.prototype.filter.call(
+      container.querySelectorAll('a[href], button:not([disabled]), input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])'),
+      function (el) { return el.offsetWidth > 0 || el.offsetHeight > 0 || el === document.activeElement; }
+    );
+  }
+
+  function trapTab(container, event) {
+    var list = focusables(container);
+    if (!list.length) { event.preventDefault(); return; }
+    var first = list[0], last = list[list.length - 1];
+    var active = document.activeElement;
+    if (!container.contains(active)) { event.preventDefault(); first.focus(); return; }
+    if (event.shiftKey && active === first) { event.preventDefault(); last.focus(); }
+    else if (!event.shiftKey && active === last) { event.preventDefault(); first.focus(); }
+  }
+
+  /* ---------- toast ---------- */
+
+  function hideToast() {
+    if (!toast) return;
+    toast.hidden = true;
+    toast.textContent = '';
+    undoState = null;
+  }
+
+  function restoreUndo() {
+    if (!undoState) return;
+    compareSet = new Set(undoState);
+    hideToast();
+    syncCompareUI();
+    var btn = document.querySelector('.js-compare[aria-pressed="true"]');
+    if (btn) btn.focus();
+  }
+
+  function showUndo(message, snapshot) {
+    if (!toast) return;
+    toast.textContent = '';
+    undoState = snapshot;
+    var text = document.createElement('span');
+    text.textContent = message;
+    var btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'toast-btn';
+    btn.textContent = '撤销';
+    btn.addEventListener('click', restoreUndo);
+    toast.appendChild(text);
+    toast.appendChild(btn);
+    toast.hidden = false;
+  }
+
   /* ---------- drawer ---------- */
 
   function badgeRow(item) {
@@ -334,6 +398,7 @@
     drawer.hidden = false;
     scrim.hidden = false;
     document.body.classList.add('lock');
+    setInert(true);
     drawer.scrollTop = 0;
 
     var closeBtn = document.getElementById('drawerClose');
@@ -355,6 +420,7 @@
     drawer.hidden = true;
     scrim.hidden = true;
     document.body.classList.remove('lock');
+    setInert(false);
     if (lastFocus && document.contains(lastFocus)) lastFocus.focus();
     lastFocus = null;
   }
@@ -362,6 +428,7 @@
   /* ---------- compare ---------- */
 
   function toggleCompare(no) {
+    hideToast();
     if (compareSet.has(no)) {
       compareSet.delete(no);
     } else {
@@ -441,15 +508,19 @@
     compareGrid.style.setProperty('--cols', compareCols(items.length));
     compareCount.textContent = items.length + ' 种并排';
     compareEl.hidden = false;
-    compareOpen.blur();
+    setInert(true);
+    compareClose.focus();
     requestAnimationFrame(function () {
       Array.prototype.forEach.call(compareGrid.querySelectorAll('.panel'), fitPanel);
     });
   }
 
   function closeCompare() {
+    if (compareEl.hidden) return;
     compareEl.hidden = true;
     compareGrid.innerHTML = '';
+    setInert(false);
+    if (!compareBar.hidden) compareOpen.focus();
   }
 
   /* ---------- theme ---------- */
@@ -509,8 +580,14 @@
     });
 
     compareClear.addEventListener('click', function () {
+      if (!compareSet.size) return;
+      var snapshot = Array.from(compareSet);
+      var total = snapshot.length;
       compareSet.clear();
       syncCompareUI();
+      showUndo('已清空 ' + total + ' 项对比选择', snapshot);
+      var first = document.querySelector('.item:not([hidden]) .js-compare');
+      if (first) first.focus();
     });
     compareOpen.addEventListener('click', openCompare);
     compareClose.addEventListener('click', closeCompare);
@@ -521,6 +598,11 @@
     });
 
     document.addEventListener('keydown', function (event) {
+      if (event.key === 'Tab') {
+        if (!drawer.hidden) { trapTab(drawer, event); return; }
+        if (!compareEl.hidden) { trapTab(compareEl, event); return; }
+        return;
+      }
       if (event.key !== 'Escape') return;
       if (!compareEl.hidden) { closeCompare(); return; }
       closeDrawer();
@@ -546,6 +628,14 @@
   }
 
   /* ---------- boot ---------- */
+
+  toast = document.createElement('div');
+  toast.id = 'toast';
+  toast.className = 'toast';
+  toast.setAttribute('role', 'status');
+  toast.setAttribute('aria-live', 'polite');
+  toast.hidden = true;
+  document.body.appendChild(toast);
 
   initTheme();
   render();
