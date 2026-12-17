@@ -1,0 +1,23 @@
+/* Retro-Futurism · 复古未来主义 — 深紫夜空、霓虹粉青、地平线网格 */
+
+:root {
+--bg:#0E0A1E;--surface:#151029;--text:#F5E9FF;--muted:#A08CC0;--line:#2E2450;
+--accent:#FF006E;--accent2:#00FFFF;--onaccent:#FFFFFF;--radius:6px;
+--shadow:0 0 24px rgba(255,0,110,.3);--border:1px solid #3B2D63;
+--fh:'Orbitron',Impact,'Arial Black',sans-serif;--fb:'Space Grotesk',system-ui,sans-serif;--fw:800;--tr:.04em;
+}
+
+body{background:linear-gradient(180deg,#130C2C,#0E0A1E 42%,#080513)}
+body::before{content:'';position:fixed;left:0;right:0;bottom:0;height:40vh;z-index:0;background-image:linear-gradient(#FF006E2E 1px,transparent 1px),linear-gradient(90deg,#00FFFF1F 1px,transparent 1px);background-size:64px 64px;transform:perspective(340px) rotateX(62deg);transform-origin:bottom;opacity:.65;pointer-events:none}
+.top{background:rgba(14,10,30,.72);backdrop-filter:blur(12px);border-bottom:1px solid #2E2450}
+.top nav a{text-transform:uppercase;letter-spacing:.14em;font-size:11px}
+.hero h1{font-family:'Orbitron',Impact,'Arial Black',sans-serif;text-transform:uppercase;letter-spacing:.03em;line-height:1.12;font-weight:800;text-shadow:0 0 20px rgba(255,0,110,.55),0 0 46px rgba(255,0,110,.3)}
+.hero h1 span{color:#00FFFF;text-shadow:0 0 20px rgba(0,255,255,.7)}
+.card{background:linear-gradient(180deg,#1B1236,#120D26);border:1px solid #3B2D63;border-top:2px solid #FF006E;position:relative;z-index:1}
+.card .ico{background:transparent;border:1px solid #00FFFF;color:#00FFFF;border-radius:0}
+.btn{background:#FF006E;color:#FFF;border:none;text-transform:uppercase;letter-spacing:.14em;font-size:11.5px;box-shadow:0 0 24px rgba(255,0,110,.6)}
+.ghost{background:transparent;border:1px solid #00FFFF;color:#00FFFF;text-transform:uppercase;letter-spacing:.14em;font-size:11.5px}
+.board{background:linear-gradient(180deg,#160F2E,#0D0820);border:1px solid #3B2D63}
+.task{background:#1D1438;border:1px solid #3B2D63}
+.stat b{color:#00FFFF;text-shadow:0 0 14px rgba(0,255,255,.55)}
+.eyebrow{border-color:#FF006E;color:#FF006E}

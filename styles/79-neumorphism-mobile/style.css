@@ -1,0 +1,26 @@
+/* Neumorphism (Mobile) · 新拟态（移动） — 冷灰基底与双向柔光浮雕 */
+
+:root {
+--bg:#E0E5EC;--surface:#FFFFFF;--text:#3D4852;--muted:#6B7280;--line:#E2E2E6;
+--accent:#6C63FF;--accent2:#6C63FF;--onaccent:#FFFFFF;--radius:32px;--shadow:9px 9px 22px #C3CBD6,-9px -9px 22px #FFFFFF;
+--border:1px solid rgba(255,255,255,.22);--fh:-apple-system,'PingFang SC','Inter',system-ui,sans-serif;--fb:-apple-system,'PingFang SC','Inter',system-ui,sans-serif;--fw:600;--tr:-.02em;--gap:24px;
+}
+
+body{background:#E0E5EC}
+.top{background:#FFFFFF;border-bottom:1px solid #E2E2E6}
+.board,.card,.stat,.signup form{background:#FFFFFF;border:1px solid rgba(255,255,255,.22);border-radius:32px;box-shadow:9px 9px 22px #C3CBD6,-9px -9px 22px #FFFFFF}
+.card .ico{background:#6C63FF;color:#FFFFFF;border-radius:32px}
+.eyebrow{background:#FFFFFF;color:#6C63FF;border-radius:32px}
+.btn{background:#6C63FF;color:#FFFFFF;border-radius:32px}
+.ghost{background:#FFFFFF;color:#3D4852;border:1px solid #E2E2E6;border-radius:32px}
+.task{background:#FFFFFF;border-radius:32px}
+.hero h1{font-size:clamp(36px,5.6vw,72px);font-weight:600;letter-spacing:-.02em}
+.stat b{color:#6C63FF}
+.signup input{background:#FFFFFF;color:#3D4852;border-radius:32px}
+.top,.board,.card,.stat,.signup form{backdrop-filter:blur(20px) saturate(170%);-webkit-backdrop-filter:blur(20px) saturate(170%)}
+.hero h1{text-shadow:-2px 0 #FF0000,2px 0 #00FFFF}
+.top,.board,.card,.stat,.signup form,.btn,.ghost,.task{background:#E0E5EC;box-shadow:9px 9px 22px #C3CBD6,-9px -9px 22px #FFFFFF}
+.card:nth-child(2) .ico{background:#6C63FF}
+a:hover{color:#6C63FF}
+.stat{padding:14px 16px}
+@media (max-width:560px){.stat{padding:12px}}

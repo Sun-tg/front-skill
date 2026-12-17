@@ -1,0 +1,28 @@
+/* Feature-Rich Showcase · 功能丰富展示 — 多区块特性网格与卡片悬浮 */
+
+:root {
+--bg:#FFFFFF;--surface:#FFFFFF;--text:#111111;--muted:#6B7280;--line:#E2E2E6;
+--accent:#0071E3;--accent2:#0071E3;--onaccent:#FFFFFF;--radius:12px;--shadow:0 8px 24px -14px rgba(0,0,0,.25);
+--border:1px solid #E2E2E6;--fh:-apple-system,'PingFang SC','Inter',system-ui,sans-serif;--fb:-apple-system,'PingFang SC','Inter',system-ui,sans-serif;--fw:600;--tr:-.02em;--gap:24px;
+}
+
+body{background:#FFFFFF}
+.top{background:#FFFFFF;border-bottom:1px solid #E2E2E6}
+.board,.card,.stat,.signup form{background:#FFFFFF;border:1px solid #E2E2E6;border-radius:12px;box-shadow:0 8px 24px -14px rgba(0,0,0,.25)}
+.card .ico{background:#0071E3;color:#FFFFFF;border-radius:12px}
+.eyebrow{background:#FFFFFF;color:#0071E3;border-radius:12px}
+.btn{background:#0071E3;color:#FFFFFF;border-radius:12px}
+.ghost{background:#FFFFFF;color:#111111;border:1px solid #E2E2E6;border-radius:12px}
+.task{background:#FFFFFF;border-radius:12px}
+.hero h1{font-size:clamp(36px,5.6vw,72px);font-weight:600;letter-spacing:-.02em}
+.stat b{color:#0071E3}
+.signup input{background:#FFFFFF;color:#111111;border-radius:12px}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
+.card:hover{transform:translateY(-4px);transition:transform 200ms ease-out}
+.card .ico{width:48px;height:48px}
+.card:nth-child(2) .ico{background:#0071E3}
+a:hover{color:#0071E3}
+
+@media (max-width:900px){.features{grid-template-columns:1fr}.features>*{grid-column:auto}}
+.stat{padding:14px 16px}
+@media (max-width:560px){.stat{padding:12px}}

@@ -1,0 +1,23 @@
+/* 3D & Hyperrealism · 3D 超写实 — 深度分层、金属与宝石色、体积光 */
+
+:root {
+--bg:#08101F;--surface:#0E1A2E;--text:#EAF0F8;--muted:#93A6C0;--line:rgba(212,175,55,.18);
+--accent:#D4AF37;--accent2:#228B22;--onaccent:#08131F;--radius:14px;
+--shadow:0 40px 80px -24px rgba(0,0,0,.85);--border:1px solid rgba(212,175,55,.22);
+--fh:'Fraunces',Georgia,serif;--fb:'Inter',system-ui,sans-serif;--fw:400;--tr:-.01em;
+}
+
+body{background:radial-gradient(ellipse at 50% -12%,#16305A66,transparent 56%),radial-gradient(ellipse at 88% 96%,#D4AF3722,transparent 44%),#08101F}
+.top{background:rgba(8,16,31,.72);backdrop-filter:blur(14px);border-bottom:1px solid rgba(212,175,55,.16)}
+.hero h1{font-family:'Fraunces',Georgia,serif;font-weight:400;letter-spacing:-.005em;line-height:1.06}
+.hero h1 span{color:#D4AF37;font-style:italic}
+.card{background:linear-gradient(160deg,#13233B,#0A1424);border:1px solid rgba(212,175,55,.2);box-shadow:0 30px 60px -22px #000,inset 0 1px 0 rgba(255,255,255,.07)}
+.card .ico{background:linear-gradient(160deg,#E8C868,#A8842A);color:#08131F;border-radius:50%}
+.board{background:linear-gradient(150deg,#152A47,#08111F);border:1px solid rgba(212,175,55,.2);box-shadow:0 50px 90px -32px #000,inset 0 1px 0 rgba(255,255,255,.09)}
+.task{background:linear-gradient(150deg,#1B3050,#101D33);border:1px solid rgba(255,255,255,.06)}
+.btn{background:linear-gradient(180deg,#E8C868,#B8942C);color:#08131F;border:none;box-shadow:0 14px 30px -10px rgba(212,175,55,.5),inset 0 1px 0 #FFF6C8}
+.ghost{background:rgba(255,255,255,.04);border:1px solid rgba(212,175,55,.3);color:#EAF0F8}
+.stat b{color:#D4AF37}
+.stat{border-left:1px solid rgba(212,175,55,.2);padding-left:18px}
+.stat:first-child{border-left:none;padding-left:0}
+.eyebrow{border-color:rgba(212,175,55,.3);color:#D4AF37}

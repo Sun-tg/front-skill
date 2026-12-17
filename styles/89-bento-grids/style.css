@@ -1,0 +1,28 @@
+/* Bento Grids (Legacy) · 便当盒网格（旧版） — 模块化圆角卡片与柔和阴影 */
+
+:root {
+--bg:#F5F5F7;--surface:#FFFFFF;--text:#111111;--muted:#6B7280;--line:#E2E2E6;
+--accent:#0071E3;--accent2:#0071E3;--onaccent:#FFFFFF;--radius:24px;--shadow:0 8px 24px -14px rgba(0,0,0,.25);
+--border:1px solid #E2E2E6;--fh:-apple-system,'PingFang SC','Inter',system-ui,sans-serif;--fb:-apple-system,'PingFang SC','Inter',system-ui,sans-serif;--fw:600;--tr:-.02em;--gap:24px;
+}
+
+body{background:#F5F5F7}
+.top{background:#FFFFFF;border-bottom:1px solid #E2E2E6}
+.board,.card,.stat,.signup form{background:#FFFFFF;border:1px solid #E2E2E6;border-radius:24px;box-shadow:0 8px 24px -14px rgba(0,0,0,.25)}
+.card .ico{background:#0071E3;color:#FFFFFF;border-radius:24px}
+.eyebrow{background:#FFFFFF;color:#0071E3;border-radius:24px}
+.btn{background:#0071E3;color:#FFFFFF;border-radius:24px}
+.ghost{background:#FFFFFF;color:#111111;border:1px solid #E2E2E6;border-radius:24px}
+.task{background:#FFFFFF;border-radius:24px}
+.hero h1{font-size:clamp(36px,5.6vw,72px);font-weight:600;letter-spacing:-.02em}
+.stat b{color:#0071E3}
+.signup input{background:#FFFFFF;color:#111111;border-radius:24px}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{border-radius:24px}
+.card:first-child{grid-column:span 2}
+.card:nth-child(2) .ico{background:#0071E3}
+a:hover{color:#0071E3}
+
+@media (max-width:900px){.features{grid-template-columns:1fr}.features>*{grid-column:auto}.features .card{grid-column:auto}}
+.stat{padding:14px 16px}
+@media (max-width:560px){.stat{padding:12px}}

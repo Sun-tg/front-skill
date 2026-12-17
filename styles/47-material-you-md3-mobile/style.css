@@ -1,0 +1,37 @@
+/* Material 3 Expressive (Mobile) · Material 3 表现力 — 色调分层色板、28px 大圆角、状态涟漪 */
+
+:root {
+--bg:#FFFBFE;--surface:#F3EDF7;--text:#1D1B20;--muted:#49454F;--line:#CAC4D0;
+--accent:#6750A4;--accent2:#7D5260;--onaccent:#FFFFFF;--radius:28px;
+--shadow:0 2px 8px rgba(29,27,32,.10);--border:none;
+--fh:'Arial Rounded MT Bold','Nunito',system-ui,sans-serif;--fb:'Inter',system-ui,sans-serif;--fw:700;--tr:-.015em;
+}
+
+body{background:#FFFBFE}
+.top{background:#F3EDF7;border-bottom:none;padding:12px 28px}
+.top nav a{color:#49454F;font-size:14px}
+.hero{padding:70px 0 50px}
+.hero h1{font-size:clamp(38px,5.4vw,64px);line-height:1.1;font-weight:700;letter-spacing:-.01em}
+.hero h1 span{color:#6750A4}
+.eyebrow{background:#E8DEF8;border:none;color:#4A4458;font-weight:600}
+.card{background:#F3EDF7;border:none;border-radius:28px;box-shadow:none;padding:26px}
+.card:nth-child(2){background:#FAE6EC}
+.card:nth-child(3){background:#E3F2E9}
+.card .ico{background:#6750A4;color:#FFF;border-radius:16px}
+.card:nth-child(2) .ico{background:#7D5260}
+.card:nth-child(3) .ico{background:#3E6B52}
+.card h3{font-size:16px;font-weight:700}
+.card p{font-size:13.5px;color:#49454F}
+.btn{background:#6750A4;color:#FFF;border:none;border-radius:999px;padding:15px 30px;font-weight:700;position:relative;overflow:hidden}
+.btn:hover{filter:none;box-shadow:0 4px 12px rgba(103,80,164,.4)}
+.ghost{background:transparent;border:1px solid #79747E;color:#6750A4;border-radius:999px;padding:15px 30px;font-weight:700}
+.board{background:#F3EDF7;border:none;border-radius:30px;box-shadow:none}
+.task{background:#FFFBFE;border:none;border-radius:18px;box-shadow:0 1px 3px rgba(29,27,32,.1)}
+.stat{background:#F3EDF7;border:none;border-radius:20px;padding:18px}
+.stat:nth-child(2){background:#E8DEF8}
+.stat:nth-child(3){background:#FAE6EC}
+.stat:nth-child(4){background:#E3F2E9}
+.stats{border:none;gap:12px}
+.stat b{color:#6750A4;font-weight:700}
+.signup form{background:#F3EDF7;border:none;border-radius:999px;padding:8px}
+.signup input{background:#FFFBFE;border:none;border-radius:999px}

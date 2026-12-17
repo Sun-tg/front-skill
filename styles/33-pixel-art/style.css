@@ -1,0 +1,35 @@
+/* Pixel Art · 像素艺术 — 硬边像素、8px 网格、NES 限色、无抗锯齿 */
+
+:root {
+--bg:#1A1C2C;--surface:#29366F;--text:#F4F4F4;--muted:#94B0C2;--line:#3B5DC9;
+--accent:#FFCD75;--accent2:#EF7D57;--onaccent:#1A1C2C;--radius:0px;
+--shadow:4px 4px 0 #0D0E19;--border:3px solid #0D0E19;
+--fh:'Courier New',monospace;--fb:'Courier New',monospace;--fw:700;--tr:.02em;
+}
+
+body{background:#1A1C2C;image-rendering:pixelated}
+.top{background:#29366F;border-bottom:3px solid #0D0E19;padding:12px 28px}
+.top nav a{color:#94B0C2;font-size:12.5px;text-transform:uppercase}
+.brand{text-transform:uppercase}
+.hero h1{font-size:clamp(28px,4.4vw,52px);line-height:1.16;text-transform:uppercase;letter-spacing:.02em;color:#FFCD75;text-shadow:3px 3px 0 #0D0E19}
+.hero h1 span{color:#73EFF7}
+.hero .lede{font-size:13.5px;line-height:1.8;color:#94B0C2}
+.eyebrow{background:#29366F;border:3px solid #0D0E19;border-radius:0;color:#A7F070;text-transform:uppercase;font-size:10.5px}
+.card{background:#29366F;border:3px solid #0D0E19;box-shadow:4px 4px 0 #0D0E19;border-radius:0}
+.card:nth-child(2){background:#333C57}
+.card:nth-child(3){background:#333C57}
+.card h3{color:#FFCD75;text-transform:uppercase;font-size:14px}
+.card p{color:#94B0C2;font-size:12.5px}
+.card .ico{background:#EF7D57;color:#1A1C2C;border:3px solid #0D0E19;border-radius:0}
+.btn{background:#FFCD75;color:#1A1C2C;border:3px solid #0D0E19;border-radius:0;box-shadow:4px 4px 0 #0D0E19;text-transform:uppercase;font-weight:700}
+.btn:active{transform:translate(4px,4px);box-shadow:none}
+.ghost{background:#29366F;color:#F4F4F4;border:3px solid #0D0E19;border-radius:0;box-shadow:4px 4px 0 #0D0E19;text-transform:uppercase}
+.board{background:#0F1119;border:3px solid #0D0E19;border-radius:0;box-shadow:6px 6px 0 #0D0E19}
+.board-head{color:#73EFF7;border-bottom:3px solid #0D0E19;text-transform:uppercase;font-size:11px}
+.task{background:#29366F;border:2px solid #0D0E19;border-radius:0;font-size:11.5px}
+.stat{border:3px solid #0D0E19;background:#29366F;padding:12px;box-shadow:3px 3px 0 #0D0E19}
+.stats{border:none;gap:14px}
+.stat b{color:#A7F070;font-size:26px}
+.signup form{background:#29366F;border:3px solid #0D0E19;border-radius:0;box-shadow:4px 4px 0 #0D0E19}
+.signup input{background:#0F1119;border:2px solid #0D0E19;border-radius:0;color:#F4F4F4}
+.signup h2{color:#FFCD75;text-transform:uppercase}

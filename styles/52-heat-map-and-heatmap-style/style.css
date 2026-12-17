@@ -1,0 +1,27 @@
+/* Heat Map & Heatmap Style · 热力图与色阶矩阵 — 蓝白红色阶编码强度、单元格悬停高亮 */
+
+:root {
+--bg:#0A0A0F;--surface:#1C1C21;--text:#F2F2F7;--muted:#9AA0AE;--line:rgba(255,255,255,.14);
+--accent:#0080FF;--accent2:#FF0000;--onaccent:#FFFFFF;--radius:14px;--shadow:0 8px 24px -14px rgba(0,0,0,.25);
+--border:1px solid rgba(255,255,255,.14);--fh:'JetBrains Mono','SF Mono',ui-monospace,monospace;--fb:'JetBrains Mono','SF Mono',ui-monospace,monospace;--fw:600;--tr:-.02em;--gap:24px;
+}
+
+body{background:#0A0A0F}
+.top{background:#1C1C21;border-bottom:1px solid rgba(255,255,255,.14)}
+.board,.card,.stat,.signup form{background:#1C1C21;border:1px solid rgba(255,255,255,.14);border-radius:14px;box-shadow:0 8px 24px -14px rgba(0,0,0,.25)}
+.card .ico{background:#0080FF;color:#FFFFFF;border-radius:14px}
+.eyebrow{background:#1C1C21;color:#0080FF;border-radius:14px}
+.btn{background:#0080FF;color:#FFFFFF;border-radius:14px}
+.ghost{background:#1C1C21;color:#F2F2F7;border:1px solid rgba(255,255,255,.14);border-radius:14px}
+.task{background:#1C1C21;border-radius:14px}
+.hero h1{font-size:clamp(32px,4.6vw,56px);font-weight:600;letter-spacing:-.02em}
+.stat b{color:#0080FF}
+.signup input{background:#1C1C21;color:#F2F2F7;border-radius:14px}
+body{background:radial-gradient(circle at 18% 12%,#0080FF40,transparent 42%),radial-gradient(circle at 82% 24%,#FF000038,transparent 40%),#0A0A0F}
+.board-head{letter-spacing:.08em;text-transform:uppercase;font-size:12px}
+.task{border-left:3px solid #0080FF}
+.stat b{font-size:36px}
+.card:nth-child(2) .ico{background:#FF0000}
+a:hover{color:#0080FF}
+.stat{padding:14px 16px}
+@media (max-width:560px){.stat{padding:12px}}

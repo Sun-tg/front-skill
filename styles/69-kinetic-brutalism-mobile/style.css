@@ -1,0 +1,25 @@
+/* Kinetic Brutalism (Mobile) · 动态粗野主义（移动） — 酸性黄、超大字与无限跑马灯 */
+
+:root {
+--bg:#09090B;--surface:#27272A;--text:#FAFAFA;--muted:#9AA0AE;--line:#3F3F46;
+--accent:#DFE104;--accent2:#DFE104;--onaccent:#0A0A0A;--radius:0px;--shadow:6px 6px 0 #FAFAFA;
+--border:3px solid #FAFAFA;--fh:-apple-system,'PingFang SC','Inter',system-ui,sans-serif;--fb:-apple-system,'PingFang SC','Inter',system-ui,sans-serif;--fw:800;--tr:-.04em;--gap:24px;
+}
+
+body{background:#09090B}
+.top{background:#27272A;border-bottom:1px solid #3F3F46}
+.board,.card,.stat,.signup form{background:#27272A;border:3px solid #FAFAFA;border-radius:0px;box-shadow:6px 6px 0 #FAFAFA}
+.card .ico{background:#DFE104;color:#0A0A0A;border-radius:0px}
+.eyebrow{background:#27272A;color:#DFE104;border-radius:0px}
+.btn{background:#DFE104;color:#0A0A0A;border-radius:0px}
+.ghost{background:#27272A;color:#FAFAFA;border:1px solid #3F3F46;border-radius:0px}
+.task{background:#27272A;border-radius:0px}
+.hero h1{font-size:clamp(48px,8vw,96px);font-weight:800;letter-spacing:-.04em}
+.stat b{color:#DFE104}
+.signup input{background:#27272A;color:#FAFAFA;border-radius:0px}
+.card,.btn,.ghost,.task,.board,.stat,.eyebrow,.signup input,.signup form,.card .ico{border-radius:0}
+.card,.board,.btn,.ghost{box-shadow:6px 6px 0 #FAFAFA;border:3px solid #FAFAFA}
+.card:nth-child(2) .ico{background:#DFE104}
+a:hover{color:#DFE104}
+.stat{padding:14px 16px}
+@media (max-width:560px){.stat{padding:12px}}

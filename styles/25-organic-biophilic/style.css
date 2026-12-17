@@ -1,0 +1,27 @@
+/* Organic Biophilic · 有机亲生物 — 土绿米色、非对称有机圆角、自然材质联想 */
+
+:root {
+--bg:#F3EFE4;--surface:#FBF8F0;--text:#22301F;--muted:#5F6B57;--line:#DCD6C6;
+--accent:#228B22;--accent2:#8B4513;--onaccent:#FFFFFF;--radius:28px;
+--shadow:0 16px 32px -20px rgba(60,80,50,.42);--border:1px solid #E0DACB;
+--fh:'Fraunces',Georgia,serif;--fb:'Inter',system-ui,sans-serif;--fw:600;--tr:-.015em;
+}
+
+body{background:#F3EFE4}
+.hero h1{font-family:'Fraunces',Georgia,serif;font-weight:600;font-size:clamp(38px,5.6vw,68px);line-height:1.06}
+.hero h1 span{color:#228B22;font-style:italic}
+.card{background:#FBF8F0;border:1px solid #E0DACB;border-radius:28px 28px 28px 6px;box-shadow:0 16px 32px -22px rgba(60,80,50,.5)}
+.card:nth-child(2){border-radius:28px 6px 28px 28px}
+.card:nth-child(3){border-radius:6px 28px 28px 28px}
+.card .ico{background:rgba(34,139,34,.1);color:#228B22;border-radius:50%}
+.btn{background:#228B22;color:#FFF;border:none;border-radius:999px;padding:14px 28px}
+.ghost{background:transparent;border:1px solid #C9C2AE;border-radius:999px;color:#22301F}
+.ghost:hover{border-color:#8B9A80}
+.board{background:#FBF8F0;border:1px solid #E0DACB;border-radius:36px 36px 36px 8px}
+.task{background:#F3EFE4;border:1px solid #E0DACB;border-radius:16px}
+.stat{border-left:2px solid #228B22;padding-left:18px}
+.stats{border-color:#DCD6C6}
+.stat b{color:#228B22}
+.eyebrow{background:rgba(34,139,34,.08);border-color:#CBD8C4;color:#3E6B36}
+.signup form{background:#FBF8F0;border-radius:26px 26px 26px 8px}
+.signup input{background:#F3EFE4;border-color:#DCD6C6;border-radius:14px}

@@ -1,0 +1,28 @@
+/* Claymorphism (Mobile) · 黏土拟态（移动） — 多层柔影堆叠与糖果色弹性 */
+
+:root {
+--bg:#F4F1FA;--surface:#FFFFFF;--text:#332F3A;--muted:#6B7280;--line:#E2E2E6;
+--accent:#7C3AED;--accent2:#DB2777;--onaccent:#FFFFFF;--radius:32px;--shadow:9px 9px 22px #C3CBD6,-9px -9px 22px #FFFFFF;
+--border:1px solid rgba(255,255,255,.22);--fh:-apple-system,'PingFang SC','Inter',system-ui,sans-serif;--fb:-apple-system,'PingFang SC','Inter',system-ui,sans-serif;--fw:600;--tr:-.02em;--gap:24px;
+}
+
+body{background:#F4F1FA}
+.top{background:#FFFFFF;border-bottom:1px solid #E2E2E6}
+.board,.card,.stat,.signup form{background:#FFFFFF;border:1px solid rgba(255,255,255,.22);border-radius:32px;box-shadow:9px 9px 22px #C3CBD6,-9px -9px 22px #FFFFFF}
+.card .ico{background:#7C3AED;color:#FFFFFF;border-radius:32px}
+.eyebrow{background:#FFFFFF;color:#7C3AED;border-radius:32px}
+.btn{background:#7C3AED;color:#FFFFFF;border-radius:32px}
+.ghost{background:#FFFFFF;color:#332F3A;border:1px solid #E2E2E6;border-radius:32px}
+.task{background:#FFFFFF;border-radius:32px}
+.hero h1{font-size:clamp(36px,5.6vw,72px);font-weight:600;letter-spacing:-.02em}
+.stat b{color:#7C3AED}
+.signup input{background:#FFFFFF;color:#332F3A;border-radius:32px}
+body{background:radial-gradient(circle at 18% 12%,#7C3AED40,transparent 42%),radial-gradient(circle at 82% 24%,#DB277738,transparent 40%),#F4F1FA}
+.top,.board,.card,.stat,.signup form{backdrop-filter:blur(20px) saturate(170%);-webkit-backdrop-filter:blur(20px) saturate(170%)}
+.hero h1{text-shadow:-2px 0 #FF0000,2px 0 #00FFFF}
+.card,.btn,.ghost,.task,.board,.stat,.eyebrow,.signup input,.signup form,.card .ico{border-radius:0}
+.top,.board,.card,.stat,.signup form,.btn,.ghost,.task{background:#F4F1FA;box-shadow:9px 9px 22px #C3CBD6,-9px -9px 22px #FFFFFF}
+.card:nth-child(2) .ico{background:#DB2777}
+a:hover{color:#7C3AED}
+.stat{padding:14px 16px}
+@media (max-width:560px){.stat{padding:12px}}

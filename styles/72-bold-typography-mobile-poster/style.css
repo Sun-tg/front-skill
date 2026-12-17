@@ -1,0 +1,23 @@
+/* Bold Typography (Mobile Poster) · 大字海报（移动） — 48–72px 标题、朱红点缀与通栏排版 */
+
+:root {
+--bg:#0A0A0A;--surface:#1A1A1A;--text:#FAFAFA;--muted:#9AA0AE;--line:#262626;
+--accent:#FF3D00;--accent2:#FF3D00;--onaccent:#FFFFFF;--radius:0px;--shadow:0 8px 24px -14px rgba(0,0,0,.25);
+--border:1px solid #262626;--fh:Georgia,'Songti SC','Times New Roman',serif;--fb:Georgia,'Songti SC','Times New Roman',serif;--fw:800;--tr:-.04em;--gap:24px;
+}
+
+body{background:#0A0A0A}
+.top{background:#1A1A1A;border-bottom:1px solid #262626}
+.board,.card,.stat,.signup form{background:#1A1A1A;border:1px solid #262626;border-radius:0px;box-shadow:0 8px 24px -14px rgba(0,0,0,.25)}
+.card .ico{background:#FF3D00;color:#FFFFFF;border-radius:0px}
+.eyebrow{background:#1A1A1A;color:#FF3D00;border-radius:0px}
+.btn{background:#FF3D00;color:#FFFFFF;border-radius:0px}
+.ghost{background:#1A1A1A;color:#FAFAFA;border:1px solid #262626;border-radius:0px}
+.task{background:#1A1A1A;border-radius:0px}
+.hero h1{font-size:clamp(48px,8vw,96px);font-weight:800;letter-spacing:-.04em}
+.stat b{color:#FF3D00}
+.signup input{background:#1A1A1A;color:#FAFAFA;border-radius:0px}
+.card:nth-child(2) .ico{background:#FF3D00}
+a:hover{color:#FF3D00}
+.stat{padding:14px 16px}
+@media (max-width:560px){.stat{padding:12px}}

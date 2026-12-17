@@ -1,0 +1,31 @@
+/* Bento Box Grid · 便当盒栅格 — 不等大圆角块拼合、一块一事、疏密对比 */
+
+:root {
+--bg:#F5F5F7;--surface:#FFFFFF;--text:#1D1D1F;--muted:#6E6E73;--line:#E5E5EA;
+--accent:#0071E3;--accent2:#FF9F0A;--onaccent:#FFFFFF;--radius:24px;
+--shadow:0 4px 20px -10px rgba(0,0,0,.14);--border:none;
+--fh:'Space Grotesk',system-ui,sans-serif;--fb:'Inter',system-ui,sans-serif;--fw:600;--tr:-.03em;--gap:16px;
+}
+
+body{background:#F5F5F7}
+.hero h1{font-size:clamp(38px,5.4vw,66px);line-height:1.03;letter-spacing:-.04em}
+.features{grid-template-columns:1.45fr 1fr;grid-template-rows:auto auto;gap:16px}
+.card{border-radius:24px;background:#FFF;border:none;box-shadow:none;padding:28px}
+.card:nth-child(1){grid-row:span 2;background:linear-gradient(165deg,#EAF2FF 0%,#FFF 70%);display:flex;flex-direction:column;justify-content:space-between;min-height:230px}
+.card:nth-child(2){background:#FFF7E8}
+.card:nth-child(3){background:#F0F0F5}
+.card .ico{background:#0071E3;color:#FFF;border-radius:14px}
+.card:nth-child(2) .ico{background:#FF9F0A}
+.card:nth-child(3) .ico{background:#5E5CE6}
+.card:nth-child(1) h3{font-size:22px}
+.board{background:#FFF;border-radius:28px;box-shadow:0 24px 54px -24px rgba(0,0,0,.2);border:none}
+.task{background:#F5F5F7;border:none;border-radius:16px}
+.stats{border:none;gap:16px}
+.stat{background:#FFF;border-radius:18px;padding:20px;border:none}
+.btn{background:#0071E3;color:#FFF;border:none;border-radius:999px;padding:15px 28px}
+.ghost{background:#FFF;border:1px solid #E5E5EA;border-radius:999px;color:#1D1D1F}
+.eyebrow{background:#FFF;border:none;color:#6E6E73}
+.signup form{background:#FFF;border:none;border-radius:20px;box-shadow:0 12px 30px -18px rgba(0,0,0,.2)}
+.signup input{background:#F5F5F7;border:none;border-radius:14px}
+footer{border-color:#E5E5EA}
+@media (max-width:900px){.features{grid-template-columns:1fr}.card:nth-child(1){grid-row:auto;min-height:0}}

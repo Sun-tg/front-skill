@@ -1,0 +1,33 @@
+/* Memphis Design · 孟菲斯设计 — 几何图形漂浮、黑描边、粉黄青撞色 */
+
+:root {
+--bg:#FFF9F0;--surface:#FFFFFF;--text:#1B1428;--muted:#5C5470;--line:#1B1428;
+--accent:#FF71CE;--accent2:#86CCCA;--onaccent:#1B1428;--radius:12px;
+--shadow:4px 4px 0 #1B1428;--border:2.5px solid #1B1428;
+--fh:'Space Grotesk',system-ui,sans-serif;--fb:'Inter',system-ui,sans-serif;--fw:700;--tr:-.02em;
+}
+
+body{background:#FFF9F0;overflow-x:hidden}
+body::before{content:'';position:fixed;top:8%;right:4%;width:120px;height:120px;border-radius:50%;background:#FFCE5C;border:2.5px solid #1B1428;z-index:0;pointer-events:none}
+body::after{content:'';position:fixed;bottom:12%;left:3%;width:0;height:0;border-left:46px solid transparent;border-right:46px solid transparent;border-bottom:78px solid #86CCCA;z-index:0;pointer-events:none;opacity:.75}
+.top,.hero,.features,.stats,.signup,footer{position:relative;z-index:1}
+.top{background:#FFF9F0;border-bottom:2.5px solid #1B1428}
+.hero h1{font-size:clamp(38px,5.6vw,68px);line-height:1.02}
+.hero h1 span{background:linear-gradient(90deg,#FF71CE,#FFCE5C,#86CCCA);padding:.02em .08em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.card{background:#FFF;border:2.5px solid #1B1428;box-shadow:4px 4px 0 #1B1428}
+.card:nth-child(1){background:#FFE3F4}
+.card:nth-child(2){background:#FFF3C4}
+.card:nth-child(3){background:#DFF4F2}
+.card .ico{background:#FF71CE;color:#1B1428;border:2px solid #1B1428;border-radius:50%}
+.card:nth-child(2) .ico{background:#FFCE5C}
+.card:nth-child(3) .ico{background:#86CCCA}
+.btn{background:#FF71CE;color:#1B1428;border:2.5px solid #1B1428;box-shadow:3px 3px 0 #1B1428;font-weight:700}
+.btn:active{transform:translate(3px,3px);box-shadow:none}
+.ghost{background:#FFFCEF;border:2.5px solid #1B1428;box-shadow:3px 3px 0 #1B1428}
+.board{background:#FFF;border:2.5px solid #1B1428;box-shadow:6px 6px 0 #1B1428}
+.task{border:2px solid #1B1428;border-radius:8px;background:#FFFCEF}
+.stat{border:2.5px solid #1B1428;background:#FFF;box-shadow:3px 3px 0 #1B1428;padding:12px}
+.stats{border:none;gap:14px}
+.eyebrow{background:#FFCE5C;border:2px solid #1B1428;color:#1B1428;font-weight:700}
+.signup form{background:#FFF;border:2.5px solid #1B1428;box-shadow:4px 4px 0 #1B1428}
+.signup input{border:2px solid #1B1428;border-radius:8px}

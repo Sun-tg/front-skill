@@ -1,0 +1,23 @@
+/* Sketch Hand-Drawn (Mobile) · 手绘草图（移动） — 不规则圆角、马克笔红与纸纹 */
+
+:root {
+--bg:#FDFBF7;--surface:#FFFFFF;--text:#2D2D2D;--muted:#6B7280;--line:#E2E2E6;
+--accent:#FF4D4D;--accent2:#2D5DA1;--onaccent:#FFFFFF;--radius:14px;--shadow:6px 6px 0 #2D2D2D;
+--border:1px solid #E2E2E6;--fh:-apple-system,'PingFang SC','Inter',system-ui,sans-serif;--fb:-apple-system,'PingFang SC','Inter',system-ui,sans-serif;--fw:600;--tr:-.02em;--gap:24px;
+}
+
+body{background:#FDFBF7}
+.top{background:#FFFFFF;border-bottom:1px solid #E2E2E6}
+.board,.card,.stat,.signup form{background:#FFFFFF;border:1px solid #E2E2E6;border-radius:14px;box-shadow:6px 6px 0 #2D2D2D}
+.card .ico{background:#FF4D4D;color:#FFFFFF;border-radius:14px}
+.eyebrow{background:#FFFFFF;color:#FF4D4D;border-radius:14px}
+.btn{background:#FF4D4D;color:#FFFFFF;border-radius:14px}
+.ghost{background:#FFFFFF;color:#2D2D2D;border:1px solid #E2E2E6;border-radius:14px}
+.task{background:#FFFFFF;border-radius:14px}
+.hero h1{font-size:clamp(36px,5.6vw,72px);font-weight:600;letter-spacing:-.02em}
+.stat b{color:#FF4D4D}
+.signup input{background:#FFFFFF;color:#2D2D2D;border-radius:14px}
+.card:nth-child(2) .ico{background:#2D5DA1}
+a:hover{color:#FF4D4D}
+.stat{padding:14px 16px}
+@media (max-width:560px){.stat{padding:12px}}

@@ -1,0 +1,27 @@
+/* Storytelling-Driven · 叙事驱动 — 整屏分章、滚动揭示与衬线叙事 */
+
+:root {
+--bg:#FFFFFF;--surface:#FFFFFF;--text:#111111;--muted:#6B7280;--line:#E2E2E6;
+--accent:#0071E3;--accent2:#0071E3;--onaccent:#FFFFFF;--radius:14px;--shadow:0 8px 24px -14px rgba(0,0,0,.25);
+--border:1px solid #E2E2E6;--fh:Georgia,'Songti SC','Times New Roman',serif;--fb:Georgia,'Songti SC','Times New Roman',serif;--fw:600;--tr:-.02em;--gap:24px;
+}
+
+body{background:#FFFFFF}
+.top{background:#FFFFFF;border-bottom:1px solid #E2E2E6}
+.board,.card,.stat,.signup form{background:#FFFFFF;border:1px solid #E2E2E6;border-radius:14px;box-shadow:0 8px 24px -14px rgba(0,0,0,.25)}
+.card .ico{background:#0071E3;color:#FFFFFF;border-radius:14px}
+.eyebrow{background:#FFFFFF;color:#0071E3;border-radius:14px}
+.btn{background:#0071E3;color:#FFFFFF;border-radius:14px}
+.ghost{background:#FFFFFF;color:#111111;border:1px solid #E2E2E6;border-radius:14px}
+.task{background:#FFFFFF;border-radius:14px}
+.hero h1{font-size:clamp(36px,5.6vw,72px);font-weight:600;letter-spacing:-.02em}
+.stat b{color:#0071E3}
+.signup input{background:#FFFFFF;color:#111111;border-radius:14px}
+.hero{min-height:100vh}
+.hero h1{font-family:Georgia,'Songti SC',serif}
+.features{margin-top:8rem}
+.card{border-top:1px solid #E2E2E6}
+.card:nth-child(2) .ico{background:#0071E3}
+a:hover{color:#0071E3}
+.stat{padding:14px 16px}
+@media (max-width:560px){.stat{padding:12px}}

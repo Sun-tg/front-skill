@@ -1,0 +1,29 @@
+/* Parallax Storytelling · 视差叙事 — 分层景深、滚动推进的章节式叙事 */
+
+:root {
+--bg:#0E1420;--surface:rgba(255,255,255,.05);--text:#F0F3F8;--muted:#9AA6BC;--line:rgba(255,255,255,.12);
+--accent:#6EA8FF;--accent2:#FFB86E;--onaccent:#08111E;--radius:18px;
+--shadow:0 30px 60px -30px rgba(0,0,0,.7);--border:1px solid rgba(255,255,255,.1);
+--fh:'Fraunces',Georgia,serif;--fb:'Inter',system-ui,sans-serif;--fw:600;--tr:-.02em;
+}
+
+body{background:linear-gradient(180deg,#0A1120,#0E1420 40%,#131A28)}
+body::before{content:'';position:fixed;inset:0;z-index:0;background:radial-gradient(ellipse 60% 40% at 50% 0%,#1E3A6B66,transparent 70%),radial-gradient(ellipse 50% 30% at 20% 80%,#FFB86E14,transparent 70%);pointer-events:none}
+.top,.hero,.features,.stats,.signup,footer{position:relative;z-index:1}
+.top{background:rgba(10,17,32,.6);backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.08)}
+.hero{padding:110px 0 70px}
+.hero h1{font-family:'Fraunces',Georgia,serif;font-weight:600;font-size:clamp(38px,5.8vw,72px);line-height:1.04}
+.hero h1 span{color:#FFB86E;font-style:italic}
+.hero .lede{font-size:17px;line-height:1.72;max-width:29em}
+.eyebrow{border-color:rgba(110,168,255,.35);color:#6EA8FF}
+.card{background:rgba(255,255,255,.045);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.1)}
+.card .ico{background:linear-gradient(150deg,#6EA8FF,#3B6BD6);color:#08111E}
+.btn{background:#6EA8FF;color:#08111E;border:none}
+.ghost{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.2);color:#F0F3F8}
+.board{background:linear-gradient(180deg,rgba(255,255,255,.08),rgba(255,255,255,.03));border:1px solid rgba(255,255,255,.12);box-shadow:0 40px 80px -40px #000}
+.task{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1)}
+.stat{border-left:1px solid rgba(255,255,255,.12);padding-left:18px}
+.stat:first-child{border-left:none;padding-left:0}
+.stat b{color:#FFB86E}
+.signup form{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12)}
+.signup input{background:rgba(255,255,255,.04);border-color:rgba(255,255,255,.12);color:#F0F3F8}

@@ -1,0 +1,32 @@
+/* Fluent 2 · Fluent 2 — 亚克力材质、细边框层次、微软式中性色阶 */
+
+:root {
+--bg:#F3F2F1;--surface:#FFFFFF;--text:#201F1E;--muted:#605E5C;--line:#E1DFDD;
+--accent:#0F6CBD;--accent2:#8764B8;--onaccent:#FFFFFF;--radius:8px;
+--shadow:0 2px 4px rgba(0,0,0,.08),0 0 2px rgba(0,0,0,.06);--border:1px solid #E1DFDD;
+--fh:'IBM Plex Sans',system-ui,sans-serif;--fb:'IBM Plex Sans',system-ui,sans-serif;
+--fw:600;--tr:-.01em;
+}
+
+body{background:#F3F2F1}
+.top{background:rgba(255,255,255,.85);backdrop-filter:blur(20px) saturate(180%);border-bottom:1px solid #E1DFDD;padding:10px 28px}
+.top nav a{font-size:13.5px;color:#605E5C}
+.hero{padding:64px 0 48px}
+.hero h1{font-size:clamp(32px,4.4vw,54px);line-height:1.12;font-weight:600}
+.hero h1 span{color:#0F6CBD}
+.hero .lede{font-size:15.5px;max-width:32em}
+.card{background:#FFF;border:1px solid #E1DFDD;border-radius:8px;box-shadow:0 2px 4px rgba(0,0,0,.06)}
+.card:hover{box-shadow:0 4px 10px rgba(0,0,0,.1)}
+.card .ico{background:#EFF6FC;color:#0F6CBD;border-radius:6px}
+.btn{background:#0F6CBD;color:#FFF;border:1px solid #0F6CBD;border-radius:4px;font-weight:600}
+.btn:hover{background:#0C5A9E;filter:none}
+.ghost{background:#FFF;border:1px solid #D1D1D1;border-radius:4px;color:#201F1E}
+.ghost:hover{border-color:#0F6CBD;color:#0F6CBD}
+.board{background:#FFF;border:1px solid #E1DFDD;border-radius:8px;box-shadow:0 8px 16px rgba(0,0,0,.08)}
+.task{background:#FAF9F8;border:1px solid #EDEBE9;border-radius:4px}
+.stat{border-left:none;padding-left:0;border-top:2px solid #0F6CBD;padding-top:12px}
+.stats{border-color:#E1DFDD;gap:22px}
+.stat b{color:#0F6CBD}
+.eyebrow{background:#EFF6FC;border:none;color:#0F6CBD;border-radius:4px}
+.signup form{background:#FFF;border:1px solid #E1DFDD;border-radius:6px;padding:6px}
+.signup input{background:#FAF9F8;border:1px solid #D1D1D1;border-radius:3px}

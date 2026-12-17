@@ -1,0 +1,27 @@
+/* Modern Dark (Cinema Mobile) · 现代暗色（电影感移动） — 深黑底、靛蓝辉光与弹性动效 */
+
+:root {
+--bg:#020203;--surface:#0A0A0C;--text:#EDEDEF;--muted:#9AA0AE;--line:rgba(255,255,255,.14);
+--accent:#5E6AD2;--accent2:#5E6AD2;--onaccent:#FFFFFF;--radius:16px;--shadow:0 20px 50px -18px rgba(0,0,0,.5);
+--border:1px solid rgba(255,255,255,.22);--fh:-apple-system,'PingFang SC','Inter',system-ui,sans-serif;--fb:-apple-system,'PingFang SC','Inter',system-ui,sans-serif;--fw:600;--tr:-.02em;--gap:24px;
+}
+
+body{background:#020203}
+.top{background:#0A0A0C;border-bottom:1px solid rgba(255,255,255,.14)}
+.board,.card,.stat,.signup form{background:#0A0A0C;border:1px solid rgba(255,255,255,.22);border-radius:16px;box-shadow:0 20px 50px -18px rgba(0,0,0,.5)}
+.card .ico{background:#5E6AD2;color:#FFFFFF;border-radius:16px}
+.eyebrow{background:#0A0A0C;color:#5E6AD2;border-radius:16px}
+.btn{background:#5E6AD2;color:#FFFFFF;border-radius:16px}
+.ghost{background:#0A0A0C;color:#EDEDEF;border:1px solid rgba(255,255,255,.14);border-radius:16px}
+.task{background:#0A0A0C;border-radius:16px}
+.hero h1{font-size:clamp(36px,5.6vw,72px);font-weight:600;letter-spacing:-.02em}
+.stat b{color:#5E6AD2}
+.signup input{background:#0A0A0C;color:#EDEDEF;border-radius:16px}
+body{background:radial-gradient(circle at 18% 12%,#5E6AD240,transparent 42%),radial-gradient(circle at 82% 24%,#5E6AD238,transparent 40%),#020203}
+.top,.board,.card,.stat,.signup form{backdrop-filter:blur(20px) saturate(170%);-webkit-backdrop-filter:blur(20px) saturate(170%)}
+.btn{box-shadow:0 0 26px #5E6AD266}
+.hero h1{text-shadow:0 0 30px #5E6AD280,-2px 0 #FF0000,2px 0 #00FFFF}
+.card:nth-child(2) .ico{background:#5E6AD2}
+a:hover{color:#5E6AD2}
+.stat{padding:14px 16px}
+@media (max-width:560px){.stat{padding:12px}}

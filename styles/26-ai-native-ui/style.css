@@ -1,0 +1,25 @@
+/* AI-Native UI · AI 原生界面 — 对话式入口、渐进披露、单点紫色与生成态 */
+
+:root {
+--bg:#F7F7F9;--surface:#FFFFFF;--text:#16161A;--muted:#71717A;--line:#E7E7EC;
+--accent:#6366F1;--accent2:#10B981;--onaccent:#FFFFFF;--radius:16px;
+--shadow:0 10px 26px -14px rgba(99,102,241,.3);--border:1px solid #EBEBF0;
+--fh:'Inter',system-ui,sans-serif;--fb:'Inter',system-ui,sans-serif;--fw:600;--tr:-.025em;
+}
+
+body{background:#F7F7F9}
+.hero{padding-bottom:56px}
+.hero h1{font-size:clamp(36px,5.2vw,62px);line-height:1.06}
+.eyebrow{background:#EEF0FF;border:1px solid #DFE2FF;color:#4F46E5}
+.card{background:#FFF;border:1px solid #EBEBF0;box-shadow:0 10px 26px -18px rgba(99,102,241,.36)}
+.card .ico{background:#F0F1FF;color:#6366F1;border-radius:12px}
+.btn{background:#6366F1;color:#FFF;border:none;box-shadow:0 10px 24px -10px rgba(99,102,241,.7)}
+.ghost{background:#FFF;border:1px solid #E4E4EC;color:#16161A}
+.board{background:#FFF;border:1px solid #EBEBF0;border-radius:20px;box-shadow:0 24px 56px -28px rgba(99,102,241,.4);position:relative}
+.board::before{content:'正在生成建议…';position:absolute;top:-12px;left:22px;background:#6366F1;color:#FFF;font-size:11px;padding:4px 11px;border-radius:999px;letter-spacing:.02em;box-shadow:0 6px 16px -6px rgba(99,102,241,.7)}
+.task{background:#FAFAFE;border:1px solid #EFEFF7;border-radius:12px}
+.task:nth-child(3){border-style:dashed;border-color:#C7C9FF;background:#F6F6FF}
+.stat b{color:#6366F1}
+.stats{border-color:#E7E7EC}
+.signup form{background:#FFF;border:1px solid #EBEBF0;border-radius:18px}
+.signup input{background:#FAFAFE;border-color:#EFEFF7}

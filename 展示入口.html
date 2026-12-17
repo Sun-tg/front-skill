@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="auto">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>89 种设计风格示例 · 对比索引</title>
+<meta name="description" content="同一个产品、同一组文案、同一套构件，89 种视觉语言的同内容对比索引。">
+<link rel="stylesheet" href="assets/index.css?v=6">
+</head>
+<body>
+<a class="skip" href="#grid">跳到风格列表</a>
+
+<header class="head">
+  <div class="head-top">
+    <div class="head-text">
+      <h1>89 种设计风格 · 同内容对比</h1>
+      <p class="sub">同一个产品、同一组文案、同一套构件，只改变视觉语言。点击卡片打开完整页面，勾选两张以上可并排对比。</p>
+    </div>
+    <button id="themeBtn" class="icon-btn" type="button" aria-label="切换配色模式" title="跟随系统">
+      <svg class="ic ic-auto" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor" stroke="none"/></svg>
+      <svg class="ic ic-light" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"/></svg>
+      <svg class="ic ic-dark" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+    </button>
+  </div>
+
+  <div class="tools">
+    <div class="search-wrap">
+      <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      <input id="q" type="search" placeholder="搜索风格名、编号、关键词…" aria-label="搜索风格" autocomplete="off">
+    </div>
+    <div class="tool-right">
+      <label class="sort-label" for="sort">排序
+        <select id="sort">
+          <option value="no">编号正序</option>
+          <option value="no-desc">编号倒序</option>
+          <option value="name">名称 A–Z</option>
+          <option value="complexity">复杂度从低到高</option>
+        </select>
+      </label>
+      <span id="count" class="count">89 种风格</span>
+    </div>
+  </div>
+
+  <nav id="tabs" class="tabs" aria-label="按类型筛选"></nav>
+</header>
+
+<main id="grid" class="grid"></main>
+<p id="empty" class="empty" hidden>没有匹配的风格，换一个关键词或清除筛选。</p>
+
+<footer class="foot">
+  <span>数据源：skill_assets（SKILL.md 与 data/style.csv）· 89 条（active 51 / supplemental 29 / deprecated 9）</span>
+  <span>内容为虚构产品 Lumen，非真实业务</span>
+</footer>
+
+<div id="compareBar" class="compare-bar" hidden>
+  <span id="compareInfo" class="compare-info"></span>
+  <div class="compare-btns">
+    <button id="compareOpen" class="btn primary" type="button">开始对比</button>
+    <button id="compareClear" class="btn" type="button">清空</button>
+  </div>
+</div>
+
+<div id="scrim" class="scrim" hidden></div>
+
+<aside id="drawer" class="drawer" hidden role="dialog" aria-modal="true" aria-labelledby="drawerTitle">
+  <div id="drawerBody" class="drawer-body"></div>
+</aside>
+
+<section id="compare" class="compare" hidden aria-label="风格并排对比">
+  <div class="compare-head">
+    <h2>并排对比</h2>
+    <div class="compare-actions">
+      <span id="compareCount" class="count"></span>
+      <button id="compareClose" class="btn" type="button">退出对比</button>
+    </div>
+  </div>
+  <div id="compareGrid" class="compare-grid"></div>
+</section>
+
+<button id="toTop" class="to-top" type="button" hidden aria-label="回到顶部">
+  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5"/><path d="M5 12l7-7 7 7"/></svg>
+</button>
+
+<script src="assets/data.js?v=6"></script>
+<script src="assets/index.js?v=6"></script>
+</body>
+</html>

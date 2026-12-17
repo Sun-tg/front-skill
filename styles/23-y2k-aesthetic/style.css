@@ -1,0 +1,22 @@
+/* Y2K Aesthetic · 千禧年美学 — 银灰镀铬、荧光粉青、斜体与高光扫过 */
+
+:root {
+--bg:#D5D8E4;--surface:rgba(255,255,255,.6);--text:#1A1033;--muted:#5B4A75;--line:#FFFFFF;
+--accent:#FF69B4;--accent2:#00FFFF;--onaccent:#FFFFFF;--radius:18px;
+--shadow:0 10px 26px rgba(90,70,140,.32);--border:1px solid #FFFFFF;
+--fh:'Trebuchet MS',Verdana,sans-serif;--fb:'Trebuchet MS',Verdana,sans-serif;--fw:700;--tr:.005em;
+}
+
+body{background:linear-gradient(155deg,#E2E5F0,#C5C8DA 46%,#DCD6E8)}
+.top{background:linear-gradient(180deg,rgba(255,255,255,.9),rgba(255,255,255,.45));backdrop-filter:blur(8px);border-bottom:1px solid #FFF;box-shadow:0 4px 18px rgba(90,70,140,.16)}
+.hero h1{font-style:italic;background:linear-gradient(100deg,#FF69B4,#9400D3 48%,#00C8FF);-webkit-background-clip:text;background-clip:text;color:transparent;line-height:1.04}
+.card,.board,.stat,.signup form{background:linear-gradient(160deg,rgba(255,255,255,.88),rgba(255,255,255,.42));border:1px solid #FFF;box-shadow:inset 0 1px 0 #FFF,0 12px 28px rgba(90,70,140,.26);backdrop-filter:blur(6px)}
+.card .ico{background:linear-gradient(180deg,#7BE8FF,#00B8D9);color:#00303A;border-radius:10px;box-shadow:inset 0 1px 0 #FFF}
+.btn{background:linear-gradient(180deg,#FF9BD0,#FF69B4 55%,#D6339B);color:#FFF;border:1px solid #FFF;border-radius:999px;box-shadow:inset 0 1px 0 rgba(255,255,255,.85),0 8px 20px rgba(214,51,155,.5)}
+.ghost{background:rgba(255,255,255,.72);border:1px solid #FFF;border-radius:999px;color:#1A1033}
+.task{background:rgba(255,255,255,.75);border:1px solid #FFF;border-radius:12px}
+.stat b{background:linear-gradient(100deg,#FF69B4,#9400D3);-webkit-background-clip:text;background-clip:text;color:transparent}
+.eyebrow{background:linear-gradient(90deg,#FF69B4,#00FFFF);color:#1A1033;border:none;font-weight:700}
+.stats{border-color:rgba(255,255,255,.8)}
+.stat{padding:14px 16px}
+@media (max-width:560px){.stat{padding:12px}}

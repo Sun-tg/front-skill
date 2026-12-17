@@ -1,0 +1,26 @@
+/* Gradient Mesh / Aurora Evolved · 网格渐变与极光进阶 — 多色网格融合、流动色变与虹彩 */
+
+:root {
+--bg:#0A0A0F;--surface:#1C1C21;--text:#F2F2F7;--muted:#9AA0AE;--line:rgba(255,255,255,.14);
+--accent:#00FFFF;--accent2:#FF00FF;--onaccent:#0A0A0A;--radius:14px;--shadow:0 8px 24px -14px rgba(0,0,0,.25);
+--border:1px solid rgba(255,255,255,.14);--fh:-apple-system,'PingFang SC','Inter',system-ui,sans-serif;--fb:-apple-system,'PingFang SC','Inter',system-ui,sans-serif;--fw:600;--tr:-.02em;--gap:24px;
+}
+
+body{background:#0A0A0F}
+.top{background:#1C1C21;border-bottom:1px solid rgba(255,255,255,.14)}
+.board,.card,.stat,.signup form{background:#1C1C21;border:1px solid rgba(255,255,255,.14);border-radius:14px;box-shadow:0 8px 24px -14px rgba(0,0,0,.25)}
+.card .ico{background:#00FFFF;color:#0A0A0A;border-radius:14px}
+.eyebrow{background:#1C1C21;color:#00FFFF;border-radius:14px}
+.btn{background:#00FFFF;color:#0A0A0A;border-radius:14px}
+.ghost{background:#1C1C21;color:#F2F2F7;border:1px solid rgba(255,255,255,.14);border-radius:14px}
+.task{background:#1C1C21;border-radius:14px}
+.hero h1{font-size:clamp(36px,5.6vw,72px);font-weight:600;letter-spacing:-.02em}
+.stat b{color:#00FFFF}
+.signup input{background:#1C1C21;color:#F2F2F7;border-radius:14px}
+body{background:radial-gradient(circle at 18% 12%,#00FFFF40,transparent 42%),radial-gradient(circle at 82% 24%,#FF00FF38,transparent 40%),#0A0A0F}
+.btn{box-shadow:0 0 26px #00FFFF66}
+.hero h1{text-shadow:0 0 30px #00FFFF80}
+.card:nth-child(2) .ico{background:#FF00FF}
+a:hover{color:#00FFFF}
+.stat{padding:14px 16px}
+@media (max-width:560px){.stat{padding:12px}}

@@ -1,0 +1,22 @@
+/* Spatial UI (VisionOS) · 空间界面 — 磨砂玻璃面板、32px 圆角、深度与光线层次 */
+
+:root {
+--bg:#DDE4EE;--surface:rgba(255,255,255,.66);--text:#1C2430;--muted:#5F6B7C;--line:rgba(255,255,255,.7);
+--accent:#007AFF;--accent2:#AF52DE;--onaccent:#FFFFFF;--radius:32px;
+--shadow:0 30px 70px -30px rgba(50,70,100,.45);--border:1px solid rgba(255,255,255,.75);
+--fh:'Inter',system-ui,sans-serif;--fb:'Inter',system-ui,sans-serif;--fw:600;--tr:-.03em;
+}
+
+body{background:radial-gradient(circle at 30% 10%,#FFFFFF 0%,#DCE5F2 45%,#C9D4E6 100%)}
+.top{background:rgba(255,255,255,.55);backdrop-filter:blur(28px) saturate(180%);border-bottom:1px solid rgba(255,255,255,.7)}
+.hero h1{font-size:clamp(38px,5.4vw,64px);line-height:1.06;letter-spacing:-.04em}
+.card,.board,.stat,.signup form{background:rgba(255,255,255,.6);backdrop-filter:blur(30px) saturate(180%);-webkit-backdrop-filter:blur(30px) saturate(180%);border:1px solid rgba(255,255,255,.8);box-shadow:0 30px 60px -32px rgba(50,70,100,.5),inset 0 1px 0 rgba(255,255,255,.9)}
+.card:hover{background:rgba(255,255,255,.75);transform:translateY(-4px)}
+.card .ico{background:rgba(0,122,255,.12);color:#007AFF;border-radius:14px}
+.btn{background:rgba(255,255,255,.9);color:#007AFF;border:none;box-shadow:0 14px 30px -14px rgba(0,90,200,.5),inset 0 1px 0 #FFF}
+.ghost{background:rgba(255,255,255,.45);border:1px solid rgba(255,255,255,.85);color:#1C2430}
+.task{background:rgba(255,255,255,.55);border:1px solid rgba(255,255,255,.7);border-radius:18px}
+.stat b{color:#007AFF}
+.signup input{background:rgba(255,255,255,.65);border-color:rgba(255,255,255,.9)}
+.stat{padding:14px 16px}
+@media (max-width:560px){.stat{padding:12px}}

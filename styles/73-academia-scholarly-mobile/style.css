@@ -1,0 +1,26 @@
+/* Academia (Scholarly Mobile) · 学院派（移动） — 桃花心木、羊皮纸与黄铜衬线 */
+
+:root {
+--bg:#1C1714;--surface:#251E19;--text:#E8DFD4;--muted:#9AA0AE;--line:#4A3F35;
+--accent:#C9A962;--accent2:#8B2635;--onaccent:#0A0A0A;--radius:4px;--shadow:0 8px 24px -14px rgba(0,0,0,.25);
+--border:1px solid #4A3F35;--fh:Georgia,'Songti SC','Times New Roman',serif;--fb:Georgia,'Songti SC','Times New Roman',serif;--fw:600;--tr:-.02em;--gap:24px;
+}
+
+body{background:#1C1714}
+.top{background:#251E19;border-bottom:1px solid #4A3F35}
+.board,.card,.stat,.signup form{background:#251E19;border:1px solid #4A3F35;border-radius:4px;box-shadow:0 8px 24px -14px rgba(0,0,0,.25)}
+.card .ico{background:#C9A962;color:#0A0A0A;border-radius:4px}
+.eyebrow{background:#251E19;color:#C9A962;border-radius:4px}
+.btn{background:#C9A962;color:#0A0A0A;border-radius:4px}
+.ghost{background:#251E19;color:#E8DFD4;border:1px solid #4A3F35;border-radius:4px}
+.task{background:#251E19;border-radius:4px}
+.hero h1{font-size:clamp(36px,5.6vw,72px);font-weight:600;letter-spacing:-.02em}
+.stat b{color:#C9A962}
+.signup input{background:#251E19;color:#E8DFD4;border-radius:4px}
+body{background:radial-gradient(circle at 18% 12%,#C9A96240,transparent 42%),radial-gradient(circle at 82% 24%,#8B263538,transparent 40%),#1C1714}
+.btn{box-shadow:0 0 26px #C9A96266}
+.hero h1{text-shadow:0 0 30px #C9A96280}
+.card:nth-child(2) .ico{background:#8B2635}
+a:hover{color:#C9A962}
+.stat{padding:14px 16px}
+@media (max-width:560px){.stat{padding:12px}}

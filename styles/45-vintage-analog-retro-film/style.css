@@ -1,0 +1,36 @@
+/* Vintage Analog / Retro Film · 复古模拟 / 胶片 — 奶油褪色、暖棕调、颗粒与齿孔质感 */
+
+:root {
+--bg:#F2E4CB;--surface:#FAF0DC;--text:#3A2A1C;--muted:#7A6450;--line:#C9AE8C;
+--accent:#4A7B7C;--accent2:#C25B4E;--onaccent:#FAF0DC;--radius:4px;
+--shadow:0 10px 24px -16px rgba(90,60,30,.6);--border:1px solid #C9AE8C;
+--fh:'Fraunces',Georgia,serif;--fb:'Georgia',serif;--fw:600;--tr:0;--wrap:1060px;
+}
+
+body{background:#F2E4CB;background-image:radial-gradient(circle at 20% 30%,#E8D3B0 0%,transparent 60%),radial-gradient(circle at 80% 70%,#EBD8B6 0%,transparent 55%)}
+body::after{content:'';position:fixed;inset:0;z-index:60;pointer-events:none;opacity:.35;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='120' height='120' filter='url(%23n)' opacity='.5'/%3E%3C/svg%3E")}
+.top,.hero,.features,.stats,.signup,footer{position:relative;z-index:1}
+.top{background:rgba(242,228,203,.9);border-bottom:1px solid #C9AE8C}
+.top .brand{font-family:'Fraunces',serif;font-size:20px;color:#3A2A1C}
+.top nav a{font-family:'Georgia',serif;font-size:13px;color:#6B5540;letter-spacing:.04em}
+.hero{padding:80px 0 56px}
+.hero h1{font-family:'Fraunces',serif;font-weight:600;font-size:clamp(36px,5.4vw,66px);line-height:1.06;color:#33241A}
+.hero h1 span{color:#4A7B7C;font-style:italic}
+.hero .lede{font-family:'Georgia',serif;font-size:16.5px;line-height:1.8;color:#5C4A38;max-width:30em}
+.eyebrow{background:#E6D2B2;border:1px solid #C9AE8C;color:#8A5A3A;letter-spacing:.18em;font-size:10.5px;border-radius:2px}
+.card{background:#FAF0DC;border:1px solid #C9AE8C;border-radius:4px;box-shadow:0 12px 26px -18px rgba(90,60,30,.7);position:relative}
+.card::after{content:'';position:absolute;inset:6px;border:1px solid rgba(201,174,140,.5);border-radius:2px;pointer-events:none}
+.card .ico{background:#4A7B7C;color:#FAF0DC;border-radius:50%}
+.card h3{font-family:'Fraunces',serif;font-weight:600}
+.card p{font-family:'Georgia',serif;font-size:13.5px;line-height:1.75;color:#5C4A38}
+.btn{background:#4A7B7C;color:#FAF0DC;border:none;border-radius:3px;font-family:'Georgia',serif;letter-spacing:.06em}
+.ghost{background:transparent;border:1px solid #8A6A4A;color:#3A2A1C;border-radius:3px;font-family:'Georgia',serif}
+.board{background:#FAF0DC;border:1px solid #C9AE8C;border-radius:4px;box-shadow:0 20px 40px -26px rgba(90,60,30,.8)}
+.task{background:rgba(255,255,255,.35);border:1px solid #D9BE9C;border-radius:2px;font-family:'Georgia',serif}
+.stat{border-left:1px solid #C9AE8C;padding-left:16px}
+.stat:first-child{border-left:none;padding-left:0}
+.stat b{font-family:'Fraunces',serif;color:#4A7B7C;font-size:32px}
+.stats{border-color:#C9AE8C}
+.signup form{background:#FAF0DC;border:1px solid #C9AE8C;border-radius:3px}
+.signup input{background:#F2E4CB;border:1px solid #D9BE9C;border-radius:2px;font-family:'Georgia',serif;color:#3A2A1C}
+footer{border-color:#C9AE8C;font-family:'Georgia',serif;color:#6B5540}

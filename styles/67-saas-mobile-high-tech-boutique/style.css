@@ -1,0 +1,25 @@
+/* SaaS Mobile (High-Tech Boutique) · SaaS 移动（高科技精品） — 电光蓝渐变按钮与玻璃卡片 */
+
+:root {
+--bg:#FAFAFA;--surface:#FFFFFF;--text:#0F172A;--muted:#6B7280;--line:#E2E8F0;
+--accent:#0052FF;--accent2:#4D7CFF;--onaccent:#FFFFFF;--radius:16px;--shadow:0 20px 50px -18px rgba(0,0,0,.5);
+--border:1px solid rgba(255,255,255,.22);--fh:-apple-system,'PingFang SC','Inter',system-ui,sans-serif;--fb:-apple-system,'PingFang SC','Inter',system-ui,sans-serif;--fw:600;--tr:-.02em;--gap:24px;
+}
+
+body{background:#FAFAFA}
+.top{background:#FFFFFF;border-bottom:1px solid #E2E8F0}
+.board,.card,.stat,.signup form{background:#FFFFFF;border:1px solid rgba(255,255,255,.22);border-radius:16px;box-shadow:0 20px 50px -18px rgba(0,0,0,.5)}
+.card .ico{background:#0052FF;color:#FFFFFF;border-radius:16px}
+.eyebrow{background:#FFFFFF;color:#0052FF;border-radius:16px}
+.btn{background:#0052FF;color:#FFFFFF;border-radius:16px}
+.ghost{background:#FFFFFF;color:#0F172A;border:1px solid #E2E8F0;border-radius:16px}
+.task{background:#FFFFFF;border-radius:16px}
+.hero h1{font-size:clamp(36px,5.6vw,72px);font-weight:600;letter-spacing:-.02em}
+.stat b{color:#0052FF}
+.signup input{background:#FFFFFF;color:#0F172A;border-radius:16px}
+body{background:radial-gradient(circle at 18% 12%,#0052FF40,transparent 42%),radial-gradient(circle at 82% 24%,#4D7CFF38,transparent 40%),#FAFAFA}
+.top,.board,.card,.stat,.signup form{backdrop-filter:blur(20px) saturate(170%);-webkit-backdrop-filter:blur(20px) saturate(170%)}
+.card:nth-child(2) .ico{background:#4D7CFF}
+a:hover{color:#0052FF}
+.stat{padding:14px 16px}
+@media (max-width:560px){.stat{padding:12px}}

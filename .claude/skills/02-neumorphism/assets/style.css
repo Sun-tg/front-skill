@@ -1,0 +1,25 @@
+/* Neumorphism · 新拟态 — 同色系基底、双向柔光投影、凸起与内凹 */
+
+:root {
+--bg:#E6EBF2;--surface:#E6EBF2;--text:#2C3440;--muted:#78838F;--line:#D5DCE5;
+--accent:#3E7BFA;--accent2:#8B6CF6;--onaccent:#FFFFFF;--radius:20px;
+--shadow:9px 9px 22px #C3CBD6, -9px -9px 22px #FFFFFF;--border:none;
+--fh:'Arial Rounded MT Bold','Nunito',system-ui,sans-serif;--fb:'Arial Rounded MT Bold','Nunito',system-ui,sans-serif;--fw:700;--tr:-.01em;
+}
+
+body{background:#E6EBF2}
+.top,.board,.card,.signup form,.stat{background:#E6EBF2;border:none;box-shadow:9px 9px 22px #C3CBD6,-9px -9px 22px #FFFFFF}
+.top{box-shadow:0 6px 16px rgba(195,203,214,.5)}
+.card{padding:28px 24px}
+.card:hover{box-shadow:6px 6px 15px #C3CBD6,-6px -6px 15px #FFFFFF}
+.card .ico{background:#E6EBF2;color:#3E7BFA;box-shadow:5px 5px 12px #C3CBD6,-5px -5px 12px #FFFFFF;border-radius:14px}
+.eyebrow{background:#E6EBF2;border:none;box-shadow:3px 3px 8px #C3CBD6,-3px -3px 8px #FFFFFF}
+.btn{background:#E6EBF2;color:#3E7BFA;border:none;box-shadow:6px 6px 14px #C3CBD6,-6px -6px 14px #FFFFFF}
+.btn:hover{box-shadow:inset 5px 5px 12px #C3CBD6,inset -5px -5px 12px #FFFFFF;filter:none}
+.ghost{background:#E6EBF2;border:none;box-shadow:4px 4px 10px #C3CBD6,-4px -4px 10px #FFFFFF;color:#2C3440}
+.task{background:#E6EBF2;border:none;box-shadow:inset 3px 3px 7px #C3CBD6,inset -3px -3px 7px #FFFFFF}
+.board{border:none}
+.signup input{background:#E6EBF2;border:none;box-shadow:inset 4px 4px 9px #C3CBD6,inset -4px -4px 9px #FFFFFF}
+.hero h1{letter-spacing:-.02em}
+.stat{padding:14px 16px}
+@media (max-width:560px){.stat{padding:12px}}

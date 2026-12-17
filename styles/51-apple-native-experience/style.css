@@ -1,0 +1,37 @@
+/* Apple Native Experience · Apple 原生体验 — 系统字体、分组列表、半透明材质与安全区 */
+
+:root {
+--bg:#F2F2F7;--surface:#FFFFFF;--text:#000000;--muted:#8E8E93;--line:#C6C6C8;
+--accent:#007AFF;--accent2:#34C759;--onaccent:#FFFFFF;--radius:20px;
+--shadow:0 1px 1px rgba(0,0,0,.04),0 8px 24px -14px rgba(0,0,0,.18);--border:1px solid rgba(198,198,200,.5);
+--fh:-apple-system,'SF Pro Display','PingFang SC',system-ui,sans-serif;
+--fb:-apple-system,'SF Pro Text','PingFang SC',system-ui,sans-serif;--fw:600;--tr:-.022em;
+}
+
+body{background:#F2F2F7;-webkit-font-smoothing:antialiased}
+.top{background:rgba(242,242,247,.82);backdrop-filter:blur(20px) saturate(180%);border-bottom:1px solid rgba(198,198,200,.5);padding:12px 28px}
+.top nav a{font-size:14px;color:#000;letter-spacing:-.01em}
+.hero{padding:72px 0 50px}
+.hero h1{font-size:clamp(36px,5.4vw,64px);line-height:1.05;letter-spacing:-.03em;font-weight:700}
+.hero .lede{font-size:17px;line-height:1.5;letter-spacing:-.01em;max-width:26em}
+.eyebrow{background:rgba(118,118,128,.12);border:none;color:#3C3C43;font-size:12px;letter-spacing:.02em;text-transform:none;border-radius:999px}
+.card{background:#FFF;border:none;border-radius:20px;box-shadow:0 1px 1px rgba(0,0,0,.03),0 10px 26px -18px rgba(0,0,0,.2)}
+.card .ico{background:#007AFF;color:#FFF;border-radius:10px}
+.card:nth-child(2) .ico{background:#34C759}
+.card:nth-child(3) .ico{background:#FF9500}
+.card h3{font-size:17px;letter-spacing:-.02em}
+.card p{font-size:14px;line-height:1.5;letter-spacing:-.01em}
+.btn{background:#007AFF;color:#FFF;border:none;border-radius:999px;padding:14px 28px;font-size:16px;font-weight:600;letter-spacing:-.01em}
+.ghost{background:rgba(118,118,128,.12);border:none;color:#007AFF;border-radius:999px;padding:14px 28px;font-size:16px;font-weight:600}
+.board{background:#FFF;border:none;border-radius:22px;box-shadow:0 1px 1px rgba(0,0,0,.04),0 20px 44px -28px rgba(0,0,0,.25);padding:0;overflow:hidden}
+.board-head{padding:16px 20px;margin:0;border-bottom:1px solid rgba(198,198,200,.5);font-size:13px;letter-spacing:-.01em;text-transform:none;color:#000}
+.cols{padding:16px}
+.task{background:#F2F2F7;border:none;border-radius:12px;font-size:13px;letter-spacing:-.01em}
+.stat{background:#FFF;border:none;border-radius:16px;padding:16px;box-shadow:0 1px 2px rgba(0,0,0,.05)}
+.stats{border:none;gap:12px}
+.stat b{font-size:28px;letter-spacing:-.02em;color:#000}
+.stat span{font-size:12px;color:#8E8E93;letter-spacing:-.01em}
+.signup form{background:#FFF;border:none;border-radius:18px;box-shadow:0 8px 24px -18px rgba(0,0,0,.25);padding:6px}
+.signup input{background:#F2F2F7;border:none;border-radius:14px;font-size:15px;letter-spacing:-.01em}
+.signup .btn{font-size:15px;padding:12px 22px}
+footer{background:rgba(242,242,247,.9);border-top:1px solid rgba(198,198,200,.5);font-size:12px;letter-spacing:-.01em}

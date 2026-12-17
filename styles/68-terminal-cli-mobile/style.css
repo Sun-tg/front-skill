@@ -1,0 +1,25 @@
+/* Terminal CLI (Mobile) · 终端命令行（移动） — 矩阵绿等宽字、光标闪烁与扫描线 */
+
+:root {
+--bg:#050505;--surface:#1A3D1A;--text:#33FF00;--muted:#9AA0AE;--line:#33FF00;
+--accent:#33FF00;--accent2:#FFB000;--onaccent:#0A0A0A;--radius:0px;--shadow:0 8px 24px -14px rgba(0,0,0,.25);
+--border:3px solid #33FF00;--fh:'JetBrains Mono','SF Mono',ui-monospace,monospace;--fb:'JetBrains Mono','SF Mono',ui-monospace,monospace;--fw:600;--tr:-.02em;--gap:24px;
+}
+
+body{background:#050505}
+.top{background:#1A3D1A;border-bottom:1px solid #33FF00}
+.board,.card,.stat,.signup form{background:#1A3D1A;border:3px solid #33FF00;border-radius:0px;box-shadow:0 8px 24px -14px rgba(0,0,0,.25)}
+.card .ico{background:#33FF00;color:#0A0A0A;border-radius:0px}
+.eyebrow{background:#1A3D1A;color:#33FF00;border-radius:0px}
+.btn{background:#33FF00;color:#0A0A0A;border-radius:0px}
+.ghost{background:#1A3D1A;color:#33FF00;border:1px solid #33FF00;border-radius:0px}
+.task{background:#1A3D1A;border-radius:0px}
+.hero h1{font-size:clamp(36px,5.6vw,72px);font-weight:600;letter-spacing:-.02em}
+.stat b{color:#33FF00}
+.signup input{background:#1A3D1A;color:#33FF00;border-radius:0px}
+body::after{content:'';position:fixed;inset:0;z-index:60;pointer-events:none;opacity:.16;background:repeating-linear-gradient(0deg,transparent 0 2px,rgba(0,0,0,.55) 2px 3px)}
+.card,.btn,.ghost,.task,.board,.stat,.eyebrow,.signup input,.signup form,.card .ico{border-radius:0}
+.card:nth-child(2) .ico{background:#FFB000}
+a:hover{color:#33FF00}
+.stat{padding:14px 16px}
+@media (max-width:560px){.stat{padding:12px}}

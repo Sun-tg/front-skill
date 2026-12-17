@@ -1,0 +1,32 @@
+/* Kinetic Typography · 动态字体排版 — 文字本身是图像：错位、描边、连续滚动 */
+
+:root {
+--bg:#0D0D0D;--surface:#181818;--text:#FFFFFF;--muted:#9A9A9A;--line:#2A2A2A;
+--accent:#F5FF3D;--accent2:#FF3D8B;--onaccent:#0D0D0D;--radius:0px;--shadow:none;
+--border:1px solid #2A2A2A;--fh:'Archivo Black',Impact,sans-serif;--fb:'Inter',system-ui,sans-serif;
+--fw:900;--tr:-.03em;--wrap:1240px;
+}
+
+body{background:#0D0D0D;overflow-x:hidden}
+.hero{padding:70px 0 50px}
+.hero h1{font-family:'Archivo Black',Impact,sans-serif;font-size:clamp(48px,9vw,128px);line-height:1;letter-spacing:-.04em;text-transform:uppercase}
+.hero h1 span{display:inline-block;color:transparent;-webkit-text-stroke:2px #F5FF3D;transform:skewX(-8deg)}
+.hero h1 em{font-style:normal;color:#FF3D8B}
+.hero .lede{font-family:'Inter',sans-serif;font-size:15.5px;max-width:34em;line-height:1.7;margin-top:26px;font-weight:400;letter-spacing:0}
+.eyebrow{border:1px solid #333;color:#F5FF3D;letter-spacing:.28em;font-size:10px}
+.card{background:#181818;border:1px solid #2A2A2A;border-radius:0}
+.card h3{font-family:'Archivo Black',sans-serif;text-transform:uppercase;font-size:15px;letter-spacing:-.01em;color:#F5FF3D}
+.card .ico{background:#F5FF3D;color:#0D0D0D;border-radius:0;font-family:'Archivo Black',sans-serif}
+.btn{background:#F5FF3D;color:#0D0D0D;border:none;border-radius:0;text-transform:uppercase;font-family:'Archivo Black',sans-serif;font-size:12.5px;letter-spacing:.04em;padding:15px 28px}
+.ghost{background:transparent;border:2px solid #FFF;color:#FFF;border-radius:0;text-transform:uppercase;font-family:'Archivo Black',sans-serif;font-size:12.5px}
+.board{background:#141414;border:1px solid #2A2A2A;border-radius:0;overflow:hidden;position:relative}
+.board-head{font-family:'Archivo Black',sans-serif;text-transform:uppercase;letter-spacing:.1em;font-size:11px;color:#F5FF3D}
+.board::after{content:'LUMEN · LUMEN · LUMEN';position:absolute;right:-8px;bottom:4px;font-family:'Archivo Black',sans-serif;font-size:52px;color:#FFFFFF08;white-space:nowrap;pointer-events:none}
+.task{border:1px solid #2A2A2A;border-radius:0;background:#1C1C1C}
+.stat{border-left:2px solid #F5FF3D;padding-left:18px}
+.stat:first-child{border-left:none;padding-left:0}
+.stat b{font-family:'Archivo Black',sans-serif;font-size:36px;color:#FFF;letter-spacing:-.02em}
+.stats{border-color:#2A2A2A}
+.signup h2{font-family:'Archivo Black',sans-serif;text-transform:uppercase;font-size:clamp(28px,4vw,52px);line-height:.92}
+.signup form{background:#181818;border-radius:0;border:1px solid #2A2A2A}
+.signup input{background:#0D0D0D;border-radius:0;border-color:#2A2A2A;color:#FFF}

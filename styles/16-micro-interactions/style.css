@@ -1,0 +1,27 @@
+/* Micro-interactions · 微交互 — 小尺度反馈：按压、悬停、聚焦各有专属动效 */
+
+:root {
+--bg:#0F1115;--surface:#171A20;--text:#EDEFF3;--muted:#8E96A5;--line:#242833;
+--accent:#22C55E;--accent2:#F59E0B;--onaccent:#08210F;--radius:10px;
+--shadow:0 2px 8px rgba(0,0,0,.4);--border:1px solid #242833;
+--fh:'Inter',system-ui,sans-serif;--fb:'Inter',system-ui,sans-serif;--fw:600;--tr:-.015em;
+}
+
+body{background:#0F1115}
+.card{background:#171A20;border:1px solid #242833;transition:border-color .2s,transform .2s,box-shadow .2s}
+.card:hover{border-color:#3A4150;transform:translateY(-3px);box-shadow:0 10px 24px -14px #000}
+.card .ico{background:rgba(34,197,94,.12);color:#22C55E;border:1px solid rgba(34,197,94,.28);transition:background .2s,transform .2s}
+.card:hover .ico{background:rgba(34,197,94,.22);transform:scale(1.06)}
+.btn{background:#22C55E;color:#08210F;border:none;transition:transform .12s ease,filter .12s}
+.btn:hover{filter:brightness(1.05)}
+.btn:active{transform:scale(.96);filter:brightness(.92)}
+.ghost{background:#171A20;border:1px solid #2C313C;color:#EDEFF3;transition:background .2s}
+.ghost:hover{background:#1F242C}
+.task{border:1px solid #242833;background:#14171D;transition:transform .18s,border-color .18s;cursor:pointer}
+.task:hover{transform:translateX(4px);border-color:rgba(34,197,94,.4)}
+.signup input{transition:border-color .18s,box-shadow .18s}
+.signup input:focus{border-color:#22C55E;box-shadow:0 0 0 3px rgba(34,197,94,.15)}
+.stat b{color:#22C55E}
+.board-head span{color:#22C55E}
+.board-head span::before{background:#22C55E;animation:pulse 2s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.35}}

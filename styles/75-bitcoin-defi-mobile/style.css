@@ -1,0 +1,28 @@
+/* Bitcoin DeFi (Mobile) · 比特币 DeFi（移动） — 橙金渐变、深空底与辉光药丸按钮 */
+
+:root {
+--bg:#030304;--surface:#0F1115;--text:#FFFFFF;--muted:#9AA0AE;--line:rgba(255,255,255,.14);
+--accent:#F7931A;--accent2:#FFD600;--onaccent:#0A0A0A;--radius:24px;--shadow:0 20px 50px -18px rgba(0,0,0,.5);
+--border:1px solid rgba(255,255,255,.22);--fh:-apple-system,'PingFang SC','Inter',system-ui,sans-serif;--fb:-apple-system,'PingFang SC','Inter',system-ui,sans-serif;--fw:600;--tr:-.02em;--gap:24px;
+}
+
+body{background:#030304}
+.top{background:#0F1115;border-bottom:1px solid rgba(255,255,255,.14)}
+.board,.card,.stat,.signup form{background:#0F1115;border:1px solid rgba(255,255,255,.22);border-radius:24px;box-shadow:0 20px 50px -18px rgba(0,0,0,.5)}
+.card .ico{background:#F7931A;color:#0A0A0A;border-radius:24px}
+.eyebrow{background:#0F1115;color:#F7931A;border-radius:24px}
+.btn{background:#F7931A;color:#0A0A0A;border-radius:24px}
+.ghost{background:#0F1115;color:#FFFFFF;border:1px solid rgba(255,255,255,.14);border-radius:24px}
+.task{background:#0F1115;border-radius:24px}
+.hero h1{font-size:clamp(36px,5.6vw,72px);font-weight:600;letter-spacing:-.02em}
+.stat b{color:#F7931A}
+.signup input{background:#0F1115;color:#FFFFFF;border-radius:24px}
+body{background:radial-gradient(circle at 18% 12%,#F7931A40,transparent 42%),radial-gradient(circle at 82% 24%,#FFD60038,transparent 40%),#030304}
+.top,.board,.card,.stat,.signup form{backdrop-filter:blur(20px) saturate(170%);-webkit-backdrop-filter:blur(20px) saturate(170%)}
+.btn{box-shadow:0 0 26px #F7931A66}
+.hero h1{text-shadow:0 0 30px #F7931A80,-2px 0 #FF0000,2px 0 #00FFFF}
+body::after{content:'';position:fixed;inset:0;z-index:60;pointer-events:none;opacity:.16;background:repeating-linear-gradient(0deg,transparent 0 2px,rgba(0,0,0,.55) 2px 3px)}
+.card:nth-child(2) .ico{background:#FFD600}
+a:hover{color:#F7931A}
+.stat{padding:14px 16px}
+@media (max-width:560px){.stat{padding:12px}}

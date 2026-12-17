@@ -1,0 +1,25 @@
+/* Chromatic Aberration / RGB Split · 色差与 RGB 分离 — 三通道偏移、扫描线与失真闪烁 */
+
+:root {
+--bg:#000000;--surface:#121212;--text:#F2F2F7;--muted:#9AA0AE;--line:rgba(255,255,255,.14);
+--accent:#FF0000;--accent2:#00FF00;--onaccent:#FFFFFF;--radius:14px;--shadow:0 8px 24px -14px rgba(0,0,0,.25);
+--border:1px solid rgba(255,255,255,.14);--fh:'Outfit','Arial Black',system-ui,sans-serif;--fb:'Outfit','Arial Black',system-ui,sans-serif;--fw:600;--tr:-.02em;--gap:24px;
+}
+
+body{background:#000000}
+.top{background:#121212;border-bottom:1px solid rgba(255,255,255,.14)}
+.board,.card,.stat,.signup form{background:#121212;border:1px solid rgba(255,255,255,.14);border-radius:14px;box-shadow:0 8px 24px -14px rgba(0,0,0,.25)}
+.card .ico{background:#FF0000;color:#FFFFFF;border-radius:14px}
+.eyebrow{background:#121212;color:#FF0000;border-radius:14px}
+.btn{background:#FF0000;color:#FFFFFF;border-radius:14px}
+.ghost{background:#121212;color:#F2F2F7;border:1px solid rgba(255,255,255,.14);border-radius:14px}
+.task{background:#121212;border-radius:14px}
+.hero h1{font-size:clamp(36px,5.6vw,72px);font-weight:600;letter-spacing:-.02em}
+.stat b{color:#FF0000}
+.signup input{background:#121212;color:#F2F2F7;border-radius:14px}
+.hero h1{text-shadow:-2px 0 #FF0000,2px 0 #00FFFF}
+body::after{content:'';position:fixed;inset:0;z-index:60;pointer-events:none;opacity:.16;background:repeating-linear-gradient(0deg,transparent 0 2px,rgba(0,0,0,.55) 2px 3px)}
+.card:nth-child(2) .ico{background:#00FF00}
+a:hover{color:#FF0000}
+.stat{padding:14px 16px}
+@media (max-width:560px){.stat{padding:12px}}

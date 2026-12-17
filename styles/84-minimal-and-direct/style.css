@@ -1,0 +1,27 @@
+/* Minimal & Direct · 极简直达 — 680px 单栏、大留白与极低动效 */
+
+:root {
+--bg:#FFFFFF;--surface:#FFFFFF;--text:#1A1A1A;--muted:#6B7280;--line:#E2E2E6;
+--accent:#0071E3;--accent2:#0071E3;--onaccent:#FFFFFF;--radius:0px;--shadow:none;
+--border:1px solid #E2E2E6;--fh:-apple-system,'PingFang SC','Inter',system-ui,sans-serif;--fb:-apple-system,'PingFang SC','Inter',system-ui,sans-serif;--fw:500;--tr:-.03em;--gap:24px;
+}
+
+body{background:#FFFFFF}
+.top{background:#FFFFFF;border-bottom:1px solid #E2E2E6}
+.board,.card,.stat,.signup form{background:#FFFFFF;border:1px solid #E2E2E6;border-radius:0px;box-shadow:none}
+.card .ico{background:#0071E3;color:#FFFFFF;border-radius:0px}
+.eyebrow{background:#FFFFFF;color:#0071E3;border-radius:0px}
+.btn{background:#0071E3;color:#FFFFFF;border-radius:0px}
+.ghost{background:#FFFFFF;color:#1A1A1A;border:1px solid #E2E2E6;border-radius:0px}
+.task{background:#FFFFFF;border-radius:0px}
+.hero h1{font-size:clamp(44px,7vw,88px);font-weight:500;letter-spacing:-.03em}
+.stat b{color:#0071E3}
+.signup input{background:#FFFFFF;color:#1A1A1A;border-radius:0px}
+.wrap{max-width:680px}
+.hero h1{font-size:36px}
+.lede{font-size:18px;line-height:1.6}
+.features{grid-template-columns:1fr}
+.card:nth-child(2) .ico{background:#0071E3}
+a:hover{color:#0071E3}
+.stat{padding:14px 16px}
+@media (max-width:560px){.stat{padding:12px}}

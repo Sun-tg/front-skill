@@ -1,0 +1,165 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta http-equiv="Cache-Control" content="no-store">
+<style>
+  body { margin: 0; background: #101014; color: #e8e8ee; font: 12px/1.55 ui-monospace, SFMono-Regular, Menlo, monospace; }
+  #bar { position: sticky; top: 0; background: #101014; padding: 10px 14px; border-bottom: 1px solid #333; z-index: 5; }
+  #out { padding: 10px 14px 40px; white-space: pre-wrap; }
+  .bad { color: #ff7b72; }
+  .ok { color: #7ee787; }
+  iframe { position: fixed; left: -9999px; top: 0; border: 0; }
+</style>
+<div id="bar">audit…</div>
+<div id="out"></div>
+<iframe id="frame"></iframe>
+<script src="../assets/data.js?v=6"></script>
+<script>
+  var frame = document.getElementById('frame');
+  var bar = document.getElementById('bar');
+  var out = document.getElementById('out');
+  var DATA = (window.STYLE_DATA || []).slice().sort(function (a, b) { return a.no - b.no; });
+  var WIDTHS = [375, 768, 1280];
+  var queue = [];
+  WIDTHS.forEach(function (w) {
+    queue.push({ dir: '__entry__', w: w });
+    DATA.forEach(function (d) { queue.push({ dir: d.dir, w: w }); });
+  });
+  var results = [];
+  var idx = 0;
+
+  function measure(item) {
+    var doc = frame.contentDocument, win = frame.contentWindow;
+    if (!doc || !doc.body) return ['no-document'];
+    var issues = [];
+    var de = doc.documentElement;
+    if (de.scrollWidth > de.clientWidth + 1) {
+      issues.push('h-scroll ' + de.scrollWidth + '>' + de.clientWidth);
+    }
+    var minSheets = item.dir === '__entry__' ? 1 : 2;
+    if (doc.styleSheets.length < minSheets) issues.push('css-missing(' + doc.styleSheets.length + ')');
+    var inScroller = function (el) {
+      var p = el.parentElement;
+      while (p && p !== doc.body) {
+        var ox = win.getComputedStyle(p).overflowX;
+        if (ox === 'auto' || ox === 'scroll') return true;
+        p = p.parentElement;
+      }
+      return false;
+    };
+    var overflowing = {};
+    doc.querySelectorAll('body *').forEach(function (el) {
+      var r = el.getBoundingClientRect();
+      if (r.width <= 0 || r.height <= 0) return;
+      if (win.getComputedStyle(el).position === 'fixed') return;
+      if (inScroller(el)) return;
+      if (r.right > de.clientWidth + 2) {
+        var key = (el.className && String(el.className).trim()) || el.tagName.toLowerCase();
+        overflowing[key] = Math.max(overflowing[key] || 0, Math.round(r.right - de.clientWidth));
+      }
+    });
+    Object.keys(overflowing).slice(0, 4).forEach(function (key) {
+      issues.push('overflow(' + key + ' +' + overflowing[key] + 'px)');
+    });
+    var order = item.dir === '__entry__' ? ['.head', '.grid', '.foot'] : ['.hero', '.features', '.stats', '.signup', 'footer'];
+    var rects = [];
+    order.forEach(function (sel) {
+      var el = doc.querySelector(sel);
+      if (el) {
+        var r = el.getBoundingClientRect();
+        rects.push({ sel: sel, top: r.top, bottom: r.bottom });
+      }
+    });
+    for (var i = 1; i < rects.length; i++) {
+      if (rects[i].top < rects[i - 1].bottom - 6) {
+        issues.push('overlap(' + rects[i - 1].sel + '+' + rects[i].sel + ')');
+        break;
+      }
+    }
+    doc.querySelectorAll('h1 span, h1 mark, h1').forEach(function (el) {
+      if (el.tagName === 'H1') {
+        var h1cs = win.getComputedStyle(el);
+        var lh = parseFloat(h1cs.lineHeight), fs = parseFloat(h1cs.fontSize);
+        if (lh < fs * 0.98) issues.push('tight-line-height(lh' + h1cs.lineHeight + '/' + h1cs.fontSize + ')');
+        return;
+      }
+      var cs = win.getComputedStyle(el);
+      var hasBg = cs.backgroundImage !== 'none' || (cs.backgroundColor && cs.backgroundColor !== 'rgba(0, 0, 0, 0)');
+      if (!hasBg || cs.display === 'inline-block') return;
+      var h1 = el.closest('h1');
+      if (!h1) return;
+      var h1cs = win.getComputedStyle(h1);
+      var lh = parseFloat(h1cs.lineHeight), fs = parseFloat(h1cs.fontSize);
+      if (lh < fs) issues.push('hl-overlap-risk(lh' + h1cs.lineHeight + ')');
+    });
+    var SKIP_TAGS = /^(SCRIPT|STYLE|IFRAME|LINK|META|BR|HR|IMG|SVG|PATH|CIRCLE|RECT|LINE|G|TITLE)$/;
+    var cls = function (el) {
+      return (el.className && String(el.className).trim().replace(/\s+/g, '.')) || el.tagName.toLowerCase();
+    };
+    doc.querySelectorAll('body *').forEach(function (el) {
+      if (SKIP_TAGS.test(el.tagName)) return;
+      var cs = win.getComputedStyle(el);
+      var r = el.getBoundingClientRect();
+      if (r.width < 80 || r.height < 28 || r.width > de.clientWidth) return;
+      if (cs.position === 'fixed') return;
+      if (cs.display === 'inline' || cs.display === 'inline-block') return;
+      var clip = String(cs.backgroundClip || cs.webkitBackgroundClip || '');
+      if (clip.indexOf('text') > -1) return;
+      if (!(el.textContent || '').trim()) return;
+      if (item.dir === '__entry__' && el.classList.contains('item')) return;
+      var sides = ['Top', 'Right', 'Bottom', 'Left'].filter(function (s) {
+        return parseFloat(cs['border' + s + 'Width']) > 0 && cs['border' + s + 'Style'] !== 'none';
+      }).length;
+      var bg = cs.backgroundColor !== 'rgba(0, 0, 0, 0)' && cs.backgroundColor !== 'transparent';
+      var img = cs.backgroundImage !== 'none';
+      var sh = cs.boxShadow !== 'none';
+      if (!(bg || img || sh || sides >= 3)) return;
+      var pads = [cs.paddingTop, cs.paddingRight, cs.paddingBottom, cs.paddingLeft].map(function (v) { return parseFloat(v) || 0; });
+      var minPad = Math.min.apply(null, pads);
+      if (minPad < 4) {
+        var childPad = false;
+        for (var i = 0; i < el.children.length; i++) {
+          var cc = win.getComputedStyle(el.children[i]);
+          var cp = Math.min(parseFloat(cc.paddingTop) || 0, parseFloat(cc.paddingRight) || 0, parseFloat(cc.paddingBottom) || 0, parseFloat(cc.paddingLeft) || 0);
+          if (cp >= 8) { childPad = true; break; }
+        }
+        if (!childPad) issues.push('tight-padding(' + cls(el) + ' ' + minPad + 'px)');
+      }
+    });
+    return issues;
+  }
+
+  function run() {
+    if (idx >= queue.length) {
+      bar.textContent = 'audit done: ' + results.filter(function (r) { return !r.ok; }).length + ' page-views with issues / ' + results.length;
+      var clean = results.filter(function (r) { return r.ok; }).length;
+      var html = '<span class="ok">clean ' + clean + '</span> / ' + results.length + '\n';
+      results.forEach(function (r) {
+        if (r.ok) return;
+        html += '<span class="bad">' + r.label + ' — ' + r.issues.join('; ') + '</span>\n';
+      });
+      if (clean === results.length) html += '\nALL CLEAN';
+      out.innerHTML = html;
+      return;
+    }
+    var item = queue[idx];
+    var label = item.dir === '__entry__' ? '展示入口' : item.dir;
+    bar.textContent = 'audit ' + (idx + 1) + '/' + queue.length + ' — ' + label + ' @ ' + item.w;
+    frame.style.width = item.w + 'px';
+    frame.style.height = '900px';
+    var done = false;
+    var finish = function () {
+      if (done) return;
+      done = true;
+      var issues = measure(item);
+      results.push({ label: label + ' @' + item.w, ok: issues.length === 0, issues: issues });
+      idx++;
+      setTimeout(run, 40);
+    };
+    frame.onload = finish;
+    frame.src = item.dir === '__entry__'
+      ? '../%E5%B1%95%E7%A4%BA%E5%85%A5%E5%8F%A3.html?v=6'
+      : '../styles/' + item.dir + '/index.html?v=6';
+    setTimeout(finish, 4000);
+  }
+  run();
+</script>

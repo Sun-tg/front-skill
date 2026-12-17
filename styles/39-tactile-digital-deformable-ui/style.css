@@ -1,0 +1,25 @@
+/* Tactile Digital / Deformable UI · 触感数字化 / 可形变界面 — 金属渐变、果冻质感、按压形变反馈 */
+
+:root {
+--bg:#101018;--surface:#1A1A26;--text:#F2F2F8;--muted:#9A9AB0;--line:rgba(192,192,192,.2);
+--accent:#FF9ECD;--accent2:#87CEEB;--onaccent:#101018;--radius:24px;
+--shadow:0 18px 40px -18px rgba(0,0,0,.8), inset 0 1px 0 rgba(255,255,255,.28);--border:1px solid rgba(192,192,192,.22);
+--fh:'Space Grotesk',system-ui,sans-serif;--fb:'Inter',system-ui,sans-serif;--fw:600;--tr:-.02em;
+}
+
+body{background:radial-gradient(circle at 25% 12%,#87CEEB1F,transparent 42%),radial-gradient(circle at 78% 78%,#FF9ECD1A,transparent 42%),#101018}
+.top{background:rgba(16,16,24,.72);backdrop-filter:blur(16px);border-bottom:1px solid rgba(192,192,192,.16)}
+.hero h1{font-size:clamp(38px,5.6vw,68px);line-height:1.04}
+.hero h1 span{background:linear-gradient(100deg,#FF9ECD,#C0C0C0 50%,#87CEEB);-webkit-background-clip:text;background-clip:text;color:transparent}
+.card{background:linear-gradient(165deg,#242433,#171722);border:1px solid rgba(192,192,192,.2);border-radius:24px;box-shadow:0 20px 44px -20px rgba(0,0,0,.85),inset 0 1px 0 rgba(255,255,255,.26);transition:transform .3s cubic-bezier(.2,.9,.3,1.2)}
+.card:hover{transform:translateY(-5px) scale(1.01)}
+.card:active{transform:scale(.985);border-radius:32px}
+.card .ico{background:linear-gradient(160deg,#FF9ECD,#C0C0C0);color:#101018;border-radius:50%;box-shadow:inset 0 -2px 6px rgba(0,0,0,.25),0 6px 14px -6px rgba(255,158,205,.7)}
+.btn{background:linear-gradient(165deg,#FFD3E8,#FF9ECD 50%,#D96BA6);color:#101018;border:none;border-radius:999px;box-shadow:inset 0 1px 0 rgba(255,255,255,.85),0 14px 28px -12px rgba(255,158,205,.7);font-weight:700}
+.btn:active{transform:scale(.96)}
+.ghost{background:linear-gradient(165deg,rgba(192,192,192,.28),rgba(192,192,192,.08));border:1px solid rgba(192,192,192,.35);color:#F2F2F8;border-radius:999px}
+.board{background:linear-gradient(165deg,#1F1F2C,#141420);border:1px solid rgba(192,192,192,.2);border-radius:28px;box-shadow:0 30px 60px -26px #000,inset 0 1px 0 rgba(255,255,255,.2)}
+.task{background:linear-gradient(165deg,#2A2A3A,#1B1B26);border:1px solid rgba(192,192,192,.14);border-radius:18px;box-shadow:inset 0 1px 0 rgba(255,255,255,.12)}
+.stat{border-left:1px solid rgba(192,192,192,.2);padding-left:18px}
+.stat:first-child{border-left:none;padding-left:0}
+.stat b{color:#FF9ECD}

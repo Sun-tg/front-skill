@@ -1,0 +1,47 @@
+/* Data-Dense Dashboard · 高密度数据看板 — 极高信息密度、紧凑间距、表格化排布 */
+
+:root {
+--bg:#F2F4F7;--surface:#FFFFFF;--text:#111827;--muted:#6B7280;--line:#DDE2EA;
+--accent:#1E40AF;--accent2:#F59E0B;--onaccent:#FFFFFF;--radius:6px;
+--shadow:0 1px 2px rgba(17,24,39,.06);--border:1px solid #E1E5EC;
+--fh:'IBM Plex Sans',system-ui,sans-serif;--fb:'IBM Plex Sans',system-ui,sans-serif;
+--fw:600;--tr:-.01em;--gap:10px;--wrap:1280px;
+}
+
+body{background:#F2F4F7;font-size:13.5px}
+.top{padding:10px 28px;background:#FFF;border-bottom:1px solid #DDE2EA}
+.top nav a{font-size:12.5px}
+.top nav{gap:20px}
+.brand{font-size:15px}
+.hero{padding:24px 0 18px}
+.hero h1{font-size:27px;line-height:1.2;max-width:660px;letter-spacing:-.01em}
+.hero .lede{font-size:13px;margin-top:8px;max-width:600px}
+.cta{margin-top:14px;gap:8px}
+.eyebrow{font-size:10.5px;letter-spacing:.1em;padding:4px 9px;margin-bottom:10px}
+.btn{padding:8px 16px;font-size:12.5px}
+.ghost{padding:8px 16px;font-size:12.5px;border-color:#DDE2EA;background:#FFF}
+.features{padding:12px 0;gap:10px}
+.card{padding:14px;box-shadow:none;background:#FFF}
+.card .ico{width:26px;height:26px;border-radius:5px;background:#EEF3FF;color:#1E40AF;font-size:11px;margin-bottom:10px}
+.card h3{font-size:13.5px;margin-bottom:4px}
+.card p{font-size:12px;line-height:1.5}
+.stage{margin-top:18px}
+.board{padding:12px;border-radius:6px}
+.board-head{font-size:11.5px;padding-bottom:8px;margin-bottom:8px}
+.cols{gap:8px}
+.col h4{font-size:10px;margin-bottom:6px}
+.task{padding:8px 10px;font-size:11.5px;gap:3px;margin-bottom:6px;border-radius:4px}
+.task b{font-size:11.5px}
+.task span{font-size:10.5px}
+.stats{padding:0;gap:0;background:#FFF;border:1px solid #E1E5EC;border-radius:6px;margin:12px 0}
+.stat{padding:12px 18px;border-left:1px solid #E1E5EC}
+.stat:first-child{border-left:none}
+.stat b{font-size:20px;font-weight:600}
+.stat span{font-size:10.5px;text-transform:uppercase;letter-spacing:.06em}
+.signup{padding:22px 0;gap:24px}
+.signup h2{font-size:19px}
+.signup p{font-size:12.5px}
+.signup form{padding:5px}
+.signup input{padding:9px 10px;font-size:12.5px;border-radius:4px}
+.signup .btn{font-size:12.5px;padding:9px 16px}
+footer{padding:16px 28px;font-size:11.5px}

@@ -1,0 +1,24 @@
+/* Glassmorphism · 玻璃拟态 — 半透明层叠、背景模糊、折射边框 */
+
+:root {
+--bg:#12122A;--surface:rgba(255,255,255,.08);--text:#F4F6FF;--muted:#A8AECB;
+--line:rgba(255,255,255,.18);--accent:#7C6CFF;--accent2:#39D3FF;--onaccent:#0B0B18;
+--radius:18px;--shadow:0 8px 32px rgba(0,0,0,.28);--border:1px solid rgba(255,255,255,.18);
+--fh:'Inter',system-ui,sans-serif;--fb:'Inter',system-ui,sans-serif;--fw:600;--tr:-.025em;
+}
+
+body{background:radial-gradient(circle at 16% 10%,#5B4BFF55,transparent 44%),radial-gradient(circle at 84% 18%,#00D4FF3D,transparent 42%),radial-gradient(circle at 58% 90%,#FF6BD62E,transparent 46%),#12122A}
+.top{background:rgba(18,18,42,.55);backdrop-filter:blur(20px) saturate(160%);border-bottom:1px solid rgba(255,255,255,.12)}
+.board,.card,.signup form,.stat{background:rgba(255,255,255,.08);backdrop-filter:blur(24px) saturate(170%);-webkit-backdrop-filter:blur(24px) saturate(170%);border:1px solid rgba(255,255,255,.16);box-shadow:inset 0 1px 0 rgba(255,255,255,.28),0 8px 32px rgba(0,0,0,.28)}
+.card:hover{background:rgba(255,255,255,.13);transform:translateY(-3px)}
+.card .ico{background:rgba(255,255,255,.16);color:#F4F6FF;border:1px solid rgba(255,255,255,.2)}
+.btn{background:rgba(255,255,255,.92);color:#0B0B18;border:none;backdrop-filter:blur(10px)}
+.ghost{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.2);backdrop-filter:blur(10px);color:#F4F6FF}
+.ghost:hover{background:rgba(255,255,255,.12)}
+.task{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.14)}
+.board-head span{color:#39D3FF}
+.board-head span::before{background:#39D3FF}
+.hero h1{font-weight:600;letter-spacing:-.035em}
+.signup input{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);color:#F4F6FF}
+.stat{padding:14px 16px}
+@media (max-width:560px){.stat{padding:12px}}

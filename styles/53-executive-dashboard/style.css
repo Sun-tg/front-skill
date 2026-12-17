@@ -1,0 +1,26 @@
+/* Executive Dashboard · 高管仪表盘 — 大字号 KPI、趋势箭头与告警色 */
+
+:root {
+--bg:#FFFFFF;--surface:#FFFFFF;--text:#111111;--muted:#6B7280;--line:#E2E2E6;
+--accent:#F59E0B;--accent2:#EF4444;--onaccent:#0A0A0A;--radius:0px;--shadow:none;
+--border:1px solid #E2E2E6;--fh:-apple-system,'PingFang SC','Inter',system-ui,sans-serif;--fb:-apple-system,'PingFang SC','Inter',system-ui,sans-serif;--fw:500;--tr:-.03em;--gap:24px;
+}
+
+body{background:#FFFFFF}
+.top{background:#FFFFFF;border-bottom:1px solid #E2E2E6}
+.board,.card,.stat,.signup form{background:#FFFFFF;border:1px solid #E2E2E6;border-radius:0px;box-shadow:none}
+.card .ico{background:#F59E0B;color:#0A0A0A;border-radius:0px}
+.eyebrow{background:#FFFFFF;color:#F59E0B;border-radius:0px}
+.btn{background:#F59E0B;color:#0A0A0A;border-radius:0px}
+.ghost{background:#FFFFFF;color:#111111;border:1px solid #E2E2E6;border-radius:0px}
+.task{background:#FFFFFF;border-radius:0px}
+.hero h1{font-size:clamp(44px,7vw,88px);font-weight:500;letter-spacing:-.03em}
+.stat b{color:#F59E0B}
+.signup input{background:#FFFFFF;color:#111111;border-radius:0px}
+.board-head{letter-spacing:.08em;text-transform:uppercase;font-size:12px}
+.task{border-left:3px solid #F59E0B}
+.stat b{font-size:36px}
+.card:nth-child(2) .ico{background:#EF4444}
+a:hover{color:#F59E0B}
+.stat{padding:14px 16px}
+@media (max-width:560px){.stat{padding:12px}}

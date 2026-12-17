@@ -1,0 +1,25 @@
+/* Minimalism & Swiss Style · 极简主义 / 瑞士国际主义 — 零装饰、严格网格、绝对留白 */
+
+:root {
+--bg:#FFFFFF;--surface:#FFFFFF;--text:#0A0A0A;--muted:#767676;--line:#E4E4E4;
+--accent:#0A0A0A;--accent2:#767676;--onaccent:#FFFFFF;--radius:0px;--shadow:none;
+--border:1px solid #E4E4E4;--fh:'Inter','Helvetica Neue',sans-serif;--fb:'Inter','Helvetica Neue',sans-serif;
+--fw:500;--tr:-0.04em;--gap:20px;
+}
+
+.hero{padding:110px 0 80px}
+.hero h1{font-size:clamp(44px,7vw,88px);line-height:1;font-weight:500;letter-spacing:-.05em}
+.hero .lede{max-width:26em}
+.eyebrow{border:none;padding:0;letter-spacing:.26em;font-size:11px;margin-bottom:26px}
+.card{border-radius:0;border-top:2px solid #0A0A0A;border-left:none;border-right:none;border-bottom:none;padding:22px 0 0;background:transparent;box-shadow:none}
+.card .ico{background:#0A0A0A;border-radius:0}
+.features{border-top:1px solid #E4E4E4;padding-top:34px;gap:40px}
+.board{border-radius:0;border:1px solid #0A0A0A;padding:24px}
+.task{border-radius:0;border:none;border-left:2px solid #0A0A0A;padding-left:12px;background:transparent}
+.btn{border-radius:0;padding:15px 30px}
+.ghost{border-radius:0;border:1px solid #0A0A0A}
+.stat{border-left:1px solid #E4E4E4;padding-left:18px}
+.stat:first-child{border-left:none;padding-left:0}
+.stat b{font-weight:500}
+.top{border-bottom:1px solid #E4E4E4;padding:22px 28px}
+.top nav a{font-size:13px;letter-spacing:.02em}

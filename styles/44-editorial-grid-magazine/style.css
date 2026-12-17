@@ -1,0 +1,43 @@
+/* Editorial Grid / Magazine · 编辑栅格 / 杂志 — 多栏网格、衬线大标题、细线分隔与图注 */
+
+:root {
+--bg:#FFFFFF;--surface:#FFFFFF;--text:#0A0A0A;--muted:#5A5A5A;--line:#1A1A1A;
+--accent:#C8102E;--accent2:#0A0A0A;--onaccent:#FFFFFF;--radius:0px;--shadow:none;
+--border:1px solid #DDDDDD;--fh:'Fraunces',Georgia,serif;--fb:'Fraunces',Georgia,serif;
+--fw:400;--tr:-.01em;--wrap:1180px;--gap:0px;
+}
+
+body{background:#FFF;line-height:1.6}
+.top{border-bottom:3px solid #0A0A0A;padding:14px 28px;background:#FFF}
+.top .brand{font-family:'Fraunces',serif;font-size:22px;letter-spacing:-.02em}
+.top nav a{font-family:'Inter',sans-serif;font-size:11px;text-transform:uppercase;letter-spacing:.14em;color:#0A0A0A}
+.hero{padding:56px 0 40px;border-bottom:1px solid #DDD}
+.eyebrow{font-family:'Inter',sans-serif;font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:#C8102E;border:none;padding:0;margin-bottom:18px}
+.hero h1{font-family:'Fraunces',serif;font-size:clamp(40px,6.4vw,84px);line-height:.98;letter-spacing:-.025em;max-width:14em}
+.hero .lede{font-family:'Inter',sans-serif;font-size:15px;line-height:1.7;max-width:32em;margin-top:20px;column-count:2;column-gap:28px;color:#333}
+.cta{margin-top:24px}
+.btn{background:#0A0A0A;color:#FFF;border:none;border-radius:0;font-family:'Inter',sans-serif;font-size:12.5px;text-transform:uppercase;letter-spacing:.1em;padding:14px 26px}
+.ghost{background:transparent;border:1px solid #0A0A0A;border-radius:0;font-family:'Inter',sans-serif;font-size:12.5px;text-transform:uppercase;letter-spacing:.1em}
+.features{grid-template-columns:repeat(3,1fr);gap:0;border-bottom:1px solid #DDD;padding:0}
+.card{background:transparent;border:none;border-left:1px solid #DDD;border-radius:0;padding:28px 24px;box-shadow:none}
+.card:first-child{border-left:none;padding-left:0}
+.card .ico{background:transparent;color:#C8102E;font-family:'Inter',sans-serif;font-size:10.5px;letter-spacing:.16em;width:auto;height:auto;justify-content:flex-start;margin-bottom:10px}
+.card h3{font-family:'Fraunces',serif;font-size:21px;font-weight:400;margin-bottom:8px}
+.card p{font-family:'Inter',sans-serif;font-size:13px;line-height:1.7;color:#4A4A4A}
+.stage{padding:40px 0}
+.board{border:1px solid #DDD;border-radius:0;box-shadow:none;padding:24px;background:#FCFCFC}
+.task{border:none;border-left:2px solid #C8102E;border-radius:0;background:transparent;padding-left:12px}
+.stats{border-color:#0A0A0A;border-top:3px solid #0A0A0A}
+.stat{border-left:1px solid #DDD;padding-left:20px}
+.stat:first-child{border-left:none;padding-left:0}
+.stat b{font-family:'Fraunces',serif;font-weight:400;font-size:38px}
+.stat span{font-family:'Inter',sans-serif;text-transform:uppercase;letter-spacing:.12em;font-size:10.5px}
+.signup{border-top:1px solid #DDD;padding-top:48px;padding-bottom:56px}
+.signup h2{font-family:'Fraunces',serif;font-size:clamp(28px,3.6vw,46px);line-height:1.04;letter-spacing:-.02em}
+.signup p{font-family:'Inter',sans-serif;font-size:13.5px}
+.signup form{border:1px solid #0A0A0A;border-radius:0;padding:4px}
+.signup input{border:none;border-radius:0;font-family:'Inter',sans-serif;font-size:13px}
+.signup .btn{border-radius:0}
+footer{font-family:'Inter',sans-serif;border-top:3px solid #0A0A0A;font-size:11px;text-transform:uppercase;letter-spacing:.1em}
+
+@media (max-width:900px){.features{grid-template-columns:1fr}.features>*{grid-column:auto}}

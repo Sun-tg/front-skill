@@ -1,0 +1,44 @@
+/* Adobe Spectrum · Adobe Spectrum — 紧凑企业级密度、深色侧栏、语义化状态色 */
+
+:root {
+--bg:#F5F5F5;--surface:#FFFFFF;--text:#2C2C2C;--muted:#6E6E6E;--line:#E1E1E1;
+--accent:#1473E6;--accent2:#E34850;--onaccent:#FFFFFF;--radius:8px;
+--shadow:0 1px 2px rgba(0,0,0,.08);--border:1px solid #E1E1E1;
+--fh:'IBM Plex Sans',system-ui,sans-serif;--fb:'IBM Plex Sans',system-ui,sans-serif;
+--fw:600;--tr:-.005em;--gap:12px;
+}
+
+body{background:#F5F5F5;font-size:14px}
+.top{background:#2C2C2C;border-bottom:none;padding:10px 28px}
+.top .brand{color:#FFF;font-size:15px}
+.top nav a{color:#B3B3B3;font-size:12.5px}
+.top nav a:hover{color:#FFF}
+.top .ghost{background:transparent;border:1px solid #575757;color:#FFF;border-radius:6px;font-size:12.5px}
+.top .btn{background:#1473E6;border-color:#1473E6;border-radius:6px;font-size:12.5px}
+.hero{padding:44px 0 32px}
+.hero h1{font-size:clamp(28px,3.8vw,44px);line-height:1.16;font-weight:600}
+.hero .lede{font-size:14px;line-height:1.65;max-width:34em}
+.eyebrow{background:#EAEAEA;border:none;color:#575757;border-radius:4px;font-size:10.5px;letter-spacing:.08em}
+.btn{background:#1473E6;color:#FFF;border:1px solid #1473E6;border-radius:6px;font-size:13px;padding:9px 18px}
+.btn:hover{background:#0D5FC2;filter:none}
+.ghost{background:#FFF;border:1px solid #CACACA;border-radius:6px;font-size:13px;padding:9px 18px;color:#2C2C2C}
+.card{background:#FFF;border:1px solid #E1E1E1;border-radius:8px;box-shadow:0 1px 2px rgba(0,0,0,.06);padding:18px}
+.card .ico{width:28px;height:28px;border-radius:6px;background:#EBF3FD;color:#1473E6;font-size:11px;margin-bottom:12px}
+.card h3{font-size:14px;font-weight:600;margin-bottom:5px}
+.card p{font-size:12.5px;line-height:1.6}
+.features{gap:12px;padding-bottom:44px}
+.board{background:#FFF;border:1px solid #E1E1E1;border-radius:8px;padding:14px}
+.board-head{font-size:11.5px;padding-bottom:9px;margin-bottom:9px}
+.task{background:#FAFAFA;border:1px solid #EDEDED;border-radius:4px;padding:9px 10px;font-size:11.5px}
+.stats{padding:0;gap:0;background:#FFF;border:1px solid #E1E1E1;border-radius:8px}
+.stat{padding:14px 20px;border-left:1px solid #E1E1E1}
+.stat:first-child{border-left:none}
+.stat b{font-size:22px;font-weight:600;color:#2C2C2C}
+.stat span{font-size:11px;text-transform:uppercase;letter-spacing:.05em}
+.signup{padding:40px 0}
+.signup h2{font-size:22px}
+.signup p{font-size:12.5px}
+.signup form{background:#FFF;border:1px solid #E1E1E1;border-radius:8px;padding:5px}
+.signup input{border:1px solid #CACACA;border-radius:4px;font-size:12.5px;padding:9px 10px}
+.signup .btn{font-size:12.5px;padding:9px 16px}
+footer{font-size:11.5px;padding:16px 28px}

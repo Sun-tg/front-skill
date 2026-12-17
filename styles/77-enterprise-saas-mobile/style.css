@@ -1,0 +1,25 @@
+/* Enterprise SaaS (Mobile) · 企业级 SaaS（移动） — 靛紫渐变与克制的彩色卡片阴影 */
+
+:root {
+--bg:#F8FAFC;--surface:#FFFFFF;--text:#0F172A;--muted:#6B7280;--line:#E2E8F0;
+--accent:#4F46E5;--accent2:#7C3AED;--onaccent:#FFFFFF;--radius:16px;--shadow:0 8px 24px -14px rgba(0,0,0,.25);
+--border:1px solid #E2E8F0;--fh:-apple-system,'PingFang SC','Inter',system-ui,sans-serif;--fb:-apple-system,'PingFang SC','Inter',system-ui,sans-serif;--fw:600;--tr:-.02em;--gap:24px;
+}
+
+body{background:#F8FAFC}
+.top{background:#FFFFFF;border-bottom:1px solid #E2E8F0}
+.board,.card,.stat,.signup form{background:#FFFFFF;border:1px solid #E2E8F0;border-radius:16px;box-shadow:0 8px 24px -14px rgba(0,0,0,.25)}
+.card .ico{background:#4F46E5;color:#FFFFFF;border-radius:16px}
+.eyebrow{background:#FFFFFF;color:#4F46E5;border-radius:16px}
+.btn{background:#4F46E5;color:#FFFFFF;border-radius:16px}
+.ghost{background:#FFFFFF;color:#0F172A;border:1px solid #E2E8F0;border-radius:16px}
+.task{background:#FFFFFF;border-radius:16px}
+.hero h1{font-size:clamp(36px,5.6vw,72px);font-weight:600;letter-spacing:-.02em}
+.stat b{color:#4F46E5}
+.signup input{background:#FFFFFF;color:#0F172A;border-radius:16px}
+body{background:radial-gradient(circle at 18% 12%,#4F46E540,transparent 42%),radial-gradient(circle at 82% 24%,#7C3AED38,transparent 40%),#F8FAFC}
+.hero h1{text-shadow:-2px 0 #FF0000,2px 0 #00FFFF}
+.card:nth-child(2) .ico{background:#7C3AED}
+a:hover{color:#4F46E5}
+.stat{padding:14px 16px}
+@media (max-width:560px){.stat{padding:12px}}

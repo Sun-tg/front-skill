@@ -1,0 +1,35 @@
+/* Vibrant & Block-based · 高饱和色块 — 大块高饱和色面、几何拼接、强对比 */
+
+:root {
+--bg:#0B0B0B;--surface:#151515;--text:#FFFFFF;--muted:#9C9C9C;--line:#262626;
+--accent:#39FF14;--accent2:#BF00FF;--onaccent:#000000;--radius:18px;--shadow:none;--border:none;
+--fh:'Space Grotesk',system-ui,sans-serif;--fb:'Inter',system-ui,sans-serif;--fw:700;--tr:-.04em;--gap:14px;
+}
+
+body{background:#0B0B0B}
+.hero{padding:80px 0 56px}
+.hero h1{font-size:clamp(46px,7.6vw,96px);line-height:1;font-weight:700}
+.hero h1 span{color:#39FF14}
+.hero .lede{font-size:18px}
+.card{border-radius:18px;padding:30px 26px;border:none}
+.card:nth-child(1){background:#BF00FF;color:#FFF}
+.card:nth-child(1) p{color:#F0D9FF}
+.card:nth-child(2){background:#39FF14;color:#000}
+.card:nth-child(2) p{color:#0B3A00}
+.card:nth-child(3){background:#FF1493;color:#FFF}
+.card:nth-child(3) p{color:#FFD6E9}
+.card .ico{background:rgba(0,0,0,.28);color:inherit;border-radius:10px}
+.card:hover{transform:translateY(-4px)}
+.btn{background:#39FF14;color:#000;border:none;border-radius:14px;font-weight:700}
+.ghost{background:#1A1A1A;color:#FFF;border:1px solid #2E2E2E;border-radius:14px}
+.board{background:#141414;border-radius:22px;border:none}
+.board-head span{color:#39FF14}
+.board-head span::before{background:#39FF14}
+.task{border-radius:10px;background:#1E1E1E;border:none}
+.task:nth-child(2){background:#2A1050}
+.task:nth-child(3){background:#0F2E14}
+.stat{border-left:4px solid #39FF14;padding-left:16px}
+.stats{border-color:#262626}
+.stat b{color:#39FF14}
+.signup form{background:#141414}
+.signup input{background:#0B0B0B;border-color:#262626;color:#FFF}

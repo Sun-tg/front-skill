@@ -1,0 +1,25 @@
+/* Minimalist Monochrome · 极简单色 — 纯黑白、零圆角零阴影与按压反色 */
+
+:root {
+--bg:#FFFFFF;--surface:#FFFFFF;--text:#000000;--muted:#6B7280;--line:#000000;
+--accent:#0071E3;--accent2:#0071E3;--onaccent:#FFFFFF;--radius:0px;--shadow:6px 6px 0 #000000;
+--border:3px solid #000000;--fh:Georgia,'Songti SC','Times New Roman',serif;--fb:Georgia,'Songti SC','Times New Roman',serif;--fw:800;--tr:-.04em;--gap:24px;
+}
+
+body{background:#FFFFFF}
+.top{background:#FFFFFF;border-bottom:1px solid #000000}
+.board,.card,.stat,.signup form{background:#FFFFFF;border:3px solid #000000;border-radius:0px;box-shadow:6px 6px 0 #000000}
+.card .ico{background:#0071E3;color:#FFFFFF;border-radius:0px}
+.eyebrow{background:#FFFFFF;color:#0071E3;border-radius:0px}
+.btn{background:#0071E3;color:#FFFFFF;border-radius:0px}
+.ghost{background:#FFFFFF;color:#000000;border:1px solid #000000;border-radius:0px}
+.task{background:#FFFFFF;border-radius:0px}
+.hero h1{font-size:clamp(48px,8vw,96px);font-weight:800;letter-spacing:-.04em}
+.stat b{color:#0071E3}
+.signup input{background:#FFFFFF;color:#000000;border-radius:0px}
+.card,.btn,.ghost,.task,.board,.stat,.eyebrow,.signup input,.signup form,.card .ico{border-radius:0}
+.card,.board,.btn,.ghost{box-shadow:6px 6px 0 #000000;border:3px solid #000000}
+.card:nth-child(2) .ico{background:#0071E3}
+a:hover{color:#0071E3}
+.stat{padding:14px 16px}
+@media (max-width:560px){.stat{padding:12px}}

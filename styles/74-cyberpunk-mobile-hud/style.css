@@ -1,0 +1,28 @@
+/* Cyberpunk Mobile HUD · 赛博朋克 HUD（移动） — 霓虹绿洋红、切角与 CRT 扫描线 */
+
+:root {
+--bg:#0A0A0F;--surface:#12121A;--text:#E0E0E0;--muted:#9AA0AE;--line:#2A2A3A;
+--accent:#00FF88;--accent2:#FF00FF;--onaccent:#0A0A0A;--radius:0px;--shadow:0 20px 50px -18px rgba(0,0,0,.5);
+--border:1px solid rgba(255,255,255,.22);--fh:'Orbitron','JetBrains Mono',system-ui,sans-serif;--fb:'Orbitron','JetBrains Mono',system-ui,sans-serif;--fw:600;--tr:-.02em;--gap:24px;
+}
+
+body{background:#0A0A0F}
+.top{background:#12121A;border-bottom:1px solid #2A2A3A}
+.board,.card,.stat,.signup form{background:#12121A;border:1px solid rgba(255,255,255,.22);border-radius:0px;box-shadow:0 20px 50px -18px rgba(0,0,0,.5)}
+.card .ico{background:#00FF88;color:#0A0A0A;border-radius:0px}
+.eyebrow{background:#12121A;color:#00FF88;border-radius:0px}
+.btn{background:#00FF88;color:#0A0A0A;border-radius:0px}
+.ghost{background:#12121A;color:#E0E0E0;border:1px solid #2A2A3A;border-radius:0px}
+.task{background:#12121A;border-radius:0px}
+.hero h1{font-size:clamp(36px,5.6vw,72px);font-weight:600;letter-spacing:-.02em}
+.stat b{color:#00FF88}
+.signup input{background:#12121A;color:#E0E0E0;border-radius:0px}
+body{background:radial-gradient(circle at 18% 12%,#00FF8840,transparent 42%),radial-gradient(circle at 82% 24%,#FF00FF38,transparent 40%),#0A0A0F}
+.top,.board,.card,.stat,.signup form{backdrop-filter:blur(20px) saturate(170%);-webkit-backdrop-filter:blur(20px) saturate(170%)}
+.btn{box-shadow:0 0 26px #00FF8866}
+.hero h1{text-shadow:0 0 30px #00FF8880,-2px 0 #FF0000,2px 0 #00FFFF}
+body::after{content:'';position:fixed;inset:0;z-index:60;pointer-events:none;opacity:.16;background:repeating-linear-gradient(0deg,transparent 0 2px,rgba(0,0,0,.55) 2px 3px)}
+.card:nth-child(2) .ico{background:#FF00FF}
+a:hover{color:#00FF88}
+.stat{padding:14px 16px}
+@media (max-width:560px){.stat{padding:12px}}

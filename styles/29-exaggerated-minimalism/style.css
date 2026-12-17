@@ -1,0 +1,32 @@
+/* Exaggerated Minimalism · 夸张极简 — 超大字号、极端留白、只留一个高亮色 */
+
+:root {
+--bg:#FFFFFF;--surface:#FFFFFF;--text:#000000;--muted:#8C8C8C;--line:#EAEAEA;
+--accent:#FF4D00;--accent2:#000000;--onaccent:#FFFFFF;--radius:0px;--shadow:none;--border:none;
+--fh:'Space Grotesk',system-ui,sans-serif;--fb:'Inter',system-ui,sans-serif;--fw:500;--tr:-.055em;--wrap:1240px;
+}
+
+body{background:#FFF}
+.top{border-bottom:none;padding:28px 28px}
+.hero{padding:150px 0 110px}
+.hero h1{font-size:clamp(56px,11vw,150px);line-height:1;font-weight:500;letter-spacing:-.06em;max-width:11em}
+.hero h1 span{color:#FF4D00}
+.hero .lede{margin-top:40px;font-size:18px;max-width:24em;color:#000}
+.eyebrow{border:none;padding:0;color:#FF4D00;letter-spacing:.22em;margin-bottom:30px;font-size:11px}
+.cta{margin-top:44px}
+.btn{background:#000;color:#FFF;border:none;border-radius:999px;padding:18px 34px;font-size:15px}
+.ghost{background:transparent;border:none;padding:18px 6px;text-decoration:underline;text-underline-offset:6px;font-size:15px}
+.card{background:transparent;border:none;box-shadow:none;padding:0 40px 0 0}
+.card .ico{background:transparent;color:#FF4D00;width:auto;height:auto;font-size:11px;letter-spacing:.16em;justify-content:flex-start;margin-bottom:10px}
+.card h3{font-size:19px;font-weight:500;letter-spacing:-.03em}
+.features{border-top:1px solid #EAEAEA;padding-top:44px;gap:48px;padding-bottom:110px}
+.board{background:#F7F7F7;border:none;border-radius:0;padding:34px;box-shadow:none}
+.task{background:#FFF;border:none;border-radius:0;padding:14px 16px}
+.stats{border-color:#EAEAEA;padding-top:40px;padding-bottom:40px}
+.stat{border-left:none;padding-left:0}
+.stat b{font-size:44px;font-weight:500;letter-spacing:-.05em}
+.signup{border-top:1px solid #EAEAEA;padding-top:100px;padding-bottom:110px}
+.signup h2{font-size:clamp(32px,4.4vw,58px);line-height:.98;letter-spacing:-.045em}
+.signup form{background:#F7F7F7;border:none;border-radius:0;padding:6px}
+.signup input{background:transparent;border:none;border-radius:0}
+.signup .btn{border-radius:0}

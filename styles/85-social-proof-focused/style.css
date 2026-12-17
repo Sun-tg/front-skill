@@ -1,0 +1,29 @@
+/* Social Proof-Focused · 社会证明型 — 评价卡片、客户标灰网格与数字滚动 */
+
+:root {
+--bg:#F9FAFB;--surface:#FFFFFF;--text:#111111;--muted:#6B7280;--line:#E2E2E6;
+--accent:#FBBF24;--accent2:#FBBF24;--onaccent:#0A0A0A;--radius:14px;--shadow:0 8px 24px -14px rgba(0,0,0,.25);
+--border:1px solid #E2E2E6;--fh:'JetBrains Mono','SF Mono',ui-monospace,monospace;--fb:'JetBrains Mono','SF Mono',ui-monospace,monospace;--fw:600;--tr:-.02em;--gap:24px;
+}
+
+body{background:#F9FAFB}
+.top{background:#FFFFFF;border-bottom:1px solid #E2E2E6}
+.board,.card,.stat,.signup form{background:#FFFFFF;border:1px solid #E2E2E6;border-radius:14px;box-shadow:0 8px 24px -14px rgba(0,0,0,.25)}
+.card .ico{background:#FBBF24;color:#0A0A0A;border-radius:14px}
+.eyebrow{background:#FFFFFF;color:#FBBF24;border-radius:14px}
+.btn{background:#FBBF24;color:#0A0A0A;border-radius:14px}
+.ghost{background:#FFFFFF;color:#111111;border:1px solid #E2E2E6;border-radius:14px}
+.task{background:#FFFFFF;border-radius:14px}
+.hero h1{font-size:clamp(36px,5.6vw,72px);font-weight:600;letter-spacing:-.02em}
+.stat b{color:#FBBF24}
+.signup input{background:#FFFFFF;color:#111111;border-radius:14px}
+.stats{grid-template-columns:repeat(4,1fr);gap:16px}
+.stat{text-align:center}
+.features .card{background:#FFFFFF}
+.card:nth-child(2) .ico{background:#FBBF24}
+a:hover{color:#FBBF24}
+
+@media (max-width:900px){.stats{grid-template-columns:repeat(2,1fr);gap:14px}}
+@media (max-width:380px){.stats{grid-template-columns:1fr}}
+.stat{padding:14px 16px}
+@media (max-width:560px){.stat{padding:12px}}

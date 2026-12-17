@@ -1,0 +1,26 @@
+/* Aurora UI · 极光渐变 — 蓝紫青多层光晕、柔和模糊、冷色流体 */
+
+:root {
+--bg:#070B18;--surface:rgba(255,255,255,.045);--text:#F0F4FF;--muted:#96A0C2;
+--line:rgba(255,255,255,.12);--accent:#0080FF;--accent2:#FF1493;--onaccent:#FFFFFF;
+--radius:20px;--shadow:0 24px 60px -24px rgba(0,128,255,.55);--border:1px solid rgba(255,255,255,.10);
+--fh:'Space Grotesk',system-ui,sans-serif;--fb:'Inter',system-ui,sans-serif;--fw:600;--tr:-.025em;
+}
+
+body{background:#070B18;overflow-x:hidden}
+body::before{content:'';position:fixed;inset:-30%;z-index:0;background:radial-gradient(ellipse at 24% 16%,#0080FF5C,transparent 42%),radial-gradient(ellipse at 72% 28%,#8B5CF64D,transparent 40%),radial-gradient(ellipse at 44% 82%,#FF14933D,transparent 42%);filter:blur(70px);animation:drift 20s ease-in-out infinite alternate;pointer-events:none}
+@keyframes drift{to{transform:translate3d(4%,-3%,0) scale(1.08)}}
+.top,.board,.card,.stat,.signup form{position:relative;z-index:1;background:rgba(255,255,255,.045);backdrop-filter:blur(18px);border:1px solid rgba(255,255,255,.10)}
+.top{background:rgba(7,11,24,.5)}
+.card:hover{background:rgba(255,255,255,.07);transform:translateY(-3px)}
+.card .ico{background:linear-gradient(135deg,#0080FF,#8B5CF6);color:#FFF}
+.btn{background:linear-gradient(90deg,#0080FF,#8B5CF6);color:#FFF;border:none;box-shadow:0 14px 32px -12px rgba(0,128,255,.75)}
+.ghost{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.18);color:#F0F4FF}
+.task{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.08)}
+.hero h1{background:linear-gradient(100deg,#FFFFFF 28%,#7FC4FF 62%,#FF9BD2);-webkit-background-clip:text;background-clip:text;color:transparent}
+.stat b{color:#7FC4FF}
+.board-head span{color:#FF1493}
+.board-head span::before{background:#FF1493}
+.signup input{background:rgba(255,255,255,.04);border-color:rgba(255,255,255,.12);color:#F0F4FF}
+.stat{padding:14px 16px}
+@media (max-width:560px){.stat{padding:12px}}

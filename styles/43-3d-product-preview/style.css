@@ -1,0 +1,27 @@
+/* 3D Product Preview · 3D 产品预览 — 产品为主角、中性浅灰承托、大留白环绕 */
+
+:root {
+--bg:#F2F2F4;--surface:#FFFFFF;--text:#16171A;--muted:#6E7076;--line:#E4E4E8;
+--accent:#16171A;--accent2:#3A6DF0;--onaccent:#FFFFFF;--radius:22px;
+--shadow:0 30px 60px -30px rgba(22,23,26,.32);--border:1px solid #E7E7EB;
+--fh:'Space Grotesk',system-ui,sans-serif;--fb:'Inter',system-ui,sans-serif;--fw:600;--tr:-.035em;
+}
+
+body{background:#F2F2F4}
+.hero h1{font-size:clamp(38px,5.4vw,66px);line-height:1.04;letter-spacing:-.045em}
+.hero{padding:90px 0 56px}
+.board{background:linear-gradient(165deg,#FFFFFF,#F7F7F9);border:1px solid #E7E7EB;border-radius:26px;padding:0;overflow:hidden;box-shadow:0 40px 80px -40px rgba(22,23,26,.4)}
+.board-head{padding:16px 20px;border-bottom:1px solid #EDEDF1;margin:0}
+.cols{padding:20px}
+.stage{perspective:1200px}
+.card{background:#FFF;border:1px solid #E7E7EB;border-radius:18px}
+.card .ico{background:#16171A;color:#FFF;border-radius:10px}
+.btn{background:#16171A;color:#FFF;border:none;border-radius:999px;padding:15px 30px}
+.ghost{background:transparent;border:1px solid #D8D8DE;color:#16171A;border-radius:999px}
+.task{background:#FFF;border:1px solid #E7E7EB;border-radius:14px;box-shadow:0 10px 20px -14px rgba(22,23,26,.3)}
+.stat{border-left:none;padding-left:0}
+.stat b{font-size:32px;letter-spacing:-.04em}
+.stats{border-color:#E4E4E8}
+.eyebrow{background:#E9E9EE;border:none;color:#4A4B52}
+.signup form{background:#FFF;border:1px solid #E7E7EB;border-radius:999px}
+.signup input{background:#F5F5F7;border:none;border-radius:999px}

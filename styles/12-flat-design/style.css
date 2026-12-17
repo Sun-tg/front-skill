@@ -1,0 +1,25 @@
+/* Flat Design · 扁平化 — 纯色、零阴影、零渐变、限色四到六种 */
+
+:root {
+--bg:#FFFFFF;--surface:#F7F9FB;--text:#1F2933;--muted:#66707A;--line:#E3E8ED;
+--accent:#E63946;--accent2:#2A9D8F;--onaccent:#FFFFFF;--radius:4px;--shadow:none;--border:none;
+--fh:'Inter',sans-serif;--fb:'Inter',sans-serif;--fw:600;--tr:-.015em;
+}
+
+body{background:#FFF}
+.card{background:#F7F9FB;border:none;box-shadow:none}
+.card:nth-child(2){background:#FDF0F1}
+.card:nth-child(3){background:#EAF6F4}
+.card .ico{background:#E63946;color:#FFF;border-radius:4px;font-size:13px}
+.card:nth-child(2) .ico{background:#E76F51}
+.card:nth-child(3) .ico{background:#2A9D8F}
+.btn{background:#E63946;color:#FFF;border:none;border-radius:4px;box-shadow:none}
+.ghost{background:#F1F4F7;color:#1F2933;border:none;border-radius:4px}
+.board{background:#F7F9FB;border:none;box-shadow:none}
+.task{background:#FFF;border:none;border-bottom:3px solid #E3E8ED;border-radius:0}
+.board-head{border-bottom:2px solid #E3E8ED}
+.stat b{color:#E63946}
+.stats{border-color:#E3E8ED}
+.signup form{background:#F7F9FB;border:none}
+.signup input{border:1px solid #E3E8ED;border-radius:4px;background:#FFF}
+.eyebrow{background:#E63946;color:#FFF;border:none;border-radius:4px;letter-spacing:.08em}

@@ -1,0 +1,36 @@
+/* E-Ink / Paper · 电子墨水 / 纸张 — 米白纸基、墨黑衬线、无阴影无渐变 */
+
+:root {
+--bg:#FDFBF7;--surface:#FDFBF7;--text:#1A1A1A;--muted:#5A5A5A;--line:#D9D5CC;
+--accent:#1A1A1A;--accent2:#8A6A4A;--onaccent:#FDFBF7;--radius:2px;--shadow:none;
+--border:1px solid #D9D5CC;--fh:'Fraunces',Georgia,serif;--fb:'Fraunces',Georgia,serif;
+--fw:400;--tr:0;--wrap:1000px;
+}
+
+body{background:#FDFBF7;line-height:1.75}
+.top{border-bottom:1px solid #D9D5CC;background:#FDFBF7}
+.top nav a{font-family:'Inter',system-ui,sans-serif;font-size:13px;color:#5A5A5A;letter-spacing:.02em}
+.hero{padding:100px 0 60px}
+.hero h1{font-size:clamp(34px,4.8vw,58px);line-height:1.16;letter-spacing:0;font-weight:400}
+.hero .lede{font-size:17.5px;line-height:1.8;max-width:27em}
+.eyebrow{border:none;padding:0;letter-spacing:.2em;font-size:10.5px;color:#8A6A4A;text-transform:uppercase}
+.card{background:transparent;border:none;border-top:1px solid #D9D5CC;border-radius:0;padding:22px 0 0;box-shadow:none}
+.card .ico{background:transparent;color:#8A6A4A;border:1px solid #D9D5CC;border-radius:50%;width:28px;height:28px;font-size:10px}
+.card h3{font-size:18px;font-weight:400;font-family:'Fraunces',serif}
+.card p{font-size:14px;line-height:1.75;color:#3D3D3D}
+.features{gap:36px;border-top:none;padding-top:30px}
+.btn{background:#1A1A1A;color:#FDFBF7;border:none;border-radius:2px;font-family:'Inter',sans-serif;font-size:14px}
+.ghost{background:transparent;border:1px solid #1A1A1A;border-radius:2px;font-family:'Inter',sans-serif;font-size:14px}
+.board{background:transparent;border:1px solid #1A1A1A;box-shadow:none;padding:26px}
+.task{background:transparent;border:none;border-left:2px solid #D9D5CC;border-radius:0;padding-left:12px}
+.board-head{border-bottom:1px solid #1A1A1A}
+.stat{border-left:1px solid #D9D5CC;padding-left:16px}
+.stat:first-child{border-left:none;padding-left:0}
+.stat b{font-weight:400;font-size:32px;font-family:'Fraunces',serif}
+.stats{border-color:#D9D5CC}
+.signup{border-top:1px solid #D9D5CC}
+.signup h2{font-weight:400;font-size:clamp(24px,3vw,36px)}
+.signup form{background:transparent;border:1px solid #1A1A1A;border-radius:2px;padding:5px}
+.signup input{background:transparent;border:none;border-radius:0;font-family:'Inter',sans-serif;font-size:13.5px}
+.signup .btn{border-radius:0}
+footer{border-color:#D9D5CC;font-family:'Inter',sans-serif}

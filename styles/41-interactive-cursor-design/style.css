@@ -1,0 +1,28 @@
+/* Interactive Cursor Design · 交互光标设计 — 指针即主体：跟随光圈、磁吸与轨迹反馈 */
+
+:root {
+--bg:#0B0B0F;--surface:#15151C;--text:#F5F5F7;--muted:#8A8A95;--line:#26262F;
+--accent:#7CFFB2;--accent2:#FF7CE5;--onaccent:#0B0B0F;--radius:14px;
+--shadow:0 0 40px -10px rgba(124,255,178,.45);--border:1px solid #26262F;
+--fh:'Space Grotesk',system-ui,sans-serif;--fb:'Inter',system-ui,sans-serif;--fw:600;--tr:-.03em;
+}
+
+body{background:#0B0B0F;cursor:crosshair}
+body::after{content:'';position:fixed;width:260px;height:260px;border-radius:50%;background:radial-gradient(circle,rgba(124,255,178,.13),transparent 70%);left:60%;top:22%;z-index:0;pointer-events:none;animation:wander 14s ease-in-out infinite alternate}
+@keyframes wander{to{transform:translate(-180px,140px) scale(1.2)}}
+.top,.hero,.features,.stats,.signup,footer{position:relative;z-index:1}
+.hero h1{font-size:clamp(40px,6vw,74px);line-height:1;letter-spacing:-.04em}
+.hero h1 span{color:#7CFFB2}
+.card{background:#15151C;border:1px solid #26262F;transition:border-color .25s,background .25s}
+.card:hover{border-color:#3A3A47;background:#191921}
+.card .ico{background:rgba(124,255,178,.13);color:#7CFFB2;border:1px solid rgba(124,255,178,.3);border-radius:50%}
+.card:hover .ico{box-shadow:0 0 22px rgba(124,255,178,.4)}
+.btn{background:#7CFFB2;color:#0B0B0F;border:none}
+.btn:hover{filter:none;box-shadow:0 0 26px rgba(124,255,178,.5)}
+.ghost{background:transparent;border:1px solid #2E2E3A;color:#F5F5F7}
+.ghost:hover{border-color:#7CFFB2;color:#7CFFB2}
+.board{background:#101016;border:1px solid #26262F}
+.task{border:1px solid #26262F;background:#15151C;transition:border-color .2s,transform .2s}
+.task:hover{border-color:rgba(124,255,178,.45);transform:translateX(5px)}
+.stat b{color:#7CFFB2}
+.eyebrow{border-color:#2E2E3A;color:#8A8A95}

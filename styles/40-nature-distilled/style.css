@@ -1,0 +1,27 @@
+/* Nature Distilled · 自然提炼 — 陶土沙色奶油、温暖低饱和、柔和圆角 */
+
+:root {
+--bg:#F7F1E6;--surface:#FFFCF5;--text:#33291F;--muted:#7A6957;--line:#E0D5C3;
+--accent:#B5651D;--accent2:#7A8B5C;--onaccent:#FFFCF5;--radius:20px;
+--shadow:0 14px 30px -20px rgba(120,90,60,.45);--border:1px solid #E6DCCB;
+--fh:'Fraunces',Georgia,serif;--fb:'Inter',system-ui,sans-serif;--fw:500;--tr:-.01em;
+}
+
+body{background:#F7F1E6}
+.hero h1{font-family:'Fraunces',Georgia,serif;font-weight:500;font-size:clamp(36px,5.4vw,64px);line-height:1.08}
+.hero h1 span{color:#B5651D;font-style:italic}
+.hero .lede{font-size:16.5px;line-height:1.72;color:#5F5245}
+.top{background:rgba(247,241,230,.92);backdrop-filter:blur(12px);border-bottom:1px solid #E6DCCB}
+.card{background:#FFFCF5;border:1px solid #E6DCCB;border-radius:20px;box-shadow:0 16px 32px -24px rgba(120,90,60,.55)}
+.card .ico{background:#F0E4D3;color:#B5651D;border-radius:12px}
+.btn{background:#B5651D;color:#FFFCF5;border:none;border-radius:12px}
+.ghost{background:transparent;border:1px solid #D6C9B4;color:#33291F;border-radius:12px}
+.board{background:#FFFCF5;border:1px solid #E6DCCB;border-radius:22px}
+.task{background:#F7F1E6;border:1px solid #E6DCCB;border-radius:12px}
+.stat{border-left:2px solid #B5651D;padding-left:18px}
+.stat:first-child{border-left:none;padding-left:0}
+.stat b{color:#B5651D;font-family:'Fraunces',serif}
+.stats{border-color:#E0D5C3}
+.eyebrow{background:#EFE5D3;border:none;color:#7A6957}
+.signup form{background:#FFFCF5;border:1px solid #E6DCCB;border-radius:18px}
+.signup input{background:#F7F1E6;border-color:#E0D5C3;border-radius:10px}

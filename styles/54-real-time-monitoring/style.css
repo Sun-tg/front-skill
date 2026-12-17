@@ -1,0 +1,25 @@
+/* Real-Time Monitoring · 实时监控 — 状态脉冲、告警闪烁与流式数据 */
+
+:root {
+--bg:#FFFFFF;--surface:#FFFFFF;--text:#111111;--muted:#6B7280;--line:#E2E2E6;
+--accent:#FF0000;--accent2:#FFA500;--onaccent:#FFFFFF;--radius:14px;--shadow:0 8px 24px -14px rgba(0,0,0,.25);
+--border:1px solid #E2E2E6;--fh:-apple-system,'PingFang SC','Inter',system-ui,sans-serif;--fb:-apple-system,'PingFang SC','Inter',system-ui,sans-serif;--fw:600;--tr:-.02em;--gap:24px;
+}
+
+body{background:#FFFFFF}
+.top{background:#FFFFFF;border-bottom:1px solid #E2E2E6}
+.board,.card,.stat,.signup form{background:#FFFFFF;border:1px solid #E2E2E6;border-radius:14px;box-shadow:0 8px 24px -14px rgba(0,0,0,.25)}
+.card .ico{background:#FF0000;color:#FFFFFF;border-radius:14px}
+.eyebrow{background:#FFFFFF;color:#FF0000;border-radius:14px}
+.btn{background:#FF0000;color:#FFFFFF;border-radius:14px}
+.ghost{background:#FFFFFF;color:#111111;border:1px solid #E2E2E6;border-radius:14px}
+.task{background:#FFFFFF;border-radius:14px}
+.hero h1{font-size:clamp(36px,5.6vw,72px);font-weight:600;letter-spacing:-.02em}
+.stat b{color:#FF0000}
+.signup input{background:#FFFFFF;color:#111111;border-radius:14px}
+.btn{box-shadow:0 0 26px #FF000066}
+.hero h1{text-shadow:0 0 30px #FF000080}
+.card:nth-child(2) .ico{background:#FFA500}
+a:hover{color:#FF0000}
+.stat{padding:14px 16px}
+@media (max-width:560px){.stat{padding:12px}}
