@@ -86,6 +86,14 @@ description: "新拟态（Neumorphism）界面设计与实现：同色系柔和�
 - 表单 `.signup form`（外凸容器，`padding: 8px`）→ `input`（内凹）→ `.btn`。
 - 眉标 `.eyebrow`：小尺寸轻凸起。浮标 `.tag`：右下角深色胶囊按钮，点击后移除自身，不参与新拟态阴影体系。
 
+实现清单（对应 `references/implementation.md` 与 `references/style.csv` 的 `Implementation Checklist`）：
+
+1. 圆角 12–16px 保持一致。
+2. 阴影保持 2–3 层。
+3. 校验粉彩色板。
+4. 检查单色系配色。
+5. 按压动画 150ms 平滑过渡。
+
 ## 页面结构（模板）
 
 `assets/index.html` 是可直接运行的 Lumen 示例页：
@@ -114,7 +122,7 @@ description: "新拟态（Neumorphism）界面设计与实现：同色系柔和�
 
 ## 无障碍与性能
 
-- 规范评估：浅色 supported、深色 conditional、移动端 adaptable、RTL full、首选 auto、性能 `cost: low | drivers: none`。
+- 规范评估：浅色 supported、深色 conditional、移动端 adaptable、RTL full、首选 auto、性能 `cost: low | drivers: none`、转化导向 `◐ Medium`、框架兼容 `tailwind | css-in-js`。
 - 无障碍：`risk: high`，要求 `contrast-text-4.5, keyboard, visible-focus, reduced-motion`。
 - 正文 `#2C3440` 于 `#E6EBF2` 为 10.48:1；`--muted` `#5C6775` 为 4.8:1；`--accent` `#2A62D6` 为 4.59:1，均可用于正文级文字；`--onaccent` 白字于 `--accent` 为 5.5:1。不得用阴影替代焦点样式，必须保留可见 `:focus-visible` 轮廓。
 - 深色模式为 conditional：`style.css` 已在 `@media (prefers-color-scheme: dark)` 下重算令牌（基底 `#262A31`、正文 `#E8ECF2`、次级 `#A9B3C2`、强调 `#8FB4FF`、亮影 `#343B45`、暗影 `#1A1D22`），正文对基底 12.15:1、次级 6.8:1、强调 6.96:1。

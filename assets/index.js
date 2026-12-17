@@ -13,6 +13,7 @@
   var grid = document.getElementById('grid');
   var q = document.getElementById('q');
   var sortSel = document.getElementById('sort');
+  var statusSel = document.getElementById('status');
   var countEl = document.getElementById('count');
   var tabsEl = document.getElementById('tabs');
   var emptyEl = document.getElementById('empty');
@@ -42,6 +43,7 @@
   var COMPLEXITY_RANK = { 'Low': 0, 'Medium': 1, 'High': 2 };
 
   var activeType = 'all';
+  var activeStatus = 'all';
   var sortKey = 'no';
   var compareSet = new Set();
   var cardMap = new Map();
@@ -180,6 +182,7 @@
 
   function matches(item, term) {
     if (activeType !== 'all' && item.type !== activeType) return false;
+    if (activeStatus !== 'all' && item.status !== activeStatus) return false;
     if (!term) return true;
     var haystack = [
       item.nameEn, item.nameZh, item.oneLiner, item.keywords, item.aliases,
@@ -228,11 +231,9 @@
       : ordered.length + ' / ' + DATA.length + ' 种';
     emptyEl.hidden = ordered.length > 0;
 
-    requestAnimationFrame(function () {
-      ordered.forEach(function (item) {
-        var node = cardMap.get(item.no);
-        if (node) fitFrame(node.querySelector('.frame'));
-      });
+    ordered.forEach(function (item) {
+      var node = cardMap.get(item.no);
+      if (node) fitFrame(node.querySelector('.frame'));
     });
   }
 
@@ -250,6 +251,22 @@
         esc(TYPE_LABELS[type] || type) + ' ' + counts[type] + '</button>';
     });
     tabsEl.innerHTML = html;
+    tabsEl.setAttribute('role', 'tablist');
+    tabsEl.setAttribute('aria-label', '按类型筛选');
+    Array.prototype.forEach.call(tabsEl.querySelectorAll('.tab'), function (node, i) {
+      node.tabIndex = i === 0 ? 0 : -1;
+    });
+  }
+
+  function selectTab(tab, focus) {
+    activeType = tab.dataset.type;
+    Array.prototype.forEach.call(tabsEl.querySelectorAll('.tab'), function (node) {
+      var on = node === tab;
+      node.setAttribute('aria-selected', on ? 'true' : 'false');
+      node.tabIndex = on ? 0 : -1;
+    });
+    if (focus) tab.focus();
+    applyFilters();
   }
 
   /* ---------- focus & inert ---------- */
@@ -336,10 +353,29 @@
   }
 
   function swatchChips(list) {
-    if (!list || !list.length) return '';
+    if (!list || !list.length) return '<p class="note">源数据未给出可直接取用的色值，以主色与辅色的文字描述为准。</p>';
     return '<div class="chips">' + list.map(function (hex) {
       return '<span class="chip-color"><i style="background:' + esc(hex) + '"></i>' + esc(hex) + '</span>';
     }).join('') + '</div>';
+  }
+
+  function parentRow(item) {
+    if (!item.parent) return '';
+    var p = DATA.filter(function (d) { return d.id === item.parent; })[0];
+    if (!p) return '<div class="d-row"><dt>父风格</dt><dd>' + esc(item.parent) + '</dd></div>';
+    return '<div class="d-row"><dt>父风格</dt><dd><button class="d-link js-parent" type="button" data-no="' + p.no + '">' +
+      esc(formatNo(p.no) + ' · ' + p.nameEn) + '</button></dd></div>';
+  }
+
+  function chipList(list) {
+    if (!list || !list.length) return '';
+    return '<div class="chips">' + list.map(function (text) {
+      return '<span class="chip-text">' + esc(text) + '</span>';
+    }).join('') + '</div>';
+  }
+
+  function splitList(value) {
+    return String(value || '').split(/\s*[|,;，、]\s*/).filter(Boolean);
   }
 
   function openDrawer(item, trigger) {
@@ -372,13 +408,19 @@
           ['性能', item.performance],
           ['无障碍', item.accessibility],
           ['框架', item.frameworks],
-          ['替代项', item.replacementId]
+          ['标识', item.id],
+          ['替代项', item.replacementId],
+          ['替代域', item.replacementDomain]
         ]) +
+      parentRow(item) +
       '</dl></section>' +
 
       '<section class="d-sec"><h3>配色</h3><dl class="d-rows">' +
         rows([['主色', item.primary], ['辅色', item.secondary]]) +
       '</dl>' + swatchChips(item.swatches) + '</section>' +
+
+      (item.aliases ? '<section class="d-sec"><h3>别名</h3>' + chipList(splitList(item.aliases)) + '</section>' : '') +
+      (item.keywords ? '<section class="d-sec"><h3>关键词</h3>' + chipList(splitList(item.keywords)) + '</section>' : '') +
 
       '<section class="d-sec"><h3>效果与动效</h3><p class="d-one">' + esc(item.effects) + '</p></section>' +
 
@@ -551,15 +593,31 @@
       sortKey = sortSel.value;
       applyFilters();
     });
+    if (statusSel) {
+      statusSel.addEventListener('change', function () {
+        activeStatus = statusSel.value;
+        applyFilters();
+      });
+    }
 
     tabsEl.addEventListener('click', function (event) {
       var tab = event.target.closest('.tab');
+      if (tab) selectTab(tab, false);
+    });
+
+    tabsEl.addEventListener('keydown', function (event) {
+      var tab = event.target.closest('.tab');
       if (!tab) return;
-      activeType = tab.dataset.type;
-      Array.prototype.forEach.call(tabsEl.querySelectorAll('.tab'), function (node) {
-        node.setAttribute('aria-selected', node === tab ? 'true' : 'false');
-      });
-      applyFilters();
+      var list = Array.prototype.slice.call(tabsEl.querySelectorAll('.tab'));
+      var i = list.indexOf(tab);
+      var next = null;
+      if (event.key === 'ArrowRight') next = list[(i + 1) % list.length];
+      else if (event.key === 'ArrowLeft') next = list[(i - 1 + list.length) % list.length];
+      else if (event.key === 'Home') next = list[0];
+      else if (event.key === 'End') next = list[list.length - 1];
+      if (!next) return;
+      event.preventDefault();
+      selectTab(next, true);
     });
 
     grid.addEventListener('click', function (event) {
@@ -576,7 +634,12 @@
     scrim.addEventListener('click', closeDrawer);
 
     drawer.addEventListener('click', function (event) {
-      if (event.target.id === 'drawerClose') closeDrawer();
+      if (event.target.id === 'drawerClose') { closeDrawer(); return; }
+      var parentLink = event.target.closest('.js-parent');
+      if (parentLink) {
+        var pItem = DATA.filter(function (d) { return d.no === Number(parentLink.dataset.no); })[0];
+        if (pItem) openDrawer(pItem, lastFocus);
+      }
     });
 
     compareClear.addEventListener('click', function () {

@@ -44,7 +44,8 @@ window.STYLE_DATA = [
   ],
   "cssKeywords": "display: grid, gap: 2rem, font-family: sans-serif, color: #000 or #FFF, max-width: 1200px, clean borders, no box-shadow unless necessary",
   "aiPrompt": "Design a minimalist landing page. Use: white space, geometric layouts, sans-serif fonts, high contrast, grid-based structure, essential elements only. Avoid shadows and gradients. Focus on clarity and functionality.",
-  "aliases": "Minimal|Minimalism|Minimalism (Frame)"
+  "aliases": "Minimal|Minimalism|Minimalism (Frame)",
+  "parent": ""
  },
  {
   "no": 2,
@@ -90,7 +91,8 @@ window.STYLE_DATA = [
   ],
   "cssKeywords": "border-radius: 12-16px, box-shadow: -5px -5px 15px rgba(0,0,0,0.1), 5px 5px 15px rgba(255,255,255,0.8), background: linear-gradient(145deg, color1, color2), transform: scale on press",
   "aiPrompt": "Create a neumorphic UI with soft 3D effects. Use light pastels, rounded corners (12-16px), subtle soft shadows (multiple layers), no hard lines, monochromatic color scheme with light/dark variations. Embossed/debossed effect on interactive elements.",
-  "aliases": ""
+  "aliases": "",
+  "parent": ""
  },
  {
   "no": 3,
@@ -136,7 +138,8 @@ window.STYLE_DATA = [
   ],
   "cssKeywords": "backdrop-filter: blur(15px), background: rgba(255, 255, 255, 0.15), border: 1px solid rgba(255,255,255,0.2), -webkit-backdrop-filter: blur(15px), z-index layering for depth",
   "aiPrompt": "Design a glassmorphic interface with frosted glass effect. Use backdrop blur (10-20px), translucent overlays (rgba 10-30% opacity), vibrant background colors, subtle borders, light source reflection, layered depth. Perfect for modern overlays and cards.",
-  "aliases": ""
+  "aliases": "",
+  "parent": ""
  },
  {
   "no": 4,
@@ -186,7 +189,8 @@ window.STYLE_DATA = [
   ],
   "cssKeywords": "border-radius: 0px, transition: none or 0s, font-family: system-ui or monospace, font-weight: 700+, border: visible 2-4px, colors: #FF0000, #0000FF, #FFFF00, #000000, #FFFFFF",
   "aiPrompt": "Create a brutalist design with raw, unpolished, stark aesthetic. Use pure primary colors (red, blue, yellow), black & white, no smooth transitions (instant), sharp corners, bold large typography, visible grid lines, default system fonts, intentional 'broken' design elements.",
-  "aliases": ""
+  "aliases": "",
+  "parent": ""
  },
  {
   "no": 5,
@@ -234,7 +238,8 @@ window.STYLE_DATA = [
   ],
   "cssKeywords": "transform: translate3d, perspective: 1000px, WebGL canvas, Three.js/Babylon.js library, box-shadow: complex multi-layer, background: complex gradients, filter: drop-shadow()",
   "aiPrompt": "Build an immersive 3D interface using realistic textures, 3D models (Three.js/Babylon.js), complex shadows, realistic lighting, parallax scrolling (3-5 layers), physics-based motion. Include skeuomorphic elements with tactile detail.",
-  "aliases": ""
+  "aliases": "",
+  "parent": ""
  },
  {
   "no": 6,
@@ -285,7 +290,8 @@ window.STYLE_DATA = [
   ],
   "cssKeywords": "display: flex/grid with large gaps (48px+), font-size: 32px+, background: animated patterns (CSS), color: neon/vibrant colors, animation: continuous pattern movement",
   "aiPrompt": "Design an energetic, vibrant interface with bold block layouts, geometric shapes, high color contrast, large typography (32px+), animated background patterns, duotone effects. Perfect for startups and youth-focused apps. Use 4-6 contrasting colors from complementary/triadic schemes.",
-  "aliases": "Vibrant & Block"
+  "aliases": "Vibrant & Block",
+  "parent": ""
  },
  {
   "no": 7,
@@ -337,7 +343,8 @@ window.STYLE_DATA = [
   ],
   "cssKeywords": "background: #000000 or #121212, color: #FFFFFF or #E0E0E0, text-shadow: 0 0 10px neon-color (sparingly), filter: brightness(0.8) if needed, color-scheme: dark",
   "aiPrompt": "Create an OLED-optimized dark interface with deep black (#000000), dark grey (#121212), midnight blue accents. Use minimal glow effects, vibrant neon accents (green, blue, gold, purple), high contrast text. Optimize for eye comfort and OLED power saving.",
-  "aliases": "Dark Mode"
+  "aliases": "Dark Mode",
+  "parent": ""
  },
  {
   "no": 8,
@@ -380,7 +387,8 @@ window.STYLE_DATA = [
   ],
   "cssKeywords": "color-contrast: 7:1+, font-size: 16px+, outline: 3-4px on :focus-visible, aria-label, role attributes, @media (prefers-reduced-motion), touch-target: 44x44px, cursor: pointer",
   "aiPrompt": "Design toward enhanced accessibility criteria; verify complete-page conformance. Include: high contrast (7:1+), large text (16px+), keyboard navigation, screen reader compatibility, focus states visible (3-4px ring), semantic HTML, ARIA labels, skip links, reduced motion support (prefers-reduced-motion), 44x44px touch targets.",
-  "aliases": ""
+  "aliases": "",
+  "parent": ""
  },
  {
   "no": 9,
@@ -427,7 +435,8 @@ window.STYLE_DATA = [
   ],
   "cssKeywords": "border-radius: 16-24px, border: 3-4px solid, box-shadow: inset -2px -2px 8px, 4px 4px 8px, background: pastel-gradient, animation: soft bounce (cubic-bezier 0.34, 1.56)",
   "aiPrompt": "Design a playful, toy-like interface with soft 3D, chunky elements, bubbly aesthetic, rounded edges (16-24px), thick borders (3-4px), double shadows (inner + outer), pastel colors, smooth animations. Perfect for children's apps and creative tools.",
-  "aliases": "Claymorphism (for patients)"
+  "aliases": "Claymorphism (for patients)",
+  "parent": ""
  },
  {
   "no": 10,
@@ -473,7 +482,8 @@ window.STYLE_DATA = [
   ],
   "cssKeywords": "background: conic-gradient or radial-gradient with multiple stops, animation: @keyframes gradient (8-12s), background-size: 200% 200%, filter: saturate(1.2), blend-mode: screen or multiply",
   "aiPrompt": "Create a vibrant gradient interface inspired by Northern Lights with mesh gradients, smooth color blends, flowing animations. Use complementary color pairs (blue-orange, purple-yellow), flowing background gradients, subtle continuous animations (8-12s loops), iridescent effects.",
-  "aliases": ""
+  "aliases": "",
+  "parent": ""
  },
  {
   "no": 11,
@@ -526,7 +536,8 @@ window.STYLE_DATA = [
   ],
   "cssKeywords": "color: neon colors (#0080FF, #FF006E, #00FFFF), text-shadow: 0 0 10px neon, background: #000 or #1A1A2E, font-family: monospace, animation: glitch (skew+offset), filter: hue-rotate",
   "aiPrompt": "Build a retro-futuristic (cyberpunk/vaporwave) interface with neon colors (blue, pink, cyan), deep black background, 80s aesthetic, CRT scanlines, glitch effects, neon glow text/borders, monospace fonts, geometric patterns. Use neon text-shadow and animated glitch effects.",
-  "aliases": ""
+  "aliases": "",
+  "parent": ""
  },
  {
   "no": 12,
@@ -569,7 +580,8 @@ window.STYLE_DATA = [
   ],
   "cssKeywords": "box-shadow: none, background: solid color, border-radius: 0-4px, color: solid (no gradients), fill: solid, stroke: 1-2px, font: bold sans-serif, icons: simplified SVG",
   "aiPrompt": "Create a flat, 2D interface with bold colors, no shadows/gradients, clean lines, simple geometric shapes, icon-heavy, typography-focused, minimal ornamentation. Use 4-6 solid, bright colors in a limited palette with high saturation.",
-  "aliases": ""
+  "aliases": "",
+  "parent": ""
  },
  {
   "no": 13,
@@ -611,7 +623,8 @@ window.STYLE_DATA = [
   ],
   "cssKeywords": "background: complex gradient (8-12 stops), box-shadow: realistic multi-layer, background-image: texture overlay (noise, grain), filter: drop-shadow, transform: scale on press (300-500ms)",
   "aiPrompt": "Design a realistic, textured interface with 3D depth, real-world metaphors (leather, wood, metal), complex gradients (8-12 stops), realistic shadows, grain/texture overlays, tactile press animations. Perfect for premium/luxury products.",
-  "aliases": ""
+  "aliases": "",
+  "parent": ""
  },
  {
   "no": 14,
@@ -653,7 +666,8 @@ window.STYLE_DATA = [
   ],
   "cssKeywords": "platform material, adaptive translucency, lensing, refraction, reduced transparency, reduced motion",
   "aiPrompt": "Apply Apple Liquid Glass sparingly to navigation and controls. Use dynamic translucent material, lensing, and fluid transitions while keeping content clear. Respect reduced transparency and reduced motion settings.",
-  "aliases": "Apple Liquid Glass"
+  "aliases": "Apple Liquid Glass",
+  "parent": ""
  },
  {
   "no": 15,
@@ -698,7 +712,8 @@ window.STYLE_DATA = [
   ],
   "cssKeywords": "animation: @keyframes scroll-reveal, transform: translateY/X, Intersection Observer API, will-change: transform, scroll-behavior: smooth, animation-duration: 300-400ms",
   "aiPrompt": "Build an animation-heavy interface with scroll-triggered animations, microinteractions, parallax scrolling (3-5 layers), smooth transitions (300-400ms), entrance animations, page transitions. Use Intersection Observer for scroll effects, transform for performance, GPU acceleration.",
-  "aliases": ""
+  "aliases": "",
+  "parent": ""
  },
  {
   "no": 16,
@@ -744,7 +759,8 @@ window.STYLE_DATA = [
   ],
   "cssKeywords": "animation: short 50-100ms, transition: hover states, @media (hover: hover) for desktop, :active for press, haptic-feedback CSS/API, loading animation smooth loop",
   "aiPrompt": "Design with delightful micro-interactions: small 50-100ms animations, gesture-based responses, tactile feedback, loading spinners, success/error states, subtle hover effects, haptic feedback triggers for mobile. Focus on responsive, contextual interactions.",
-  "aliases": ""
+  "aliases": "",
+  "parent": ""
  },
  {
   "no": 17,
@@ -787,7 +803,8 @@ window.STYLE_DATA = [
   ],
   "cssKeywords": "aria-* attributes complete, role attributes semantic, focus-visible: 3-4px ring, color-contrast: 7:1+, @media (prefers-reduced-motion), alt text on all images, form labels properly associated",
   "aiPrompt": "Design for universal accessibility: high contrast (7:1+), large text (16px+), keyboard-only navigation, screen reader optimization, enhanced accessibility criteria with complete-page verification, symbol-based color indicators (not color-only), haptic feedback, voice interaction support, reduced motion options.",
-  "aliases": ""
+  "aliases": "",
+  "parent": ""
  },
  {
   "no": 18,
@@ -833,7 +850,8 @@ window.STYLE_DATA = [
   ],
   "cssKeywords": "voice-commands: Web Speech API, gesture-detection: touch events, AI-predictions: hidden by default (reveal on hover), progressive-disclosure: show on demand, minimal UI visible",
   "aiPrompt": "Create a voice-first, gesture-based, AI-driven interface with minimal visible UI, progressive disclosure, voice recognition UI, gesture detection, AI predictions, smart suggestions, context-aware actions. Hide controls until needed.",
-  "aliases": ""
+  "aliases": "",
+  "parent": ""
  },
  {
   "no": 19,
@@ -879,7 +897,8 @@ window.STYLE_DATA = [
   ],
   "cssKeywords": "box-shadow: softer multi-layer (0 2px 4px), background: improved contrast pastels, border-radius: 8-12px, animation: 200-300ms smooth, outline: 2-3px on focus, contrast: 4.5:1+",
   "aiPrompt": "Design evolved neumorphism with improved contrast (measured contrast targets), modern aesthetics, subtle depth, accessibility focus. Use soft shadows (softer than flat but clearer than pure neumorphism), better color hierarchy, improved focus states, modern 200-300ms animations.",
-  "aliases": ""
+  "aliases": "",
+  "parent": ""
  },
  {
   "no": 20,
@@ -927,7 +946,8 @@ window.STYLE_DATA = [
   ],
   "cssKeywords": "display: grid, grid-template-columns: repeat(12, 1fr), gap: 8px, padding: 12px, font-size: 12-14px, overflow: auto for tables, compact card design, sticky headers",
   "aiPrompt": "Design a data-dense dashboard. Use: multiple chart widgets, KPI cards row, data tables with sorting, minimal padding (8-12px), efficient grid layout, filter sidebar, dense but readable typography, maximum information density.",
-  "aliases": "Data-Dense"
+  "aliases": "Data-Dense",
+  "parent": ""
  },
  {
   "no": 21,
@@ -977,7 +997,8 @@ window.STYLE_DATA = [
   ],
   "cssKeywords": "border: 3px solid black, box-shadow: 5px 5px 0px black, colors: #FFDB58 #FF6B6B #4ECDC4, font-weight: 700, no gradients",
   "aiPrompt": "Design a neubrutalist interface. Use: high contrast, hard black borders (3px+), bright pop colors, no blur, sharp or slightly rounded corners, bold typography, hard shadows (offset 4px 4px), raw aesthetic but functional.",
-  "aliases": ""
+  "aliases": "",
+  "parent": ""
  },
  {
   "no": 22,
@@ -1023,7 +1044,8 @@ window.STYLE_DATA = [
   ],
   "cssKeywords": "display: grid, grid-template-columns: repeat(4, 1fr), grid-auto-rows: 200px, gap: 16px, border-radius: 24px, background: #FFFFFF, box-shadow: 0 4px 6px rgba(0,0,0,0.05)",
   "aiPrompt": "Design a Bento Box grid layout. Use: modular cards with varied sizes (1x1, 2x1, 2x2), Apple-style aesthetic, rounded corners (16-24px), soft shadows, clean hierarchy, asymmetric grid, neutral backgrounds (#F5F5F7), hover effects.",
-  "aliases": "Bento Grids|Masonry Grid"
+  "aliases": "Bento Grids|Masonry Grid",
+  "parent": ""
  },
  {
   "no": 23,
@@ -1070,7 +1092,8 @@ window.STYLE_DATA = [
   ],
   "cssKeywords": "background: linear-gradient(135deg, #FF69B4, #00FFFF), filter: drop-shadow for glow, border-radius: 50% for bubbles, metallic gradients (silver/chrome), text-shadow: neon glow, ::before for sparkles",
   "aiPrompt": "Design a Y2K aesthetic interface. Use: neon pink/cyan colors, chrome/metallic textures, bubblegum gradients, glossy buttons, iridescent effects, 2000s futurism, star/sparkle decorations, bubble shapes, tech-optimistic vibe.",
-  "aliases": ""
+  "aliases": "",
+  "parent": ""
  },
  {
   "no": 24,
@@ -1117,7 +1140,8 @@ window.STYLE_DATA = [
   ],
   "cssKeywords": "background: #0D0D0D, color: #00FF00 or #FF00FF, font-family: monospace, text-shadow: 0 0 10px neon, animation: glitch (transform skew), ::before scanlines (repeating-linear-gradient)",
   "aiPrompt": "Design a cyberpunk interface. Use: neon colors on dark (#0D0D0D), terminal/HUD aesthetic, glitch effects, scanlines overlay, matrix green accents, monospace fonts, angular shapes, dystopian tech feel.",
-  "aliases": ""
+  "aliases": "",
+  "parent": ""
  },
  {
   "no": 25,
@@ -1164,7 +1188,8 @@ window.STYLE_DATA = [
   ],
   "cssKeywords": "border-radius: 16-24px (varied), background: earth tones, SVG organic shapes (blob), box-shadow: natural soft, color: #228B22 #8B4513 #87CEEB, texture overlays (subtle)",
   "aiPrompt": "Design a biophilic organic interface. Use: nature-inspired colors (greens, browns), organic curved shapes, rounded corners (16-24px), natural textures (wood, stone), flowing SVG elements, wellness aesthetic, earthy palette.",
-  "aliases": ""
+  "aliases": "",
+  "parent": ""
  },
  {
   "no": 26,
@@ -1212,7 +1237,8 @@ window.STYLE_DATA = [
   ],
   "cssKeywords": "chat bubble layout (flex-direction: column), typing animation (3 dots pulse), streaming text (overflow: hidden + animation), input: sticky bottom, context cards (border-left accent), minimal borders",
   "aiPrompt": "Design an AI-native interface. Use: minimal chrome, conversational layout, streaming text area, typing indicators (3-dot pulse), context cards, subtle AI accent color (#6366F1), clean input field, response bubbles.",
-  "aliases": ""
+  "aliases": "",
+  "parent": ""
  },
  {
   "no": 27,
@@ -1259,7 +1285,8 @@ window.STYLE_DATA = [
   ],
   "cssKeywords": "clip-path: polygon() for shapes, background: repeating patterns, transform: rotate() for tilted elements, mix-blend-mode for overlays, border: dashed/dotted patterns, bold sans-serif",
   "aiPrompt": "Design a Memphis style interface. Use: bold geometric shapes (triangles, squiggles, circles), bright clashing colors, 80s postmodern aesthetic, playful patterns, dotted textures, asymmetric layouts, decorative elements.",
-  "aliases": ""
+  "aliases": "",
+  "parent": ""
  },
  {
   "no": 28,
@@ -1305,7 +1332,8 @@ window.STYLE_DATA = [
   ],
   "cssKeywords": "z-index: 1-4 levels, box-shadow: elevation scale (sm/md/lg/xl), transform: translateZ(), backdrop-filter: blur(), position: relative for stacking, parallax on scroll",
   "aiPrompt": "Design with dimensional layering. Use: z-index depth (multiple layers), overlapping cards, elevation shadows (4 levels), floating elements, parallax depth, backdrop blur for hierarchy, spatial UI feel.",
-  "aliases": ""
+  "aliases": "",
+  "parent": ""
  },
  {
   "no": 29,
@@ -1350,7 +1378,8 @@ window.STYLE_DATA = [
   ],
   "cssKeywords": "font-size: clamp(3rem, 10vw, 12rem), font-weight: 900, letter-spacing: -0.05em, color: #000 or #FFF, padding: 8rem+, single accent, no decorations",
   "aiPrompt": "Design with exaggerated minimalism. Use: oversized typography (clamp 3rem-12rem), extreme negative space, black/white primary, single accent color only, bold statements, minimal elements, dramatic contrast.",
-  "aliases": ""
+  "aliases": "",
+  "parent": ""
  },
  {
   "no": 30,
@@ -1392,7 +1421,8 @@ window.STYLE_DATA = [
   ],
   "cssKeywords": "@keyframes for text animation, background-clip: text, GSAP SplitText, typing effect (steps()), transform on letters, scroll-triggered (Intersection Observer), variable fonts for morphing",
   "aiPrompt": "Design with kinetic typography. Use: animated text, scroll-triggered reveals, typing effects, letter-by-letter animations, morphing text, gradient text fills, oversized hero text, text as the main visual element.",
-  "aliases": ""
+  "aliases": "",
+  "parent": ""
  },
  {
   "no": 31,
@@ -1434,7 +1464,8 @@ window.STYLE_DATA = [
   ],
   "cssKeywords": "position: fixed/sticky, transform: translateY(calc()), perspective: 1px, z-index layering, scroll-snap-type, Intersection Observer for triggers, will-change: transform",
   "aiPrompt": "Design a parallax storytelling page. Use: scroll-driven narrative, layered backgrounds (3-5 layers), fixed/sticky sections, cinematic transitions, progressive disclosure, full-screen chapters, depth perception.",
-  "aliases": "Parallax"
+  "aliases": "Parallax",
+  "parent": ""
  },
  {
   "no": 32,
@@ -1481,7 +1512,8 @@ window.STYLE_DATA = [
   ],
   "cssKeywords": "border: 1px solid rgba(0,255,255,0.5), color: #00FFFF, background: transparent or rgba(0,0,0,0.8), font-family: monospace, text-shadow: 0 0 5px cyan",
   "aiPrompt": "Design a futuristic HUD (Heads Up Display) or FUI. Use: thin lines (1px), neon cyan/blue on black, technical markers, decorative brackets, data visualization, monospaced tech fonts, glowing elements, transparency.",
-  "aliases": "HUD|FUI|Sci-Fi HUD|HUD/Sci-Fi FUI|Holographic / HUD|Holographic/HUD"
+  "aliases": "HUD|FUI|Sci-Fi HUD|HUD/Sci-Fi FUI|Holographic / HUD|Holographic/HUD",
+  "parent": ""
  },
  {
   "no": 33,
@@ -1524,7 +1556,8 @@ window.STYLE_DATA = [
   ],
   "cssKeywords": "font-family: 'Press Start 2P', image-rendering: pixelated, box-shadow: 4px 0 0 #000 (pixel border), no anti-aliasing",
   "aiPrompt": "Design a pixel art inspired interface. Use: pixelated fonts, 8-bit or 16-bit aesthetic, sharp edges (image-rendering: pixelated), limited color palette, blocky UI elements, retro gaming feel.",
-  "aliases": ""
+  "aliases": "",
+  "parent": ""
  },
  {
   "no": 34,
@@ -1568,7 +1601,8 @@ window.STYLE_DATA = [
   ],
   "cssKeywords": "backdrop-filter: blur(40px) saturate(180%), background: rgba(255,255,255,0.2), border-radius: 24px, box-shadow: 0 8px 32px rgba(0,0,0,0.1), transform: scale on focus, depth via shadows",
   "aiPrompt": "Design a VisionOS-style spatial interface. Use: frosted glass panels, depth layers, translucent backgrounds (15-30% opacity), vibrant colors for active states, gaze-hover effects, floating windows, immersive feel.",
-  "aliases": "Spatial UI"
+  "aliases": "Spatial UI",
+  "parent": ""
  },
  {
   "no": 35,
@@ -1617,7 +1651,8 @@ window.STYLE_DATA = [
   ],
   "cssKeywords": "background: #FDFBF7 (paper white), color: #1A1A1A, transition: none, font-family: serif for reading, no gradients, border: 1px solid #E0E0E0, texture overlay (noise)",
   "aiPrompt": "Design an e-ink/paper style interface. Use: high contrast black on off-white, paper texture, no animations (instant transitions), reading-focused, minimal UI chrome, distraction-free, calm aesthetic, monochrome.",
-  "aliases": "E-Ink Paper|E-Ink/Paper"
+  "aliases": "E-Ink Paper|E-Ink/Paper",
+  "parent": ""
  },
  {
   "no": 36,
@@ -1664,7 +1699,8 @@ window.STYLE_DATA = [
   ],
   "cssKeywords": "mix-blend-mode: multiply/screen, transform: rotate(random), animation: jitter, marquee text, position: absolute for scattered elements, filter: saturate(150%), z-index chaos",
   "aiPrompt": "Design a Gen Z chaos maximalist interface. Use: clashing bright colors, sticker overlays, collage aesthetic, raw/unpolished feel, mixed media, ironic elements, loud typography, GIF-heavy, internet culture references.",
-  "aliases": "Gen Z Chaos"
+  "aliases": "Gen Z Chaos",
+  "parent": ""
  },
  {
   "no": 37,
@@ -1712,7 +1748,8 @@ window.STYLE_DATA = [
   ],
   "cssKeywords": "SVG morphing (SMIL or GSAP), canvas for generative, animation: breathing (scale pulse), filter: blur for organic, clip-path for cellular, WebGL for advanced, physics libraries",
   "aiPrompt": "Design a biomimetic organic interface. Use: cellular/fluid shapes, breathing animations, generative patterns, bioluminescent colors, physics-based movement, nature algorithms, life-like elements, flowing gradients.",
-  "aliases": "Biomimetic/Organic 2.0"
+  "aliases": "Biomimetic/Organic 2.0",
+  "parent": ""
  },
  {
   "no": 38,
@@ -1759,7 +1796,8 @@ window.STYLE_DATA = [
   ],
   "cssKeywords": "background: url(paper-texture.png), filter: grayscale() contrast(), border: hand-drawn SVG, transform: rotate(small random), no smooth transitions, sketch-style fonts, opacity variations",
   "aiPrompt": "Design with anti-polish raw aesthetic. Use: hand-drawn elements, scanned textures, unfinished look, paper/pencil textures, collage style, authentic imperfection, sketch marks, tape/sticker overlays, human touch.",
-  "aliases": "Anti-Polish Raw"
+  "aliases": "Anti-Polish Raw",
+  "parent": ""
  },
  {
   "no": 39,
@@ -1805,7 +1843,8 @@ window.STYLE_DATA = [
   ],
   "cssKeywords": "transform: scale(0.95) on active, animation: bounce (cubic-bezier(0.34, 1.56, 0.64, 1)), box-shadow: inset for press, filter: brightness on press, spring physics (react-spring/framer-motion)",
   "aiPrompt": "Design a tactile deformable interface. Use: jelly/squishy buttons, press deformation effect, bounce-back animations, chrome/clay materials, spring physics, haptic-like feedback, material response, 3D depth on interaction.",
-  "aliases": ""
+  "aliases": "",
+  "parent": ""
  },
  {
   "no": 40,
@@ -1855,7 +1894,8 @@ window.STYLE_DATA = [
   ],
   "cssKeywords": "background: warm earth tones, color: #C67B5C #D4C4A8 #6B7B3C, border-radius: organic (varied), box-shadow: soft natural, texture overlays (grain), font: humanist sans-serif",
   "aiPrompt": "Design with nature distilled aesthetic. Use: muted earthy colors (terracotta, sand, olive), organic materials feel, warm tones, handmade warmth, natural textures, artisan quality, sustainable vibe, soft gradients.",
-  "aliases": ""
+  "aliases": "",
+  "parent": ""
  },
  {
   "no": 41,
@@ -1897,7 +1937,8 @@ window.STYLE_DATA = [
   ],
   "cssKeywords": "cursor: none (custom), position: fixed for cursor element, mix-blend-mode: difference, transform on hover targets, magnetic effect (JS position lerp), trail with opacity fade, scale on click",
   "aiPrompt": "Design with interactive cursor effects. Use: custom cursor, cursor morphing on hover, magnetic cursor pull, cursor trails, blend mode cursors, click feedback animations, cursor as interaction tool, pointer transformation.",
-  "aliases": ""
+  "aliases": "",
+  "parent": ""
  },
  {
   "no": 42,
@@ -1944,7 +1985,8 @@ window.STYLE_DATA = [
   ],
   "cssKeywords": "Web Speech API integration, canvas for waveform, animation: pulse for listening, status indicators (color change), audio visualization (Web Audio API), minimal chrome, large touch targets",
   "aiPrompt": "Design a voice-first multimodal interface. Use: voice waveform visualization, listening state indicator, speaking animation, minimal visible UI, audio feedback cues, hands-free optimized, conversational flow, ambient design.",
-  "aliases": ""
+  "aliases": "",
+  "parent": ""
  },
  {
   "no": 43,
@@ -1991,7 +2033,8 @@ window.STYLE_DATA = [
   ],
   "cssKeywords": "Three.js or model-viewer, OrbitControls, touch events for rotation, WebXR for AR, canvas with WebGL, loading placeholder, LOD for performance, environment lighting",
   "aiPrompt": "Design a 3D product preview interface. Use: 360° rotation, drag-to-spin, pinch-to-zoom, AR preview button, material/color switcher, hotspot annotations, orbit controls, product configurator, smooth rendering.",
-  "aliases": ""
+  "aliases": "",
+  "parent": ""
  },
  {
   "no": 44,
@@ -2036,7 +2079,8 @@ window.STYLE_DATA = [
   ],
   "cssKeywords": "display: grid with named areas, column-count for text, ::first-letter for drop caps, blockquote styling, figure/figcaption, gap variations, font: serif for body, variable widths",
   "aiPrompt": "Design an editorial magazine layout. Use: asymmetric grid, pull quotes, drop caps, multi-column text, large imagery, bylines, section dividers, print-inspired typography, article hierarchy, white space balance.",
-  "aliases": "Editorial Grid"
+  "aliases": "Editorial Grid",
+  "parent": ""
  },
  {
   "no": 45,
@@ -2083,7 +2127,8 @@ window.STYLE_DATA = [
   ],
   "cssKeywords": "filter: sepia() contrast() saturate(0.8), background: noise texture overlay, animation: VHS tracking (transform skew), light leak gradient overlay, border for polaroid frame, grain via SVG filter",
   "aiPrompt": "Design with vintage analog film aesthetic. Use: film grain overlay, faded/desaturated colors, warm sepia tones, light leaks, VHS tracking effect, polaroid frame, analog warmth, nostalgic photography feel.",
-  "aliases": ""
+  "aliases": "",
+  "parent": ""
  },
  {
   "no": 46,
@@ -2136,7 +2181,8 @@ window.STYLE_DATA = [
   ],
   "cssKeywords": "border-radius: 0px (cards/inputs) or 9999px (buttons/FAB), box-shadow: 4px 4px 0px 0px #121212, active:translate-x-[2px] active:translate-y-[2px] active:shadow-none, border: 2px solid #121212, font-family: Outfit, font-weight: 900 uppercase tracking-tighter (headlines)",
   "aiPrompt": "Design a Bauhaus (包豪斯) mobile interface using bauhaus, geometric, constructivist, primary colors, hard shadow, bold, tactile, functional. Prioritize clear hierarchy, safe areas, touch targets, visible focus, and reduced-motion alternatives.",
-  "aliases": ""
+  "aliases": "",
+  "parent": ""
  },
  {
   "no": 47,
@@ -2191,14 +2237,15 @@ window.STYLE_DATA = [
   ],
   "cssKeywords": "borderRadius: 999 (buttons/chips), containerRadius: 16–28, backgroundColor: '#FFFBFE', colorPrimary: '#6750A4', colorSecondaryContainer: '#E8DEF8', colorSurfaceContainer: '#F3EDF7', outlineColor: '#79747E', Pressable state-layer overlay (opacity 0.1–0.15), Easing.bezier(0.2,0,0,1), HapticFeedback.impactMedium on FAB, floating label using Reanimated translateY/scale",
   "aiPrompt": "Design a Material 3 Expressive mobile interface with vibrant semantic color, contrasting shapes, flexible typography, adaptive components, spring motion, and reduced-motion alternatives.",
-  "aliases": "Material You|Material You (MD3 Mobile)|MD3 Mobile|M3 Expressive|Material Design 3 Expressive"
+  "aliases": "Material You|Material You (MD3 Mobile)|MD3 Mobile|M3 Expressive|Material Design 3 Expressive",
+  "parent": ""
  },
  {
   "no": 48,
   "id": "fluent-2",
   "dir": "48-fluent-2",
   "nameEn": "Fluent 2",
-  "nameZh": "",
+  "nameZh": "微软 Fluent 2 设计系统",
   "oneLiner": "亚克力材质、细边框层次、微软式中性色阶",
   "type": "Platform/System",
   "status": "active",
@@ -2208,7 +2255,7 @@ window.STYLE_DATA = [
   "primary": "Fluent neutral palette with brand and status tokens",
   "secondary": "System semantic tokens; product brand accents",
   "swatches": [],
-  "tokens": "",
+  "tokens": "--color-primary, --color-surface, --color-on-surface, --radius-control, --motion-duration, --focus-ring",
   "effects": "Subtle depth, calm transitions, platform-adaptive motion",
   "bestFor": "Microsoft 365, Windows, Copilot, and enterprise line-of-business tools",
   "notFor": "Products that should not inherit Microsoft platform conventions",
@@ -2224,22 +2271,19 @@ window.STYLE_DATA = [
   "preferredMode": "auto",
   "rtl": "full",
   "checklist": [
-   "Use official tokens and components; preserve platform conventions; test keyboard",
-   "contrast",
-   "zoom",
-   "motion preferences",
-   "and responsive behavior"
+   "Use official tokens and components; preserve platform conventions; test keyboard contrast zoom motion preferences and responsive behavior"
   ],
   "cssKeywords": "design tokens, semantic color, component states, focus-visible, reduced motion",
   "aiPrompt": "Design a Fluent 2 product surface using calm hierarchy, standardized corners, semantic tokens, subtle depth, and platform-aware components. Preserve Microsoft interaction patterns and accessible focus states.",
-  "aliases": "Fluent UI|Microsoft Fluent 2"
+  "aliases": "Fluent UI|Microsoft Fluent 2",
+  "parent": ""
  },
  {
   "no": 49,
   "id": "shopify-polaris",
   "dir": "49-shopify-polaris",
   "nameEn": "Shopify Polaris",
-  "nameZh": "",
+  "nameZh": "Shopify Polaris 设计系统",
   "oneLiner": "商家后台语义色、紧凑表单、系统化组件",
   "type": "Platform/System",
   "status": "active",
@@ -2249,7 +2293,7 @@ window.STYLE_DATA = [
   "primary": "Shopify admin semantic tokens and merchant brand accents",
   "secondary": "System semantic tokens; product brand accents",
   "swatches": [],
-  "tokens": "",
+  "tokens": "--color-primary, --color-surface, --color-on-surface, --radius-control, --motion-duration, --focus-ring",
   "effects": "Purposeful admin feedback and restrained transitions",
   "bestFor": "Shopify admin apps, merchant tools, checkout, customer accounts, POS, and extensions",
   "notFor": "Generic marketing sites or products outside Shopify surfaces",
@@ -2265,22 +2309,19 @@ window.STYLE_DATA = [
   "preferredMode": "auto",
   "rtl": "full",
   "checklist": [
-   "Use official tokens and components; preserve platform conventions; test keyboard",
-   "contrast",
-   "zoom",
-   "motion preferences",
-   "and responsive behavior"
+   "Use official tokens and components; preserve platform conventions; test keyboard contrast zoom motion preferences and responsive behavior"
   ],
   "cssKeywords": "design tokens, semantic color, component states, focus-visible, reduced motion",
   "aiPrompt": "Design a Shopify Polaris merchant workflow using official web components, admin-native hierarchy, clear actions, semantic status feedback, and consistent commerce patterns. Keep scope tied to Shopify surfaces.",
-  "aliases": "Polaris|Polaris Web Components"
+  "aliases": "Polaris|Polaris Web Components",
+  "parent": ""
  },
  {
   "no": 50,
   "id": "spectrum-design-system",
   "dir": "50-spectrum-design-system",
   "nameEn": "Adobe Spectrum",
-  "nameZh": "",
+  "nameZh": "Adobe Spectrum 设计系统",
   "oneLiner": "紧凑企业级密度、深色侧栏、语义化状态色",
   "type": "Platform/System",
   "status": "active",
@@ -2290,7 +2331,7 @@ window.STYLE_DATA = [
   "primary": "Spectrum semantic colors with product-specific accents",
   "secondary": "System semantic tokens; product brand accents",
   "swatches": [],
-  "tokens": "",
+  "tokens": "--color-primary, --color-surface, --color-on-surface, --radius-control, --motion-duration, --focus-ring",
   "effects": "Layered depth and restrained professional motion",
   "bestFor": "Creative tools, media workflows, document products, and Adobe-adjacent enterprise software",
   "notFor": "Consumer brands that do not need dense professional-tool conventions",
@@ -2306,15 +2347,12 @@ window.STYLE_DATA = [
   "preferredMode": "auto",
   "rtl": "full",
   "checklist": [
-   "Use official tokens and components; preserve platform conventions; test keyboard",
-   "contrast",
-   "zoom",
-   "motion preferences",
-   "and responsive behavior"
+   "Use official tokens and components; preserve platform conventions; test keyboard contrast zoom motion preferences and responsive behavior"
   ],
   "cssKeywords": "design tokens, semantic color, component states, focus-visible, reduced motion",
   "aiPrompt": "Design an Adobe Spectrum professional tool with tokenized color, precise hierarchy, dense but legible controls, strong focus states, and cross-platform component consistency.",
-  "aliases": "Spectrum|Adobe Spectrum Design System"
+  "aliases": "Spectrum|Adobe Spectrum Design System",
+  "parent": ""
  },
  {
   "no": 51,
@@ -2347,28 +2385,12 @@ window.STYLE_DATA = [
   "preferredMode": "auto",
   "rtl": "full",
   "checklist": [
-   "Use semantic roles for navigation bars",
-   "tab bars",
-   "sidebars",
-   "toolbars",
-   "buttons",
-   "segmented controls",
-   "toggles",
-   "text/search fields",
-   "sheets",
-   "popovers",
-   "menus",
-   "alerts",
-   "lists",
-   "and grouped content; preserve safe areas; provide keyboard and screen-reader semantics; verify light/dark contrast; test phone",
-   "tablet",
-   "desktop",
-   "reduced motion",
-   "and reduced transparency"
+   "Use semantic roles for navigation bars tab bars sidebars toolbars buttons segmented controls toggles text/search fields sheets popovers menus alerts lists and grouped content; preserve safe areas; provide keyboard and screen-reader semantics; verify light/dark contrast; test phone tablet desktop reduced motion and reduced transparency"
   ],
   "cssKeywords": "system-ui, -apple-system, BlinkMacSystemFont, SF Pro, SF Symbols, semantic color tokens, color-scheme: light dark, env(safe-area-inset-*), :focus-visible, @media (prefers-reduced-motion), @media (prefers-contrast), min-width: 44px, border-radius: 10-16px, transition: 150-300ms ease-out",
   "aiPrompt": "Design an Apple Native Experience interface with system typography, semantic adaptive colors, platform-aware navigation, accessible controls, grouped lists, sheets, popovers, purposeful transitions, and responsive behavior across phone, tablet, desktop, and web. Do not require Liquid Glass, blur, or gradients.",
-  "aliases": "Apple Native|Native Apple UI|iOS-inspired interface"
+  "aliases": "Apple Native|Native Apple UI|iOS-inspired interface",
+  "parent": ""
  },
  {
   "no": 52,
@@ -2414,7 +2436,8 @@ window.STYLE_DATA = [
   ],
   "cssKeywords": "display: grid, background: linear-gradient for legend, cell hover states, tooltip positioning, color scale (blue→white→red), SVG for geographic, canvas for large datasets",
   "aiPrompt": "Design a heatmap visualization. Use: color gradient scale (cool to hot), cell-based grid, intensity legend, hover tooltips, geographic or matrix layout, divergent color scheme for +/- values, accessible color alternatives.",
-  "aliases": "Heat Map|Heat Map & Heatmap"
+  "aliases": "Heat Map|Heat Map & Heatmap",
+  "parent": "data-dense-dashboard"
  },
  {
   "no": 53,
@@ -2460,7 +2483,8 @@ window.STYLE_DATA = [
   ],
   "cssKeywords": "display: flex for KPI row, large font-size (24-48px) for metrics, sparkline SVG inline, status indicators (border-left color), card shadows for hierarchy, responsive breakpoints",
   "aiPrompt": "Design an executive dashboard. Use: large KPI cards (4-6 max), trend sparklines, high-level summary only, clean layout with white space, traffic light indicators (red/yellow/green), at-a-glance insights, minimal detail.",
-  "aliases": ""
+  "aliases": "",
+  "parent": "data-dense-dashboard"
  },
  {
   "no": 54,
@@ -2507,7 +2531,8 @@ window.STYLE_DATA = [
   ],
   "cssKeywords": "animation: pulse for live, WebSocket for streaming, position: fixed for alerts, status-dot with animation, chart real-time updates, notification toast, connection indicator",
   "aiPrompt": "Design a real-time monitoring dashboard. Use: live status indicators (pulsing), streaming charts, alert notifications, connection status, auto-refresh indicators, critical alerts prominent, system health overview.",
-  "aliases": "Real-Time|Real-Time Monitor"
+  "aliases": "Real-Time|Real-Time Monitor",
+  "parent": "data-dense-dashboard"
  },
  {
   "no": 55,
@@ -2549,7 +2574,8 @@ window.STYLE_DATA = [
   ],
   "cssKeywords": "breadcrumb nav with separators, details/summary for expand, transition for drill animation, position: sticky breadcrumb, nested grid layouts, smooth scroll to detail",
   "aiPrompt": "Design a drill-down analytics dashboard. Use: breadcrumb navigation, expandable sections, summary-to-detail flow, back button prominent, level indicators, context preservation, hierarchical data display.",
-  "aliases": ""
+  "aliases": "",
+  "parent": "data-dense-dashboard"
  },
  {
   "no": 56,
@@ -2595,7 +2621,8 @@ window.STYLE_DATA = [
   ],
   "cssKeywords": "display: flex for side-by-side, gap for comparison spacing, color coding (green up, red down), arrow indicators, diff highlighting, comparison table zebra striping",
   "aiPrompt": "Design a comparison dashboard. Use: side-by-side metrics, period selectors (vs last month), delta indicators (+/-), benchmark lines, A/B comparison tables, winning/losing highlights, percentage change badges.",
-  "aliases": ""
+  "aliases": "",
+  "parent": "data-dense-dashboard"
  },
  {
   "no": 57,
@@ -2641,7 +2668,8 @@ window.STYLE_DATA = [
   ],
   "cssKeywords": "stroke-dasharray for forecast lines, fill-opacity for confidence bands, anomaly markers (circles), tooltip for predictions, toggle switches for scenarios, gradient for probability",
   "aiPrompt": "Design a predictive analytics dashboard. Use: forecast lines (dashed), confidence intervals (shaded bands), trend projections, anomaly highlights, scenario toggles, AI insight cards, probability indicators.",
-  "aliases": ""
+  "aliases": "",
+  "parent": "data-dense-dashboard"
  },
  {
   "no": 58,
@@ -2685,7 +2713,8 @@ window.STYLE_DATA = [
   ],
   "cssKeywords": "SVG funnel with gradients, Sankey diagram library, percentage labels, cohort grid cells, retention chart (line/area), click heatmap overlay, session timeline",
   "aiPrompt": "Design a user behavior analytics dashboard. Use: funnel visualization, user flow diagrams (Sankey), conversion metrics, engagement heatmaps, cohort tables, retention curves, session replay indicators.",
-  "aliases": ""
+  "aliases": "",
+  "parent": "data-dense-dashboard"
  },
  {
   "no": 59,
@@ -2732,7 +2761,8 @@ window.STYLE_DATA = [
   ],
   "cssKeywords": "number formatting (Intl.NumberFormat), waterfall chart (positive/negative bars), variance coloring, table with totals row, sparkline for trends, sticky column headers",
   "aiPrompt": "Design a financial dashboard. Use: revenue/expense charts, profit margins, budget vs actual, cash flow waterfall, financial ratios, audit trail table, currency formatting, period comparisons.",
-  "aliases": ""
+  "aliases": "",
+  "parent": "data-dense-dashboard"
  },
  {
   "no": 60,
@@ -2779,7 +2809,8 @@ window.STYLE_DATA = [
   ],
   "cssKeywords": "kanban columns (flex), gauge chart (SVG arc), leaderboard ranking styles, map integration (Mapbox/Google), timeline vertical, deal card with status border",
   "aiPrompt": "Design a sales intelligence dashboard. Use: pipeline funnel, deal cards (kanban), quota gauges, leaderboard table, territory map, win/loss ratios, forecast accuracy, activity timeline.",
-  "aliases": ""
+  "aliases": "",
+  "parent": "data-dense-dashboard"
  },
  {
   "no": 61,
@@ -2826,7 +2857,8 @@ window.STYLE_DATA = [
   ],
   "cssKeywords": "background: linear-gradient(180deg, #FF71CE, #01CDFE, #B967FF), filter: hue-rotate(), text-shadow: neon glow, retro grid (perspective + linear-gradient), VHS scanlines",
   "aiPrompt": "Design a vaporwave aesthetic interface. Use: sunset gradients (pink/cyan/purple), 80s-90s nostalgia, glitch effects, Greek statue imagery, palm trees, grid patterns, neon glow, retro-futuristic feel, dreamy atmosphere.",
-  "aliases": ""
+  "aliases": "",
+  "parent": "retro-futurism"
  },
  {
   "no": 62,
@@ -2872,7 +2904,8 @@ window.STYLE_DATA = [
   ],
   "cssKeywords": "display: grid, grid-template-columns: repeat(12, 1fr), gap: 1rem (8px base unit), font-family: Inter/Helvetica, font-weight: 400-700, color: #000/#FFF, single accent",
   "aiPrompt": "Design with Swiss Modernism 2.0. Use: strict grid system (12 columns), Helvetica/Inter fonts, mathematical spacing, asymmetric balance, high contrast, minimal decoration, clean hierarchy, single accent color.",
-  "aliases": "Swiss Modernism"
+  "aliases": "Swiss Modernism",
+  "parent": "minimalism-and-swiss-style"
  },
  {
   "no": 63,
@@ -2920,7 +2953,8 @@ window.STYLE_DATA = [
   ],
   "cssKeywords": "background: conic-gradient or mesh (SVG), animation: gradient flow (background-position), filter: hue-rotate for shimmer, mix-blend-mode: screen, canvas for complex mesh, multiple gradient layers",
   "aiPrompt": "Design with gradient mesh aurora effect. Use: multi-color mesh gradients, flowing color transitions, aurora/northern lights feel, iridescent overlays, holographic shimmer, prismatic effects, smooth color morphing.",
-  "aliases": ""
+  "aliases": "",
+  "parent": "aurora-ui"
  },
  {
   "no": 64,
@@ -2967,7 +3001,8 @@ window.STYLE_DATA = [
   ],
   "cssKeywords": "filter: drop-shadow with offset colors, text-shadow: RGB offset (-2px 0 red, 2px 0 cyan), animation: glitch (random offset), ::before for scanlines, mix-blend-mode: screen for overlays",
   "aiPrompt": "Design with chromatic aberration RGB split effect. Use: color channel offset (R/G/B), glitch aesthetic, retro tech feel, VHS error look, lens distortion, scan lines, noise overlay, analog imperfection.",
-  "aliases": ""
+  "aliases": "",
+  "parent": "retro-futurism"
  },
  {
   "no": 65,
@@ -3019,7 +3054,8 @@ window.STYLE_DATA = [
   ],
   "cssKeywords": "border-radius: 0px (ALL elements including modals), box-shadow: none, active:bg-black active:text-white transition-none, border-b-4 border-black (section dividers), divide-y divide-black (lists), font-family: Playfair Display (headers) + Source Serif 4 (body) + JetBrains Mono (labels), background-image: noise SVG opacity-[0.03]",
   "aiPrompt": "Design a Minimalist Monochrome mobile interface using monochrome, black white, editorial, austere, typographic, sharp, zero radius, high contrast. Prioritize clear hierarchy, safe areas, touch targets, visible focus, and reduced-motion alternatives.",
-  "aliases": ""
+  "aliases": "",
+  "parent": "minimalism-and-swiss-style"
  },
  {
   "no": 66,
@@ -3063,22 +3099,19 @@ window.STYLE_DATA = [
   "checklist": [
    "No pure #000000 backgrounds",
    "LinearGradient base screen",
-   "Animated ambient blobs (Reanimated",
-   "native driver)",
+   "Animated ambient blobs (Reanimated native driver)",
    "BlurView on tab bar and headers",
    "borderRadius 16 on all cards",
    "Haptic feedback on every Pressable",
-   "Bezier(0.16",
-   "1",
-   "0.3",
-   "1) easing used",
+   "Bezier(0.16 1 0.3 1) easing used",
    "Accent glow behind primary button",
    "No solid grey borders (rgba only)",
    "Bottom sheets replace all modals"
   ],
   "cssKeywords": "borderRadius: 16 (cards/buttons), background: LinearGradient #0a0a0f→#020203, border: StyleSheet.hairlineWidth rgba(255,255,255,0.08), BlurView intensity={20} tint='dark', useAnimatedStyle + withRepeat (blob oscillation), Easing.bezier(0.16,1,0.3,1), withSpring damping:20 stiffness:90, Haptics.impactAsync(ImpactFeedbackStyle.Light), scale: 0.97 press",
   "aiPrompt": "Design a Modern Dark (Cinema Mobile) mobile interface using dark mode, cinematic, ambient light, glassmorphism, deep black, indigo, glow, blur. Prioritize clear hierarchy, safe areas, touch targets, visible focus, and reduced-motion alternatives.",
-  "aliases": ""
+  "aliases": "",
+  "parent": "dark-mode-oled"
  },
  {
   "no": 67,
@@ -3132,7 +3165,8 @@ window.STYLE_DATA = [
   ],
   "cssKeywords": "borderRadius: 16 (buttons/cards), LinearGradient colors={['#0052FF','#4D7CFF']}, shadowOpacity: 0.1, shadowRadius: 10, elevation: 4, Haptics.impactAsync(ImpactFeedbackStyle.Light) on press, withSpring({mass:1, damping:15, stiffness:120}), withTiming Y:20→0 opacity:0→1 staggered entrance, LayoutAnimation.configureNext for list updates, BlurView on nav bars",
   "aiPrompt": "Design a SaaS Mobile (High-Tech Boutique) mobile interface using saas, electric blue, gradient, fintech, spring animation, dual font, glassmorphism, boutique. Prioritize clear hierarchy, safe areas, touch targets, visible focus, and reduced-motion alternatives.",
-  "aliases": ""
+  "aliases": "",
+  "parent": "soft-ui-evolution"
  },
  {
   "no": 68,
@@ -3184,7 +3218,8 @@ window.STYLE_DATA = [
   ],
   "cssKeywords": "borderRadius: 0 (ALL elements), borderWidth: 1, borderColor: '#33FF00', backgroundColor: '#050505', color: '#33FF00', fontFamily: 'SpaceMono-Regular' or JetBrains Mono, fontSize: 12 or 14 or 16 only, lineHeight: 1.2x fontSize, Haptics.impactAsync(Light) on every press, useAnimatedValue blink 500ms, hitSlop: 12px all sides for bracketed buttons",
   "aiPrompt": "Design a Terminal CLI (Mobile) mobile interface using terminal, cli, matrix green, monospace, hacker, ascii, command line, developer. Prioritize clear hierarchy, safe areas, touch targets, visible focus, and reduced-motion alternatives.",
-  "aliases": ""
+  "aliases": "",
+  "parent": "hud-sci-fi-fui"
  },
  {
   "no": 69,
@@ -3225,8 +3260,7 @@ window.STYLE_DATA = [
   "preferredMode": "dark",
   "rtl": "caveats",
   "checklist": [
-   "Infinite marquee rows (Reanimated",
-   "no fade edges)",
+   "Infinite marquee rows (Reanimated no fade edges)",
    "Hero parallax scroll (scale+opacity Interpolate)",
    "All display text uppercase",
    "0px border-radius",
@@ -3239,7 +3273,8 @@ window.STYLE_DATA = [
   ],
   "cssKeywords": "borderRadius: 0, borderWidth: 2, borderColor: '#3F3F46', backgroundColor: '#09090B', color: '#FAFAFA', fontWeight: '800 or 900', letterSpacing: -1 (large) or 2 (labels), lineHeight: 0.9–1.1 * fontSize, Reanimated withRepeat marquee timing 5000ms Easing.linear, Interpolate scroll→scale + opacity, Haptics.impactAsync(Medium), scale press: 0.95, 100ms color transitions",
   "aiPrompt": "Design a Kinetic Brutalism (Mobile) mobile interface using kinetic, brutalism, motion, marquee, acid yellow, uppercase, oversized, aggressive typography. Prioritize clear hierarchy, safe areas, touch targets, visible focus, and reduced-motion alternatives.",
-  "aliases": ""
+  "aliases": "",
+  "parent": "brutalism"
  },
  {
   "no": 70,
@@ -3293,7 +3328,8 @@ window.STYLE_DATA = [
   ],
   "cssKeywords": "shadowOpacity: 0, elevation: 0, borderRadius: 6/12/999, height: 48 minimum touch targets, spacing: 4/8/16/24/32/48 system, backgroundColor (section blocking), Pressable scale: pressed ? 0.97 : 1, fontWeight: '800' heads / '600' sub / '400' body, letterSpacing: -0.5 heads / 1 labels, textTransform: 'uppercase' labels, strokeWidth={2.5} icons, borderWidth: 3/4 for featured CTAs",
   "aiPrompt": "Design a Flat Design Mobile (Touch-First) mobile interface using flat, 2D, no shadow, color blocking, geometric, bold, poster, icon. Prioritize clear hierarchy, safe areas, touch targets, visible focus, and reduced-motion alternatives.",
-  "aliases": ""
+  "aliases": "",
+  "parent": "flat-design"
  },
  {
   "no": 71,
@@ -3342,12 +3378,12 @@ window.STYLE_DATA = [
    "No gradients or soft shadows",
    "Only bold/black type weights",
    "Badges slapped with absolute positioning",
-   "Anti-patterns (no subtle gray",
-   "no blur) avoided"
+   "Anti-patterns (no subtle gray no blur) avoided"
   ],
   "cssKeywords": "borderWidth: 4 (primary), 2 (secondary), borderRadius: 0 or 999 (badges only), backgroundColor: '#FFFDF5', shadow implemented as offset View, transform: [{translateX:4},{translateY:4}] on PressIn, fontFamily: 'SpaceGrotesk-Bold', fontWeight: '700/900', transform: [{ rotate: '-1deg' }] on cards, padding: 20",
   "aiPrompt": "Design a Neo Brutalism (Mobile) mobile interface using neo brutalism, pop art, stickers, thick borders, cream background, hot red, vivid yellow, soft violet. Prioritize clear hierarchy, safe areas, touch targets, visible focus, and reduced-motion alternatives.",
-  "aliases": ""
+  "aliases": "",
+  "parent": "neubrutalism"
  },
  {
   "no": 72,
@@ -3400,7 +3436,8 @@ window.STYLE_DATA = [
   ],
   "cssKeywords": "backgroundColor: '#0A0A0A', color: '#FAFAFA', accent: '#FF3D00', borderColor: '#262626', borderRadius: 0, paddingHorizontal: 24, headline style: fontSize:56–72, fontWeight:'700/800', letterSpacing:-1.5, lineHeight:1.1*fontSize, body: fontSize:16–18, lineHeight:1.6*fontSize, underline CTA: 2–3px height View under text, transition: 200ms cubic-bezier(0.25,0,0,1)",
   "aiPrompt": "Design a Bold Typography (Mobile Poster) mobile interface using bold typography, editorial, poster, broadsheet, vermillion, negative space, edge-to-edge type, underline CTA. Prioritize clear hierarchy, safe areas, touch targets, visible focus, and reduced-motion alternatives.",
-  "aliases": ""
+  "aliases": "",
+  "parent": "exaggerated-minimalism"
  },
  {
   "no": 73,
@@ -3455,7 +3492,8 @@ window.STYLE_DATA = [
   ],
   "cssKeywords": "backgroundColor: '#1C1714', altSurface: '#251E19', textColor: '#E8DFD4', mutedBg: '#3D332B', borderColor: '#4A3F35', brass: '#C9A962', crimson: '#8B2635', borderRadius: 4 (default), archTopRadius: 100 for hero, shadowOpacity:0.4 shadowRadius:6 elevation:8 for cards, textShadow on headings, vignette overlay via LinearGradient",
   "aiPrompt": "Design a Academia (Scholarly Mobile) mobile interface using academia, library, mahogany, parchment, brass, crimson, serif, drop cap. Prioritize clear hierarchy, safe areas, touch targets, visible focus, and reduced-motion alternatives.",
-  "aliases": ""
+  "aliases": "",
+  "parent": "editorial-grid-magazine"
  },
  {
   "no": 74,
@@ -3511,7 +3549,8 @@ window.STYLE_DATA = [
   ],
   "cssKeywords": "backgroundColor: '#0A0A0F', cardBg: '#12121A', accent: '#00FF88', accent2: '#FF00FF', accent3: '#00D4FF', borderColor: '#2A2A3A', destructive: '#FF3366', borderRadius: 0, chamfer via SVG path, shadowColor accent with animated radius, scanline overlay View pointerEvents='none', withRepeat glitch translateX [-2,2,0], Easing.steps(2)",
   "aiPrompt": "Design a Cyberpunk Mobile HUD mobile interface using cyberpunk, neon, glitch, chamfered, orbitron, jetbrains, scanlines, crt. Prioritize clear hierarchy, safe areas, touch targets, visible focus, and reduced-motion alternatives.",
-  "aliases": ""
+  "aliases": "",
+  "parent": "hud-sci-fi-fui"
  },
  {
   "no": 75,
@@ -3565,7 +3604,8 @@ window.STYLE_DATA = [
   ],
   "cssKeywords": "backgroundColor: '#030304', cardBg: '#0F1115', textColor: '#FFFFFF', mutedText: '#94A3B8', borderColor: 'rgba(30,41,59,0.2)', accentBitcoin: '#F7931A', accentBurnt: '#EA580C', accentGold: '#FFD600', borderRadius: 24 for cards, radiusPill: 999 for buttons, BlurView intensity 20, LinearGradient on CTAs, shadowColor '#F7931A' shadowRadius up to 10, JetBrains Mono for numeric text",
   "aiPrompt": "Design a Bitcoin DeFi (Mobile) mobile interface using web3, bitcoin, defi, digital gold, fintech, wallet, orange, glassmorphism. Prioritize clear hierarchy, safe areas, touch targets, visible focus, and reduced-motion alternatives.",
-  "aliases": ""
+  "aliases": "",
+  "parent": "dark-mode-oled"
  },
  {
   "no": 76,
@@ -3615,13 +3655,13 @@ window.STYLE_DATA = [
    "Nunito Black for headings",
    "Background blobs drifting",
    "Haptics on every press",
-   "Nested border radius (card 32",
-   "inner 24)",
+   "Nested border radius (card 32 inner 24)",
    "Bento layout with hero span"
   ],
   "cssKeywords": "backgroundColor: '#F4F1FA', cardBg: 'rgba(255,255,255,0.7)', textPrimary: '#332F3A', textMuted: '#635F69', accentPrimary: '#7C3AED', accentSecondary: '#DB2777', success: '#10B981', warning: '#F59E0B', radiusOuter: 50, radiusCard: 32, radiusButton: 20, shadowStack: 'nested View', gradientButton: ['#A78BFA', '#7C3AED'], springDamping: 10",
   "aiPrompt": "Design a Claymorphism (Mobile) mobile interface using claymorphism, clay, 3d, soft, bubbly, candy, playful, rounded. Prioritize clear hierarchy, safe areas, touch targets, visible focus, and reduced-motion alternatives.",
-  "aliases": ""
+  "aliases": "",
+  "parent": "claymorphism"
  },
  {
   "no": 77,
@@ -3676,7 +3716,8 @@ window.STYLE_DATA = [
   ],
   "cssKeywords": "backgroundColor: '#F8FAFC', surfaceBg: '#FFFFFF', textPrimary: '#0F172A', textMuted: '#64748B', primary: '#4F46E5', secondary: '#7C3AED', success: '#10B981', border: '#E2E8F0', radiusCard: 16, radiusButton: 999, radiusInput: 8, shadowCard: 'rgba(79,70,229,0.08)', gradientPrimary: ['#4F46E5', '#7C3AED'], screenPadding: 20",
   "aiPrompt": "Design a Enterprise SaaS (Mobile) mobile interface using enterprise, saas, b2b, professional, indigo, violet, gradient, polished. Prioritize clear hierarchy, safe areas, touch targets, visible focus, and reduced-motion alternatives.",
-  "aliases": ""
+  "aliases": "",
+  "parent": "soft-ui-evolution"
  },
  {
   "no": 78,
@@ -3730,7 +3771,8 @@ window.STYLE_DATA = [
   ],
   "cssKeywords": "backgroundColor: '#FDFBF7', cardBg: '#FFFFFF', textPrimary: '#2D2D2D', accentRed: '#FF4D4D', accentBlue: '#2D5DA1', accentYellow: '#FFF9C4', border: '#2D2D2D', shadowView: 'offset 4px 4px #2D2D2D', wobblyRadius: [15,25,20,10], fontHeading: 'Kalam-Bold', fontBody: 'PatrickHand-Regular'",
   "aiPrompt": "Design a Sketch Hand-Drawn (Mobile) mobile interface using sketch, hand-drawn, handwriting, wobbly, imperfect, paper, kalam, organic. Prioritize clear hierarchy, safe areas, touch targets, visible focus, and reduced-motion alternatives.",
-  "aliases": "Sketch Hand-Drawn"
+  "aliases": "Sketch Hand-Drawn",
+  "parent": "anti-polish-raw-aesthetic"
  },
  {
   "no": 79,
@@ -3782,14 +3824,15 @@ window.STYLE_DATA = [
   ],
   "cssKeywords": "backgroundColor: '#E0E5EC', textPrimary: '#3D4852', textMuted: '#6B7280', accent: '#6C63FF', shadowLight: 'rgba(255,255,255,0.6)', shadowDark: 'rgba(163,177,198,0.7)', insetBg: '#D1D9E6', radiusCard: 32, radiusButton: 16, radiusPill: 999, shadowOffset: 6, shadowRadius: 10",
   "aiPrompt": "Design a Neumorphism (Mobile) mobile interface using neumorphism, soft ui, dual shadow, extruded, inset, clay surface, monochromatic, cool grey. Prioritize clear hierarchy, safe areas, touch targets, visible focus, and reduced-motion alternatives.",
-  "aliases": ""
+  "aliases": "",
+  "parent": "neumorphism"
  },
  {
   "no": 80,
   "id": "spectrum-2",
   "dir": "80-spectrum-2",
   "nameEn": "Spectrum 2",
-  "nameZh": "",
+  "nameZh": "Adobe Spectrum 2 设计系统",
   "oneLiner": "语义令牌、自适应动效与包容性对比",
   "type": "Platform/System",
   "status": "supplemental",
@@ -3799,7 +3842,7 @@ window.STYLE_DATA = [
   "primary": "Spectrum 2 semantic themes with updated contrast and personalization",
   "secondary": "System semantic tokens; product brand accents",
   "swatches": [],
-  "tokens": "",
+  "tokens": "--color-primary, --color-surface, --color-on-surface, --radius-control, --motion-duration, --focus-ring",
   "effects": "Updated depth, expressive illustration, adaptive motion",
   "bestFor": "New Adobe-style creative and document surfaces adopting Spectrum 2",
   "notFor": "Products not aligned with Adobe professional workflows",
@@ -3815,15 +3858,12 @@ window.STYLE_DATA = [
   "preferredMode": "auto",
   "rtl": "full",
   "checklist": [
-   "Use official tokens and components; preserve platform conventions; test keyboard",
-   "contrast",
-   "zoom",
-   "motion preferences",
-   "and responsive behavior"
+   "Use official tokens and components; preserve platform conventions; test keyboard contrast zoom motion preferences and responsive behavior"
   ],
   "cssKeywords": "design tokens, semantic color, component states, focus-visible, reduced motion",
   "aiPrompt": "Design a Spectrum 2 professional surface with updated typography, approachable icons, layered depth, adaptive themes, and expressive but controlled visuals. Follow official Spectrum 2 tokens and component guidance.",
-  "aliases": "Adobe Spectrum 2|S2"
+  "aliases": "Adobe Spectrum 2|S2",
+  "parent": "spectrum-design-system"
  },
  {
   "no": 81,
@@ -3865,7 +3905,8 @@ window.STYLE_DATA = [
   ],
   "cssKeywords": "min-height: 100vh, display: flex, align-items: center, background: linear-gradient or image, text-shadow for readability, max-width: 800px for text, button with hover scale (1.05)",
   "aiPrompt": "Design a hero-centric landing page. Use: full-width hero section, compelling headline (60-80 chars), high-contrast CTA button, product screenshot or video, value proposition above fold, gradient or image background, clear visual hierarchy.",
-  "aliases": ""
+  "aliases": "",
+  "parent": ""
  },
  {
   "no": 82,
@@ -3911,7 +3952,8 @@ window.STYLE_DATA = [
   ],
   "cssKeywords": "form with focus states, input:focus ring, button: primary color high contrast, position: sticky for CTA, max-width: 600px for form, loading spinner, success/error states",
   "aiPrompt": "Design a conversion-optimized landing page. Use: single primary CTA, minimal distractions, trust badges, urgency elements (limited time), social proof (testimonials), clear value proposition, form above fold, progress indicators.",
-  "aliases": ""
+  "aliases": "",
+  "parent": ""
  },
  {
   "no": 83,
@@ -3953,7 +3995,8 @@ window.STYLE_DATA = [
   ],
   "cssKeywords": "display: grid, grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)), gap: 2rem, card hover effects (translateY -4px), icon containers, alternating background colors",
   "aiPrompt": "Design a feature showcase landing page. Use: grid layout for features (3-4 columns), feature cards with icons, benefit-focused copy, alternating sections, comparison tables, interactive demos, problem-solution pairs.",
-  "aliases": "Feature-Rich"
+  "aliases": "Feature-Rich",
+  "parent": ""
  },
  {
   "no": 84,
@@ -3998,7 +4041,8 @@ window.STYLE_DATA = [
   ],
   "cssKeywords": "max-width: 680px, margin: 0 auto, padding: 4rem 2rem, font-size: 18-20px, line-height: 1.6, minimal animations, no box-shadow, clean borders only",
   "aiPrompt": "Design a minimal direct landing page. Use: single column layout, maximum white space, essential content only, one CTA, clean typography, no decorative elements, fast loading, direct messaging.",
-  "aliases": ""
+  "aliases": "",
+  "parent": ""
  },
  {
   "no": 85,
@@ -4043,7 +4087,8 @@ window.STYLE_DATA = [
   ],
   "cssKeywords": "testimonial cards with avatar, logo grid (grayscale filter), star rating SVGs, counter animations (count-up), blockquote styling, carousel for testimonials, metric cards",
   "aiPrompt": "Design a social proof landing page. Use: testimonials with photos, client logos grid, case study cards, review ratings (stars), user count metrics, success stories, trust indicators, before/after comparisons.",
-  "aliases": ""
+  "aliases": "",
+  "parent": ""
  },
  {
   "no": 86,
@@ -4085,7 +4130,8 @@ window.STYLE_DATA = [
   ],
   "cssKeywords": "video element with controls, position: relative for overlays, hover reveal (opacity transition), step indicators, modal for full demo, screenshot lightbox, play button overlay",
   "aiPrompt": "Design an interactive demo landing page. Use: embedded product mockup, video walkthrough, step-by-step guide, hover-to-reveal features, live demo button, screenshot carousel, feature highlights on interaction.",
-  "aliases": ""
+  "aliases": "",
+  "parent": ""
  },
  {
   "no": 87,
@@ -4131,7 +4177,8 @@ window.STYLE_DATA = [
   ],
   "cssKeywords": "badge grid layout, shield icons, lock icons for security, certificate styling, metric cards with icons, professional color scheme (blue/grey), subtle shadows for depth",
   "aiPrompt": "Design a trust-focused landing page. Use: certification badges, security indicators, expert credentials, industry awards, case study metrics, compliance logos (GDPR, SOC2), guarantee badges, professional photography.",
-  "aliases": ""
+  "aliases": "",
+  "parent": ""
  },
  {
   "no": 88,
@@ -4173,7 +4220,8 @@ window.STYLE_DATA = [
   ],
   "cssKeywords": "scroll-snap sections, Intersection Observer for reveals, parallax backgrounds, section transitions, timeline CSS, narrative typography (varied sizes), image-text alternating",
   "aiPrompt": "Design a storytelling landing page. Use: narrative flow sections, scroll-triggered reveals, chapter-like structure, emotional imagery, brand journey visualization, founder story, mission statement, timeline progression.",
-  "aliases": ""
+  "aliases": "",
+  "parent": ""
  },
  {
   "no": 89,
@@ -4219,6 +4267,7 @@ window.STYLE_DATA = [
   ],
   "cssKeywords": "display: grid, grid-template-columns: repeat(auto-fit, minmax(...)), gap: 1rem, border-radius: 20px, background: #FFF, box-shadow: subtle",
   "aiPrompt": "Design a Bento Grid layout. Use: modular grid system, rounded corners (16-24px), different card sizes (1x1, 2x1, 2x2), card-based hierarchy, soft backgrounds (#F5F5F7), subtle borders, content-first, Apple-style aesthetic.",
-  "aliases": ""
+  "aliases": "",
+  "parent": ""
  }
 ];
