@@ -230,7 +230,8 @@ p { margin: 0; }
   gap: 12px;
 }
 
-.col h4 {
+.col .col-title {
+  font-family: var(--fh);
   font-size: 11px;
   letter-spacing: .1em;
   text-transform: uppercase;
@@ -295,7 +296,7 @@ p { margin: 0; }
   margin-bottom: 16px;
 }
 
-.card h3 {
+.card h2 {
   font-size: 17px;
   margin-bottom: 8px;
 }
@@ -381,7 +382,6 @@ p { margin: 0; }
   color: var(--text);
   font-family: var(--fb);
   font-size: 14px;
-  outline: none;
 }
 
 .signup input::placeholder { color: var(--muted); }
@@ -413,15 +413,15 @@ footer nav { display: flex; gap: 20px; }
   align-items: center;
   gap: 10px;
   padding: 9px 14px;
+  border: 0;
   border-radius: 999px;
   background: rgba(18, 18, 20, .88);
   color: #f4f4f5;
-  font-family: 'Inter', system-ui, sans-serif;
+  font-family: var(--fb);
   font-size: 12px;
   line-height: 1;
   letter-spacing: 0;
   box-shadow: 0 8px 24px rgba(0, 0, 0, .28);
-  backdrop-filter: blur(12px);
   cursor: pointer;
   user-select: none;
 }
@@ -430,13 +430,30 @@ footer nav { display: flex; gap: 20px; }
 
 .tag i {
   font-style: normal;
-  color: #a1a1aa;
+  color: #c4c4cc;
   font-size: 11px;
 }
 
 .tag:hover i { color: #e4e4e7; }
 
 body.plain .tag { display: none; }
+
+/* ---------- 焦点与减动效 ---------- */
+
+a:focus-visible, button:focus-visible, input:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.signup input:focus-visible { outline-offset: 1px; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    transition: none !important;
+    animation: none !important;
+    scroll-behavior: auto !important;
+  }
+}
 
 /* ---------- 响应式 ---------- */
 

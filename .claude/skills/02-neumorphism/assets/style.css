@@ -1,25 +1,79 @@
 /* Neumorphism · 新拟态 — 同色系基底、双向柔光投影、凸起与内凹 */
 
 :root {
---bg:#E6EBF2;--surface:#E6EBF2;--text:#2C3440;--muted:#78838F;--line:#D5DCE5;
---accent:#3E7BFA;--accent2:#8B6CF6;--onaccent:#FFFFFF;--radius:20px;
---shadow:9px 9px 22px #C3CBD6, -9px -9px 22px #FFFFFF;--border:none;
---fh:'Arial Rounded MT Bold','Nunito',system-ui,sans-serif;--fb:'Arial Rounded MT Bold','Nunito',system-ui,sans-serif;--fw:700;--tr:-.01em;
+  --bg: #E6EBF2;
+  --surface: #E6EBF2;
+  --text: #2C3440;
+  --muted: #5C6775;
+  --line: #D5DCE5;
+  --accent: #2A62D6;
+  --accent2: #6D4FD6;
+  --onaccent: #FFFFFF;
+  --radius: 16px;
+  --border: none;
+  --fh: 'Arial Rounded MT Bold', 'Nunito', system-ui, sans-serif;
+  --fb: 'Arial Rounded MT Bold', 'Nunito', system-ui, sans-serif;
+  --fw: 700;
+  --tr: -.01em;
+  --sh-light: #FFFFFF;
+  --sh-dark: #C3CBD6;
+  --sh-top: 0 6px 16px rgba(195, 203, 214, .5);
+  --shadow: 9px 9px 22px var(--sh-dark), -9px -9px 22px var(--sh-light);
+  --sh-sm: 6px 6px 15px var(--sh-dark), -6px -6px 15px var(--sh-light);
+  --sh-btn: 6px 6px 14px var(--sh-dark), -6px -6px 14px var(--sh-light);
+  --sh-ghost: 4px 4px 10px var(--sh-dark), -4px -4px 10px var(--sh-light);
+  --sh-ico: 5px 5px 12px var(--sh-dark), -5px -5px 12px var(--sh-light);
+  --sh-eyebrow: 3px 3px 8px var(--sh-dark), -3px -3px 8px var(--sh-light);
+  --sh-pressed: inset 5px 5px 12px var(--sh-dark), inset -5px -5px 12px var(--sh-light);
+  --sh-ghost-pressed: inset 4px 4px 10px var(--sh-dark), inset -4px -4px 10px var(--sh-light);
+  --sh-task: inset 3px 3px 7px var(--sh-dark), inset -3px -3px 7px var(--sh-light);
+  --sh-input: inset 4px 4px 9px var(--sh-dark), inset -4px -4px 9px var(--sh-light);
 }
 
-body{background:#E6EBF2}
-.top,.board,.card,.signup form,.stat{background:#E6EBF2;border:none;box-shadow:9px 9px 22px #C3CBD6,-9px -9px 22px #FFFFFF}
-.top{box-shadow:0 6px 16px rgba(195,203,214,.5)}
-.card{padding:28px 24px}
-.card:hover{box-shadow:6px 6px 15px #C3CBD6,-6px -6px 15px #FFFFFF}
-.card .ico{background:#E6EBF2;color:#3E7BFA;box-shadow:5px 5px 12px #C3CBD6,-5px -5px 12px #FFFFFF;border-radius:14px}
-.eyebrow{background:#E6EBF2;border:none;box-shadow:3px 3px 8px #C3CBD6,-3px -3px 8px #FFFFFF}
-.btn{background:#E6EBF2;color:#3E7BFA;border:none;box-shadow:6px 6px 14px #C3CBD6,-6px -6px 14px #FFFFFF}
-.btn:hover{box-shadow:inset 5px 5px 12px #C3CBD6,inset -5px -5px 12px #FFFFFF;filter:none}
-.ghost{background:#E6EBF2;border:none;box-shadow:4px 4px 10px #C3CBD6,-4px -4px 10px #FFFFFF;color:#2C3440}
-.task{background:#E6EBF2;border:none;box-shadow:inset 3px 3px 7px #C3CBD6,inset -3px -3px 7px #FFFFFF}
-.board{border:none}
-.signup input{background:#E6EBF2;border:none;box-shadow:inset 4px 4px 9px #C3CBD6,inset -4px -4px 9px #FFFFFF}
-.hero h1{letter-spacing:-.02em}
-.stat{padding:14px 16px}
-@media (max-width:560px){.stat{padding:12px}}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #262A31;
+    --surface: #262A31;
+    --text: #E8ECF2;
+    --muted: #A9B3C2;
+    --line: #3A4049;
+    --accent: #8FB4FF;
+    --accent2: #B7A2FF;
+    --onaccent: #10141A;
+    --sh-light: #343B45;
+    --sh-dark: #1A1D22;
+    --sh-top: 0 6px 16px rgba(10, 12, 16, .55);
+  }
+}
+
+body { background: var(--bg); }
+
+.top, .board, .card, .signup form, .stat {
+  background: var(--surface);
+  border: var(--border);
+  box-shadow: var(--shadow);
+}
+
+.top { box-shadow: var(--sh-top); }
+.card { padding: 28px 24px; }
+.card:hover { box-shadow: var(--sh-sm); }
+.card .ico {
+  background: var(--surface);
+  color: var(--accent);
+  box-shadow: var(--sh-ico);
+  border-radius: 14px;
+}
+.eyebrow { background: var(--surface); border: var(--border); box-shadow: var(--sh-eyebrow); }
+.btn { background: var(--surface); color: var(--accent); border: var(--border); box-shadow: var(--sh-btn); }
+.btn:hover, .btn:active { box-shadow: var(--sh-pressed); filter: none; }
+.ghost { background: var(--surface); color: var(--text); border: var(--border); box-shadow: var(--sh-ghost); }
+.ghost:hover, .ghost:active { box-shadow: var(--sh-ghost-pressed); border-color: transparent; }
+.task { background: var(--surface); border: var(--border); box-shadow: var(--sh-task); }
+.board { border: var(--border); }
+.signup input { background: var(--surface); border: var(--border); box-shadow: var(--sh-input); }
+.hero h1 { letter-spacing: -.02em; }
+.stat { padding: 14px 16px; }
+
+@media (max-width: 560px) {
+  .stat { padding: 12px; }
+}
