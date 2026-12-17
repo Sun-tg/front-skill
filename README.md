@@ -19,10 +19,32 @@
 ├── .claude/
 │   └── skills/
 │       └── 02-neumorphism/      # Claude Code 新拟态 Skill：SKILL.md、references/、assets/
-├── ui-ux-pro-max-skill-main/    # 参考技能源码（CLI、数据、模板与文档）
+├── ui-ux-pro-max-skill-main/    # 上游参考项目的本地副本（不纳入版本库）
 ├── .workbuddy/                  # 项目记录与工作日志
 └── .gitignore                   # 忽略系统文件与日志
 ```
+
+## 参考项目
+
+`ui-ux-pro-max-skill-main/` 是上游开源项目 UI/UX Pro Max 的本地副本，作为设计数据与规则的参考来源。该目录通过 `.gitignore` 排除，不随本仓库提交，克隆本仓库后需按下述命令单独获取。
+
+| 项 | 值 |
+|---|---|
+| GitHub | https://github.com/nextlevelbuilder/ui-ux-pro-max-skill |
+| 主页 | https://uupm.cc |
+| 版本 | 2.15.0，数据快照 2026-11-26 |
+| 许可 | MIT |
+| 规模 | 798 个文件，约 25 MB |
+
+内容包括 89 条风格数据（`styles.csv`）、194 条产品配色与推理配置、74 组字体搭配、141 条 UX 准则、20 条动效预设、25 类图表、23 个技术栈规则，以及配套 CLI、模板、脚本与多语言文档。
+
+本项目的 `skill_assets/` 由该项目的 `styles.csv` 派生。在项目根目录获取这份参考副本：
+
+```bash
+git clone --depth 1 https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git ui-ux-pro-max-skill-main
+```
+
+上游更新后，参考目录用 `git fetch` 加 `git checkout` 或重新执行上述克隆命令，再核对 `styles.csv` 是否有变化。
 
 ## 环境要求
 
